@@ -1,7 +1,7 @@
 # jerlash.labs — Plan d'amélioration du projet et de la Factory
 
 **Date :** 31 octobre 2026  
-**Statut :** propositions à arbitrer, non encore mises en œuvre  
+**Statut :** en cours de mise en œuvre ; état action par action au 2026-12-06 en section 15  
 **Périmètre examiné :** archive `jerlash-labs.zip` fournie le 31 octobre 2026  
 **Destination conseillée dans le dépôt :** `PLAN_AMELIORATIONS.md` (racine)
 
@@ -482,9 +482,9 @@ Une livraison est considérée comme terminée uniquement si :
 ## 13. Décisions humaines ouvertes
 
 - [x] Le premier produit sera-t-il **P05 Lite**, ou souhaite-t-on malgré tout donner la priorité à P09 ? → P05 Lite (ADR-011, 2026-10-31)
-- [ ] Pour les outils à API externe, privilégie-t-on une **application locale** plutôt qu'une page navigateur recevant une clé ?
-- [ ] Accepte-t-on les trois parcours Factory (léger/standard/renforcé) ?
-- [ ] Quel degré d'ouverture du code et des résultats de test souhaite-t-on rendre public ?
+- [x] Pour les outils à API externe, privilégie-t-on une **application locale** plutôt qu'une page navigateur recevant une clé ? → application locale, navigateur avec clé exclu par défaut (ADR-010, 2026-10-31 ; ADR-019, 2026-11-01)
+- [x] Accepte-t-on les trois parcours Factory (léger/standard/renforcé) ? → oui (ADR-007, modification du 2026-10-31, décision déléguée et révisable)
+- [x] Quel degré d'ouverture du code et des résultats de test souhaite-t-on rendre public ? → code MIT, textes CC BY 4.0, résultats de test publiés avec chaque outil (ADR-006, 2026-10-31, décision déléguée et révisable)
 - [ ] Quel public pilote et quels premiers critères de valeur retient-on ?
 - [x] Qui sera l'éditeur juridique du site et quelle relation exacte est prévue avec Avroy Avocats ? → Florian Ernotte à titre personnel (2026-10-31) ; relation avec le cabinet [À VÉRIFIER]
 
@@ -493,3 +493,32 @@ Une livraison est considérée comme terminée uniquement si :
 ## 14. Résultat attendu après les premières itérations
 
 Le projet doit disposer **d'un outil réellement publié**, d'un socle de tests empêchant les régressions les plus importantes, d'une architecture de confidentialité techniquement justifiée, d'une documentation transparente pour les utilisateurs et d'une Factory dont la complexité a été mesurée puis ajustée. La priorité n'est pas d'augmenter le nombre d'agents ou de composants, mais de rendre la production **utile, vérifiable, reproductible et soutenable**.
+
+---
+
+## 15. État d'avancement au 2026-12-06
+
+Relevé fait dans le dépôt (branche de la carte Vikunja 241), à partir des fichiers et des tests existants, pas des comptes rendus. Les cases des sections 3 à 8 ne sont pas cochées une à une : ce tableau fait foi. « Livré » veut dire que le livrable existe et que sa preuve est désignée ; « partiel », qu'il reste des travaux nommés ; « ouvert », que rien n'a commencé.
+
+| ID | État | Ce qui existe (preuve) | Ce qui reste | Qui |
+|---|---|---|---|---|
+| A01 | livré pour l'essentiel | ADR-010 acceptée ; matrice `docs/fournisseurs-ia.md` (sources consultées le 2026-10-31) ; ADR-019, ADR-020 et connecteur commun `factory/composants/connecteur-ia` avec ses tests ; guide `obtenir-cle-api-ia` (limite de dépense, révocation) ; `docs/principes-outils.md` réaligné sur ces ADR le 2026-12-06 (il décrivait encore une clé saisie dans le navigateur) | revoir la matrice avant la prochaine version d'un outil à IA (sources de plus d'un mois) ; point d'accès UE de Mistral `[À VÉRIFIER]` (ADR-020) ; schéma du trajet des données présent dans la seule fiche de P05 | agent, à la prochaine version d'outil |
+| A02 | livré, complété le 2026-12-06 | hook `.githooks/pre-commit` et CI (`scripts/detecter_secrets.py --auto-test`) ; tests sans réseau par outil, dont un import réseau planté détecté (P05) et un réseau limité au connecteur (P01) ; grille de menaces par classe d'outil ajoutée le 2026-12-06 dans `docs/securite-confidentialite.md` | trois contrôles marqués « à établir » dans la grille (pièces piégées pour l'injection d'instructions, persistance inattendue, mesure réelle avec clé) ; règle d'acceptation des risques résiduels avant « publié » : AM-004 ; `security.txt` absent du site, adresse à choisir | Florian (AM-004, adresse) ; agent (contrôles) |
+| A03 | partiel | ADR-004 corrigée le 2026-10-31 ; cahier des charges §12 (responsabilité de l'avocat) ; pages `confidentialite` et `mentions-legales` ; affirmation « le site et ses outils ne reçoivent jamais de données de dossier » nuancée le 2026-12-06 dans `docs/securite-confidentialite.md` | relecture juridique des pages légales et des fiches par type d'outil (rôles RGPD, transferts, secret professionnel) ; relation avec Avroy Avocats `[À VÉRIFIER]` (§13) | Florian |
+| A04 | livré | P12 ; jeux F-DOCX-01, F-IDENT-01, F-DOSSIER-01, F-DEF-01, F-CPCG-01 ; `python scripts/verifier.py` en local et en CI | — | — |
+| A05 | partiel | ADR-007 (trois parcours, preuves observables, pas d'auto-certification) ; `factory/pipeline.md`, section Parcours ; `publier.yml` bloque tant qu'il reste des marqueurs `[À ...]` | parcours noté au registre pour P14 seulement ; procédure de dérogation non écrite ; AM-003 (version de travail publique) en attente | Florian (AM-003) ; ops-factory (parcours des autres projets) |
+| A06 | livré | P05 Lite 0.1.0 (ADR-011), rapport de sécurité et relecture indépendante dans `outils/controle-avant-envoi/verifications/` | passage à « publié » : test de Florian (registre) | Florian |
+| A07 | livré | P09 Lite (ADR-014), mesure par catégorie sur F-IDENT-01 (`evaluer.py`) | amélioration de la détection des noms (ADR-019, point 6) | agent |
+| A08 | ouvert | P04, P10, P11 au statut « idée » ; aucun éditeur DOCX lancé | prototypes de faisabilité, quand Florian remettra ces projets au calendrier | Florian (priorité) |
+| A09 | ouvert | — | champs « Besoin » du gabarit de fiche projet et condition de passage à « prêt » : AM-005 | Florian (AM-005) |
+| A10 | ouvert | fiches des outils avec trajet des données et précautions | « ce que l'outil ne fait pas », tests et limites datés, procédure de retrait dans le gabarit : AM-005 | Florian (AM-005) |
+| A11 | partiel | ADR-019, point 5 (chaque proposition du modèle marquée « à vérifier ») ; écran d'envoi corrigeable ; original jamais modifié (tests d'intégrité) | section « Ce que l'avocat contrôle » du gabarit : AM-005 ; tests UX de compréhension des limites | Florian (AM-005) |
+| A12 | partiel | ADR-022, ADR-024, ADR-031 : positionnement et architecture du site décidés | catalogue organisé par tâches ; démonstration fictive avant installation | Florian |
+| A13 | partiel, avancé le 2026-12-06 | documentation officielle vérifiée (Claude Code 2.1.292) ; `factory/README.md` corrigé : un sous-agent peut en lancer un autre | outils de `verificateur-securite`, mémoire native : AM-006 ; seuils de déclenchement par parcours | Florian (AM-006) |
+| A14 | ouvert, proposé le 2026-12-06 | écarts relevés : F02 « intégré », F03 « en essai », P19 « en cours », fiches F02 et F03 en désaccord avec le registre | AM-004 (une nomenclature, contrôle automatique dans `verifier.py`, blocage « décision » ou « technique ») | Florian (AM-004) |
+| A15 | partiel | `factory/metriques.md`, pilote du 2026-11-11 au 2026-12-11 (FLO-61) | bilan du pilote (FLO-62) ; rétrospective comparant la Factory à un parcours simplifié après deux livraisons ; `factory/retours/` ne contient aucune rétrospective | ops-factory, puis Florian |
+| A16 | livré dans l'esprit | un seul composant mutualisé, le connecteur IA, né d'un besoin réel ; copie par outil (ADR-021) contrôlée par `verifier.py` | — tant qu'un second besoin réel n'apparaît pas | — |
+| A17 | ouvert | `CHANGELOG.md` par outil ; archive et empreinte (`empaqueter.py --fiche`) | politique de versions, date de revue, retrait et réponse aux vulnérabilités : AM-005 pour la fiche ; le reste à décider | Florian |
+| A18 | ouvert | — | choix du groupe pilote et des critères de valeur (§13) | Florian |
+
+Décisions qui débloqueraient le plus : AM-004 (A02, A05, A14), AM-005 (A09, A10, A11, A17) et AM-006 (A13), toutes dans `factory/ameliorations.md` ; le public pilote (A18, §13).
