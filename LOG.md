@@ -10,6 +10,19 @@ Problèmes / points ouverts :
 Prochaine étape :
 ```
 
+## 2026-12-07 - otf : tri des huit dépôts non indexés, six recensions en brouillon
+Fait :
+- Tri `/otf` des huit fichiers non indexés de `../otf/`. Six recensions produites (`/produire`), toutes en `draft: true` dans `site/content/revue/recensions/` : `supervision-humaine-agents-ia-mitchell` (H1, P15), `ia-generative-juges-sanctions-bell-legg` (T1), `evaluer-outil-ia-juridique-judgmentbench` (T1, P12), `barometre-ia-avocats-opinionway-cnb` (H1), `formation-juristes-ia-blueprint-iba` (C1), `referentiel-competences-ia-juristes-kebede` (C1, P14). Sources rangées dans `../otf/traite/recension-*/`.
+- Note interne `docs/veille/anvers-2025-rk-12-ia-generative-appel-temeraire.md` sur l'extrait (p. 9 à 11) de l'arrêt de la cour d'appel d'Anvers ; le PDF reste à la racine d'otf jusqu'à l'arrêt complet.
+- `../otf/INDEX.md` : deux lignes (arrêt d'Anvers, doublon Waldron). Vikunja : cartes 256 à 261 (relecture des recensions, prises de position listées), 262 (arrêt complet, doublon).
+- `python scripts/typographie.py` appliqué aux nouvelles recensions.
+Décisions : aucune ADR. Tâches créées dans Vikunja et non dans `BACKLOG.md` (la commande `/otf` mentionne encore `BACKLOG.md`, CLAUDE.md prime).
+Problèmes / points ouverts :
+- `python scripts/verifier.py` : 21/27. Construction Hugo, typographie et marqueurs passent ; six recensions à traduire (avertissement). Échecs : tests des jeux F-CPCG-01, F-DOCX-01, F-DEF-01, F-DOSSIER-01, F-IDENT-01 (pièces .docx régénérées non identiques) et archive reproductible. Aucun fichier suivi n'a changé : échecs liés à l'interpréteur (Python 3.14 du venv d'infofaillite), à vérifier avec la version de la CI. `[À VÉRIFIER]`
+- Chaque recension attend la lecture de Florian : prises de position à faire siennes, `usage_ia` à compléter, slug et description à valider.
+- La commande `.claude/commands/otf.md` renvoie encore à `BACKLOG.md` : à aligner sur Vikunja.
+Prochaine étape : relecture de Florian (cartes 256 à 261), puis `/traduire`.
+
 ## 2026-11-11 - Gouvernance de l'IA : les trois téléchargements (étape 3, FLO-74)
 Fait :
 - `outils/gouvernance-ia/telechargements/generer_telechargements.py` : construit le pack complet en zip, la charte modèle en .docx et le kit « petit cabinet » (les six éléments du niveau 1), en français et en anglais, à partir des pages de `site/content/outils/gouvernance-ia/` et du référentiel. Bibliothèque standard seule : le .docx est écrit en WordprocessingML, sans dépendance. Reproductible, sur le modèle de `scripts/empaqueter.py`.
