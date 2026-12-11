@@ -23,20 +23,43 @@ Ce qui sera livré publiquement en décembre n'est pas fixé (rubriques « [À V
 
 Page `site/content/outils/pack-skills-avocat.md` et sa version anglaise en brouillon, gabarit `outils/pack.html`, styles et CSP propre à la page : non commités au 2026-12-11. Bloquent la publication : l'adresse du formulaire Brevo et son domaine (CSP), le rôle d'Avroy Avocats dans le traitement, la vérification du DPA de Brevo. Reste pour l'agent : décrire le traitement dans `confidentialite.md` (FR et EN) avant publication. `academie/programme.md` (non suivi) attend d'être rempli par Florian.
 
-### Revue : textes en brouillon
+### Publication programmée (ADR-039, décidée le 2026-12-11)
 
-- Six recensions issues d'otf le 2026-12-07 (cartes #256 à #261) : relecture de Florian, puis `/traduire`.
-- Trois recensions relues par Florian le 2026-11-25 (Legal Benchmarks, Inside Practice, Litil) sont toujours en `draft: true` : à publier ou à motiver.
-- Bull (FLO-22) et Legora (FLO-23) : à relire.
+Un texte par lundi, publié par le passage hebdomadaire de `publier.yml` (5 h UTC), à condition que `dev` soit fusionné dans `main`. Passe d'humanisation faite sur tous les articles le 2026-12-11 ; marqueurs levés ; traductions anglaises créées. Les six recensions du 7 décembre et les textes d'Automatiser et d'Éthique partent sans relecture de Florian, sauf s'il les relit avant leur date (pour retirer un texte : `draft: true` ou date repoussée).
+
+| Lundi | Texte | Rubrique |
+|---|---|---|
+| 2026-12-14 | Inside Practice, « The AI-Native Law Firm » (relue le 2026-11-25) | Recension |
+| 2026-12-21 | L'IA et l'avocat : déléguer le connu, penser l'inconnu | Perspective (2025) |
+| 2026-12-28 | Legal Benchmarks (relue le 2026-11-25) | Recension |
+| 2027-01-04 | Critères pour automatiser une prestation ; ouverture de la rubrique | Automatiser |
+| 2027-01-11 | Litil (relue le 2026-11-25) | Recension |
+| 2027-01-18 | Pourquoi l'IA oblige à repenser son cabinet | Perspective (2025) |
+| 2027-01-25 | Mitchell, Ghosh, Passi (#256) | Recension |
+| 2027-02-01 | Précautions ; ouverture de la rubrique | Éthique |
+| 2027-02-08 | JudgmentBench (#258) | Recension |
+| 2027-02-15 | Assistant juridique IA au cabinet | Perspective (2025) |
+| 2027-02-22 | Bell, Legg, McNamara (#257) | Recension |
+| 2027-03-01 | Tarifer une prestation automatisée | Automatiser |
+| 2027-03-08 | Baromètre CNB (#259) | Recension |
+| 2027-03-15 | Adoption de l'IA par les avocats | Perspective (2025) |
+| 2027-03-22 | Blueprint IBA (#260) | Recension |
+| 2027-03-29 | Diagnostic du cabinet | Automatiser |
+| 2027-04-05 | Référentiel de compétences (#261) | Recension |
+| 2027-04-12 | Innovation juridique et IA | Perspective (2025) |
+| 2027-04-19 | RAG et données du cabinet | Perspective (2025) |
+| 2027-04-26 | Taux horaire et IA | Perspective (2025) |
+
+Questions de concret et points à arbitrer laissés par la passe : rapports de la session du 2026-12-11 résumés dans `LOG.md`. Bull (FLO-22) et Legora (FLO-23) : à relire, hors file.
 
 ### Reliquats de novembre (P14, FLO-20 toujours « À relire »)
 
-La boîte à outils (0.3) et ses téléchargements sont publiés. Restent : `sources-et-versions.md` ligne 23 (« Le règlement a été modifié en 2026 », sans référence, sur une page publiée, #190), vérification juridique belge (#191), rubrique Éthique en brouillon (#188), étape 3 serveur MCP (#189). Décisions au statut « Proposée » alors que leur objet est en ligne : ADR-030 à ADR-034 ; ADR-035 et ADR-036 (Factory) ; ADR-037, alors que la carte #239 est marquée faite dans Vikunja.
+La boîte à outils (0.3) et ses téléchargements sont publiés. Restent (la ligne 23 de `sources-et-versions.md` est corrigée le 2026-12-11, #190) : vérification juridique belge (#191), rubrique Éthique en brouillon (#188), étape 3 serveur MCP (#189). Décisions au statut « Proposée » alors que leur objet est en ligne : ADR-030 à ADR-034 ; ADR-035 et ADR-036 (Factory) ; ADR-037, alors que la carte #239 est marquée faite dans Vikunja.
 
 ### Hygiène du dépôt
 
 - `scripts/verifier.py` à 21/27 le 2026-12-07 : échecs de reproductibilité des jeux .docx et de l'archive, probablement dus à Python 3.14 (venv d'infofaillite) au lieu de la version de la CI [À VÉRIFIER].
-- Rubriques encore en brouillon : Automatiser, Éthique, Guides, Nouveautés.
+- Rubriques encore en brouillon : Guides, Nouveautés (Automatiser et Éthique s'ouvrent en janvier et février 2027, ADR-039).
 
 ## Maintenant : piste parallèle Outils (sans échéance)
 

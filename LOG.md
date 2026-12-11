@@ -10,6 +10,23 @@ Problèmes / points ouverts :
 Prochaine étape :
 ```
 
+## 2026-12-11 - Backlog, ligne 23, confidentialité, passe d'humanisation, publication programmée
+Fait :
+- `BACKLOG.md` : sections « Maintenant » réécrites sur l'état réel (Factory : lots 1 à 3 faits, lot 0 non relu) ; bloc Vikunja régénéré.
+- `sources-et-versions.md` ligne 23 (FR, EN) : modification du règlement IA référencée, règlement (UE) 2026/1744 (#190, faite).
+- Confidentialité (FR, EN) : shortcode `donnees-pack` qui reprend le bloc « Vos données » de la page du pack, affiché seulement quand cette page est publiée (ADR-038). La phrase « Cette page ne dépose aucun cookie » du pack passe dans une clé `page` (fichiers du pack, non suivis).
+- Recension Kebede : `annee` au lieu d'une date réduite à l'année ; la construction avec brouillons repasse.
+- Passe d'humanisation sur les 35 articles (six agents, rapports et corrections dans `docs/passes/2026-12-11-humanisation/`). Marqueurs des neuf recensions levés par recherche à la source ; corrections de fond : guide du CNB (avril 2026, p. 15), date de l'œuvre du baromètre, pagination des lignes directrices OVB (p. 5 et 6), « cinq usages » (Kebede), article 4 du règlement IA cité tel que remplacé par le règlement 2026/1744. Traductions anglaises créées pour les six recensions du 7 décembre.
+- Publication programmée (ADR-039) : vingt textes, un par lundi, du 2026-12-14 au 2027-04-26 ; ouverture des rubriques Automatiser (2027-01-04) et Éthique (2027-02-01), ajoutées au menu.
+- `python scripts/verifier.py --exiger-hugo --publication --site-seul` : 17/17. Construction contrôlée sans et avec `--buildFuture` (textes et menu absents aujourd'hui, présents à leur date).
+Décisions : ADR-039 (acceptée par Florian ; l'entrée Automatiser au menu est un choix de l'agent, à confirmer).
+Problèmes / points ouverts :
+- Six recensions (cartes #256 à #261) et les textes d'Automatiser et d'Éthique partiront sans relecture de Florian, ce que leur champ `controles` dit. Engagements reformulés en pistes : phrases d'origine dans les rapports.
+- Arrêt d'Anvers 2025/RK/12 : date et représentation des appelants non établies (la RTBF titre sur « un avocat condamné ») ; la recension Bell-Legg le dit. Arrêt complet toujours à obtenir (#262).
+- Questions de concret (cas, chiffres, positions) : une par section dans les rapports.
+- Hook pre-commit : `python3` pointe sur l'alias du Microsoft Store ; commits faits avec un relais temporaire vers le Python du venv d'infofaillite.
+Prochaine étape : fusion de `dev` dans `main` avant le lundi 14 décembre, sinon rien ne paraît.
+
 ## 2026-12-07 - otf : tri des huit dépôts non indexés, six recensions en brouillon
 Fait :
 - Tri `/otf` des huit fichiers non indexés de `../otf/`. Six recensions produites (`/produire`), toutes en `draft: true` dans `site/content/revue/recensions/` : `supervision-humaine-agents-ia-mitchell` (H1, P15), `ia-generative-juges-sanctions-bell-legg` (T1), `evaluer-outil-ia-juridique-judgmentbench` (T1, P12), `barometre-ia-avocats-opinionway-cnb` (H1), `formation-juristes-ia-blueprint-iba` (C1), `referentiel-competences-ia-juristes-kebede` (C1, P14). Sources rangées dans `../otf/traite/recension-*/`.
