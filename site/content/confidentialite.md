@@ -13,6 +13,8 @@ Le site est composé de pages statiques servies par GitHub Pages. Selon la docum
 
 L'éditeur du site n'a pas accès à ces journaux et n'exploite aucune statistique de visite.
 
+{{< donnees-pack titre="Pack de skills avocat" intro="Si vous vous inscrivez pour recevoir le pack de skills, le formulaire transmet vos données à l'outil d'envoi Brevo. Ce traitement est décrit ci-dessous, comme sur la page" >}}
+
 ## Vos droits
 
 Pour les données de connexion conservées par GitHub, vous pouvez exercer vos droits auprès de GitHub, selon sa déclaration de confidentialité. Vous pouvez introduire une réclamation auprès de l'Autorité de protection des données ([autoriteprotectiondonnees.be](https://www.autoriteprotectiondonnees.be/)).

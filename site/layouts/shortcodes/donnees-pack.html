@@ -1,0 +1,16 @@
+{{- /*
+  Traitement des données du pack de skills (ADR-038), repris sur la page Confidentialité.
+  Source unique : le bloc « donnees » de la page du pack. La section n'apparaît que si la page
+  du pack est construite : tant qu'elle est en brouillon, GetPage ne la trouve pas et rien ne s'affiche.
+  Paramètres : titre (intertitre), intro (phrase qui précède le lien vers la page du pack).
+*/ -}}
+{{- with site.GetPage "/outils/pack-skills-avocat" }}
+{{- $pack := . }}
+{{- with .Params.donnees }}
+<h2 id="pack-skills">{{ $.Get "titre" }}</h2>
+<p>{{ $.Get "intro" }} <a href="{{ $pack.RelPermalink }}">{{ $pack.Title }}</a>.</p>
+{{- range .paragraphes }}
+<p>{{ . }}</p>
+{{- end }}
+{{- end }}
+{{- end }}
