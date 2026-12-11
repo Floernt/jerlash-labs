@@ -423,3 +423,13 @@ Décision proposée :
 2. La formule-matrice ne rejoint pas le site (doublon). La fiche pratique peut rejoindre la rubrique Automatiser comme fiche d'une page à imprimer, quand cette rubrique sera publiée, à deux conditions : un seul seuil d'enjeu, choisi par Florian, dans la fiche et dans l'article ; la fiche passe par `/produire` comme tout contenu nouveau.
 3. Le tutoriel Cowork ne rejoint pas jerlash.labs. Sa place naturelle est le dossier cryptomonnaie.be ou les archives.
 Conséquences : clôt la liste « autres candidats à examiner » d'ADR-012. Si le point 2 est retenu, une tâche Vikunja est créée pour harmoniser le seuil et produire la fiche. Les fichiers restent dans `../documents/`, aucun n'entre dans le dépôt.
+
+## ADR-039 - Publication programmée des brouillons, ouverture des rubriques Automatiser et Éthique
+Date : 2026-12-11
+Statut : Acceptée le 2026-12-11 (Florian : programmer tous les textes en brouillon, un par semaine, marqueurs levés par l'agent, y compris Automatiser et Éthique ; l'entrée Automatiser au menu est un choix de l'agent, à confirmer)
+Contexte : vingt textes attendaient en brouillon (neuf recensions, sept perspectives importées du blog, trois articles d'Automatiser, un d'Éthique). La publication (`publier.yml`) tourne à chaque fusion dans `main` et chaque lundi à 5 h UTC ; Hugo ne construit pas une page dont la date de publication est future.
+Décision :
+1. Un texte par lundi, du 14 décembre 2026 au 26 avril 2027, calendrier dans `BACKLOG.md`. Recensions, Automatiser et Éthique : `date` = date de parution. Perspectives de 2025 : `date` d'origine conservée, `publishDate` = date de parution (elles se rangent donc à leur date d'origine dans la Revue). `draft` retiré.
+2. Les rubriques Automatiser et Éthique s'ouvrent le jour de leur premier article (`publishDate` sur `_index`) : 4 janvier et 1er février 2027. Éthique entre au menu comme le prévoit ADR-024 ; Automatiser aussi (poids 7, entre Outils et Revue), ce qui étend l'architecture d'ADR-024. Une entrée de menu dont la page n'est pas construite reste masquée.
+3. Les marqueurs des recensions ont été levés par recherche à la source, ou par une reformulation qui ne dit que ce qui est établi. Les déclarations qui revenaient à Florian disent la vérité : relues le 25 novembre 2026 pour trois recensions, programmées sans relecture pour les six autres (champs `controles` et `usage_ia`). Les engagements non validés sont devenus des pistes.
+Conséquences : rien ne paraît tant que `dev` n'est pas fusionné dans `main` ; un texte modifié d'ici sa date part tel quel le lundi venu. Pour retirer un texte de la file : remettre `draft: true`, ou repousser sa date.
