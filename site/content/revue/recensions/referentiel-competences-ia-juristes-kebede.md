@@ -8,7 +8,7 @@ oeuvre:
   auteurs: ["Enke Kebede", "Raphaël Kaufman", "Thomas Saint-Aubin", "Clara Zlotykamien", "Edouard Chamarandes", "Jean Gasnault", "Mamadou Waggeh", "Bertrand Cassar", "Armand Jiptner", "Thibault Oudotte", "Beatriz Chatain", "Emmanuel Ojzerowicz", "Daria Viktorova", "Quentin Peltier"]
   titre: "Référentiel européen de compétences IA pour les juristes, version V1.0"
   publication: "Document PDF de 9 pages, sous licence CC BY-NC 4.0"
-  date: "2026"
+  annee: 2026
   url: "[À VÉRIFIER : URL]"
   consulte_le: 2026-12-07
 programme: "C1"
