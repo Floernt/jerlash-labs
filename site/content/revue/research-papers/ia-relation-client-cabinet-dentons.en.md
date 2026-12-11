@@ -15,7 +15,7 @@ licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "24eee1807aaf4d1ea1552fed569e6214e34838f3"
+  source: "1d45b7c93782c92be208372ce30a03b15a48b88c"
 ---
 
 ## 1. The question
@@ -24,7 +24,7 @@ The law firm Dentons published in October 2026 a report based on interviews with
 
 The report answers with a formula. Clients would expect firms to use the same tools as they do, to use them well, and to be “able to show, credibly, how a human being reviewed the output”; it is, the report concludes, “a trust issue”. The formula is right, in our view, but it leaves the essential open: what showing means, at what cost, and who bears it.
 
-We will not try here to establish what in-house lawyers think, but rather to formulate, from the testimony the report relates, hypotheses precise enough to be tested afterwards.
+We do not try here to establish what in-house lawyers think: we formulate, from the testimony the report relates, hypotheses precise enough to be tested afterwards.
 
 ## 2. The source and how to read it
 

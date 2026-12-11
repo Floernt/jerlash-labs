@@ -20,7 +20,7 @@ licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "03922c77a67a48c39166083230da5cbcc88b8ecc"
+  source: "538400df0e722d7bfc11089235b91fa293af5ae6"
 ---
 
 The article reviewed is an opinion piece sponsored by LexisNexis.
@@ -41,15 +41,15 @@ The challenge is to govern practices that contribute directly to the formation o
 
 ## 2. A transformation of the conditions in which judgement is produced
 
-The article opens with an interesting observation: two experienced lawyers can analyse the same case file and reach different recommendations, in particular because their experience and judgement differ.
+The article opens with an observation: two experienced lawyers can analyse the same case file and reach different recommendations, in particular because their experience and judgement differ.
 
 The introduction of AI adds a new variable: the technical systems used.
 
 A research system influences which authorities are consulted first. A drafting tool proposes a first contractual wording. A summarisation system determines which facts or risks will be made visible.
 
-AI no longer intervenes only in the execution of an already defined task. It can also help determine the information taken into account, the alternatives considered and the representations on the basis of which the lawyer reasons.
+Beyond executing an already defined task, AI can help determine the information taken into account, the alternatives considered and the representations on the basis of which the lawyer reasons.
 
-There is thus a fundamental distinction between two forms of governance:
+Two forms of governance must thus be distinguished:
 
 - **Technical governance**, which covers security, vendors, access, confidentiality and compliance.
 - **Epistemic governance**, which concerns the conditions under which the knowledge used in professional activity is produced, validated and made one's own.
@@ -76,7 +76,7 @@ This distinction is a central focus of the jerlash.labs *Human Agency & AI* prog
 
 ## 4. The risk of skills dispossession
 
-One of the most interesting passages concerns the training of young lawyers.
+One passage concerns the training of young lawyers.
 
 According to the survey cited, 75% of respondents fear that intensive use of AI may compromise the development of legal judgement among junior associates.
 
@@ -84,7 +84,7 @@ The author draws a distinction: the problem does not necessarily lie in the disa
 
 This remark makes it possible to move beyond a simplistic opposition between automation and the preservation of traditional methods. Not all tasks removed by automation deserve to be kept. On the other hand, some of the intellectual operations associated with them can play a decisive role in acquiring expertise.
 
-Legal research, for example, does not consist solely in finding a reference. It also involves understanding the structure of a legal order, discovering contradictions, assessing the relevance of sources, discriminating between them, and gradually building an interpretation.
+Legal research, for example, is not limited to finding a reference: it involves understanding the structure of a legal order, discovering contradictions, assessing the relevance of sources, discriminating between them, and gradually building an interpretation.
 
 When AI performs some of these operations, one must determine what the lawyer stops doing, but also what they may stop learning.
 
@@ -98,7 +98,7 @@ Karen Waldron's main contribution lies in her call for operational governance, p
 
 She stresses the appointment of owners, the establishment of understandable rules and the adaptation of controls to the nature of the tasks.
 
-Three limits nevertheless deserve to be highlighted.
+Three limits nevertheless remain.
 
 **First, the absence of a sufficiently detailed empirical analysis.** The statistics used are interesting, but the article does not provide the information needed to assess their representativeness, the wording of the questions or the sampling method. They must be understood as reported findings, not as a definitively established description of the profession as a whole.
 
@@ -120,9 +120,7 @@ This leads to distinguishing three complementary levels:
 2. **Governing practices:** definition of uses, allocation of responsibilities, verification procedures and escalation mechanisms.
 3. **Preserving and developing capacities:** understanding, critical judgement, learning, autonomy and the power to challenge.
 
-This third dimension is essential.
-
-It requires going beyond the usual indicators of technological transformation, such as the number of licences, the adoption rate or the time saved.
+This third dimension requires going beyond the usual indicators of technological transformation, such as the number of licences, the adoption rate or the time saved.
 
 Truly human-centred governance should also seek to determine whether professionals keep their ability to justify a position, identify an error, formulate an alternative solution and exercise their judgement without assistance.
 
@@ -134,7 +132,7 @@ The central question to ask would then be:
 
 ## Conclusion
 
-Karen Waldron identifies a major difficulty in the digital transformation of the legal professions: AI systems are evolving faster than the organisational structures responsible for overseeing them.
+Karen Waldron identifies a difficulty in the digital transformation of the legal professions: AI systems are evolving faster than the organisational structures responsible for overseeing them.
 
 Her analysis has the merit of putting human expertise and learning back at the centre of governance concerns.
 
@@ -144,7 +142,7 @@ Control over an artificial intelligence system cannot be assessed solely in term
 
 It also requires asking how this system transforms the very conditions of legal knowledge and judgement.
 
-**The aim of governance should not simply be to keep a human in the loop, but to preserve the conditions that allow them to remain an intellectually autonomous actor within it.**
+**The aim of governance should be to preserve the conditions that allow the human kept in the loop to remain an intellectually autonomous actor within it.**
 
 ---
 

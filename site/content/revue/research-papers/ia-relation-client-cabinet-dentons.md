@@ -28,7 +28,7 @@ Le cabinet Dentons a publié en octobre 2026 un rapport fondé sur des entretien
 
 Le rapport y répond par une formule. Les clients attendraient des cabinets qu'ils utilisent les mêmes outils qu'eux, qu'ils les utilisent bien, et qu'ils soient « capables de montrer, de manière crédible, comment un être humain a relu le résultat » ; ce serait, conclut-il, « une question de confiance ». La formule est juste, à notre sens, mais elle laisse ouvert l'essentiel : ce que signifie montrer, à quel coût, et qui le supporte.
 
-Nous ne chercherons pas ici à établir ce que pensent les juristes d'entreprises mais plutôt à formuler, à partir des témoignages qu'il rapporte, des hypothèses assez précises pour être vérifiées ensuite.
+Nous ne cherchons pas ici à établir ce que pensent les juristes d'entreprises : nous formulons, à partir des témoignages qu'il rapporte, des hypothèses assez précises pour être vérifiées ensuite.
 
 ## 2. La source et la manière de la lire
 

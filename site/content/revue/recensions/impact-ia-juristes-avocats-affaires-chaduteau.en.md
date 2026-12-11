@@ -19,12 +19,12 @@ licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "fc805d6a34dc803c3d498896b91fd95a44bf613d"
+  source: "cf0b0b30a6e6231172e59b7078982f66dd5566da"
 ---
 
-Artificial intelligence is not simply a new tool available to legal professionals. It changes the conditions in which legal services are produced, distributed and valued. This is the conviction running through Olivier Chaduteau’s book, *L’impact de l’IA sur les juristes et les avocats d’affaires*.
+For Olivier Chaduteau, in *L’impact de l’IA sur les juristes et les avocats d’affaires*, artificial intelligence changes the conditions in which legal services are produced, distributed and valued, beyond being a new tool available to legal professionals. This is the conviction running through his book.
 
-The interest of this contribution lies in the paradigm it proposes: rather than asking only what artificial intelligence makes it possible to automate, the author considers the structural transformations it imposes on legal organisations.
+This contribution does not stop at what artificial intelligence makes it possible to automate: the author considers the structural transformations it imposes on legal organisations.
 
 But this economic and organisational reading opens up a complementary question: **if artificial intelligence transforms the conditions in which law is practised, how does it transform the conditions in which lawyers acquire, exercise and retain their capacity for judgement?**
 
@@ -40,17 +40,17 @@ This approach invites legal professionals to stop regarding AI as a mere product
 
 A law firm would thus no longer be merely an organisation bringing together human skills, but an organised set of human and technical resources, whose combination would determine its capacity to produce value.
 
-This analysis is particularly relevant for a profession whose business model remains largely structured around billing working time.
+This analysis applies in particular to a profession whose business model remains largely structured around billing working time.
 
 If a growing share of legal production can be carried out more quickly, the relationship between time spent, price charged and value delivered necessarily becomes problematic.
 
 ## From legal production to anticipating needs
 
-One of the most interesting developments concerns the shift of value towards knowledge of the client and the anticipation of their needs.
+One development concerns the shift of value towards knowledge of the client and the anticipation of their needs.
 
 The author sketches the move from an essentially reactive service towards a more proactive legal relationship.
 
-The author takes the example of professional communication: traditional newsletters could gradually give way to personalised, contextualised alerts accompanied by proposals for concrete action (pp. 73-75).
+He takes the example of professional communication: traditional newsletters could gradually give way to personalised, contextualised alerts accompanied by proposals for concrete action (pp. 73-75).
 
 The value of advice would then lie less in passing on legal information than in contextualising it, linking it to the client’s activities and translating it into possible decisions.
 
@@ -72,25 +72,21 @@ The reflection becomes more delicate when the author turns to the evolution of i
 
 He considers in particular a shift in the role of professionals, from research, collection and analysis towards control, analysis and anticipation (p. 152).
 
-This redistribution seems consistent with the development of systems capable of carrying out research, summarising documents or preparing legal reasoning.
-
-It nevertheless raises a paradox.
-
-To check an output effectively, one must have the skills needed to understand it, assess it and, where appropriate, challenge it.
+This redistribution seems consistent with the development of systems capable of carrying out research, summarising documents or preparing legal reasoning. It nevertheless raises a paradox: to check an output effectively, one must have the skills needed to understand it, assess it and, where appropriate, challenge it.
 
 Yet these skills have historically been built through practising the very operations that it is now proposed to delegate. The question is especially pressing for young lawyers.
 
 How can they develop their analytical capacity if a growing part of their learning, previously based on research, reading, comparing sources and drafting, is now handled by automated systems?
 
-The risk does not necessarily lie in an immediate loss of competence, but in a gradual transformation of the conditions in which it is acquired.
+The risk lies less in an immediate loss of competence than in a gradual transformation of the conditions in which it is acquired.
 
 ## Writing, thinking and human oversight
 
-A particularly stimulating passage concerns the place of writing.
+One passage concerns the place of writing.
 
 Olivier Chaduteau observes that voice interfaces could save considerable time, while stressing the risk of weakened reflection when users do not keep sufficient critical distance. He also recalls that writing is an important means of structuring thought (pp. 25-26).
 
-Legal writing is not a mere transcription of reasoning formed beforehand. In some cases, it contributes to forming it.
+In some cases, legal writing helps form the reasoning rather than merely transcribing reasoning formed beforehand.
 
 Drafting an opinion, building an argument or reformulating a difficulty forces lawyers to make relationships explicit, test hypotheses against each other and organise elements that are sometimes contradictory.
 
