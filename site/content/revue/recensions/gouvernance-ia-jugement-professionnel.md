@@ -38,15 +38,15 @@ L'enjeu consiste à gouverner des pratiques qui participent directement à la fo
 
 ## 2. Une transformation des conditions de production du jugement
 
-L'article s'ouvre sur une observation intéressante : deux juristes expérimentés peuvent analyser un même dossier et aboutir à des recommandations différentes, notamment parce que leur expérience et leur jugement diffèrent.
+L'article s'ouvre sur une observation : deux juristes expérimentés peuvent analyser un même dossier et aboutir à des recommandations différentes, notamment parce que leur expérience et leur jugement diffèrent.
 
 L'introduction de l'IA ajoute une nouvelle variable : les dispositifs techniques mobilisés.
 
 Un système de recherche influence les autorités consultées en priorité. Un outil de rédaction propose une première formulation contractuelle. Un dispositif de synthèse détermine quels faits ou risques seront rendus visibles.
 
-L'IA n'intervient plus uniquement dans l'exécution d'une tâche déjà définie. Elle peut également contribuer à déterminer les informations prises en considération, les alternatives envisagées et les représentations à partir desquelles le juriste raisonne.
+Au-delà de l'exécution d'une tâche déjà définie, l'IA peut contribuer à déterminer les informations prises en considération, les alternatives envisagées et les représentations à partir desquelles le juriste raisonne.
 
-Il existe ainsi une distinction fondamentale entre deux formes de gouvernance :
+Il faut ainsi distinguer deux formes de gouvernance :
 
 - **La gouvernance technique**, qui porte sur la sécurité, les fournisseurs, les accès, la confidentialité et la conformité.
 - **La gouvernance épistémique**, qui concerne les conditions de production, de validation et d'appropriation des connaissances mobilisées dans l'activité professionnelle.
@@ -73,7 +73,7 @@ Cette distinction constitue un axe central du programme *Human Agency & AI* de j
 
 ## 4. Le risque de dépossession des compétences
 
-L'un des passages les plus intéressants concerne la formation des jeunes juristes.
+Un passage concerne la formation des jeunes juristes.
 
 Selon l'enquête citée, 75 % des répondants craignent qu'un usage intensif de l'IA compromette le développement du jugement juridique chez les collaborateurs juniors.
 
@@ -81,7 +81,7 @@ L'autrice formule une distinction : le problème ne réside pas nécessairement
 
 Cette remarque permet de dépasser une opposition simpliste entre automatisation et préservation des méthodes traditionnelles. Toutes les tâches supprimées par l'automatisation ne méritent pas d'être conservées. En revanche, certaines opérations intellectuelles qui leur étaient associées peuvent jouer un rôle déterminant dans l'acquisition d'une expertise.
 
-Une recherche documentaire, par exemple, ne consiste pas exclusivement à trouver une référence. Elle suppose également de comprendre la structure d'un ordre juridique, de découvrir des contradictions, d'évaluer la pertinence des sources, d'en discriminer, et de construire progressivement une interprétation.
+Une recherche documentaire, par exemple, ne se limite pas à trouver une référence : elle suppose de comprendre la structure d'un ordre juridique, de découvrir des contradictions, d'évaluer la pertinence des sources, d'en discriminer, et de construire progressivement une interprétation.
 
 Lorsque l'IA réalise une partie de ces opérations, il faut déterminer ce que le juriste cesse de faire, mais également ce qu'il cesse éventuellement d'apprendre.
 
@@ -95,7 +95,7 @@ La principale contribution de Karen Waldron réside dans son appel à une gouver
 
 Elle insiste sur la désignation de responsables, l'établissement de règles compréhensibles et l'adaptation des contrôles à la nature des tâches.
 
-Trois limites méritent néanmoins d'être soulignées.
+Trois limites subsistent néanmoins.
 
 **Premièrement, l'absence d'une analyse empirique suffisamment détaillée.** Les statistiques mobilisées sont intéressantes, mais l'article ne fournit pas les informations nécessaires pour apprécier leur représentativité, la formulation des questions ou la méthode d'échantillonnage. Elles doivent être comprises comme des résultats rapportés, et non comme une description définitivement établie de l'ensemble de la profession.
 
@@ -117,9 +117,7 @@ Cela conduit à distinguer trois niveaux complémentaires :
 2. **Gouverner les pratiques :** définition des usages, répartition des responsabilités, procédures de vérification et mécanismes d'escalade.
 3. **Préserver et développer les capacités :** compréhension, jugement critique, apprentissage, autonomie et pouvoir de contestation.
 
-Cette troisième dimension est essentielle.
-
-Elle impose de dépasser les indicateurs habituels de transformation technologique, tels que le nombre de licences, le taux d'adoption ou le temps économisé.
+Cette troisième dimension impose de dépasser les indicateurs habituels de transformation technologique, tels que le nombre de licences, le taux d'adoption ou le temps économisé.
 
 Une gouvernance réellement centrée sur l'humain devrait également chercher à déterminer si les professionnels conservent leur capacité à justifier une position, à identifier une erreur, à formuler une solution alternative et à exercer leur jugement en l'absence d'assistance.
 
@@ -131,7 +129,7 @@ La question centrale qu'il faudrait alors se poser est :
 
 ## Conclusion
 
-Karen Waldron identifie une difficulté majeure de la transformation numérique des professions juridiques : les dispositifs d'IA évoluent plus rapidement que les structures organisationnelles chargées de les encadrer.
+Karen Waldron identifie une difficulté de la transformation numérique des professions juridiques : les dispositifs d'IA évoluent plus rapidement que les structures organisationnelles chargées de les encadrer.
 
 Son analyse présente le mérite de replacer l'expertise et l'apprentissage humains au centre des préoccupations de gouvernance.
 
@@ -141,7 +139,7 @@ La maîtrise d'un système d'intelligence artificielle ne saurait être appréci
 
 Elle exige également de s'interroger sur la manière dont ce système transforme les conditions mêmes de la connaissance et du jugement juridique.
 
-**L'objectif de la gouvernance ne devrait pas être simplement de maintenir un humain dans le processus, mais de préserver les conditions lui permettant d'en demeurer un acteur intellectuellement autonome.**
+**L'objectif de la gouvernance devrait être de préserver les conditions permettant à l'humain maintenu dans le processus d'en demeurer un acteur intellectuellement autonome.**
 
 ---
 

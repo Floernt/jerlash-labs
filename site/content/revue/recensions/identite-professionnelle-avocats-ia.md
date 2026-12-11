@@ -22,15 +22,15 @@ conflits_interets: "aucun"
 
 ## Une résistance à l'innovation qui dépasse la technologie
 
-Pourquoi certaines innovations, même lorsqu'elles promettent d'améliorer significativement les pratiques professionnelles, rencontrent-elles une résistance persistante de la part de ceux qui devraient en être les premiers bénéficiaires ?
+Certaines innovations, même lorsqu'elles promettent d'améliorer significativement les pratiques professionnelles, rencontrent une résistance persistante de la part de ceux qui devraient en être les premiers bénéficiaires.
 
-Dans son article du 2 novembre 2026, Richard Tromans propose une réponse : l'obstacle à l'adoption de l'intelligence artificielle pourrait être moins technologique qu'identitaire.
+Dans son article du 2 novembre 2026, Richard Tromans propose une explication : l'obstacle à l'adoption de l'intelligence artificielle pourrait être moins technologique qu'identitaire.
 
-S'inspirant d'une conférence de Malcolm Gladwell lors du ClioCon 2026, Tromans avance une hypothèse : adopter une innovation ne signifie pas simplement modifier ses méthodes de travail. Cela peut imposer de transformer la représentation que les professionnels se font de leur propre rôle.
+S'inspirant d'une conférence de Malcolm Gladwell lors du ClioCon 2026, Tromans avance une hypothèse : adopter une innovation peut imposer de transformer la représentation que les professionnels se font de leur propre rôle, au-delà de la simple modification de leurs méthodes de travail.
 
 Il reprend deux exemples évoqués par Gladwell : des techniques chirurgicales moins invasives, supposant des outils et une coopération accrue, et des stratégies policières fondées sur la prévention et l'intervention communautaire. Dans les deux cas, selon l'interprétation rapportée dans l'article, l'innovation touche les fondements symboliques de la légitimité professionnelle : le chirurgien ne serait plus le seul maître du geste technique et le policier ne s'identifierait plus exclusivement à la répression.
 
-Il s'agit ici **d'analogies rapportées par Tromans**, et non de démonstrations empiriques établissant que l'IA juridique produira les mêmes effets.
+Ces exemples sont **des analogies rapportées par Tromans** : ils ne démontrent pas empiriquement que l'IA juridique produira les mêmes effets.
 
 ## L'identité traditionnelle de l'associé remise en question
 
@@ -42,7 +42,7 @@ L'intégration intensive de l'IA pourrait modifier cet équilibre. Des collabora
 
 Selon Tromans, l'associé conserve son rôle commercial, sa relation client et sa responsabilité finale, mais devient davantage un planificateur de processus, un arbitre de la répartition entre travail humain et automatisation, ainsi qu'un organisateur du contrôle qualité. La facturation et la formation interne pourraient elles aussi évoluer.
 
-L'enjeu n'est donc pas seulement d'acquérir une compétence instrumentale : il touche les activités dans lesquelles un professionnel reconnaît sa propre expertise.
+L'enjeu dépasse l'acquisition d'une compétence instrumentale : il touche les activités dans lesquelles un professionnel reconnaît sa propre expertise.
 
 ## Une explication pertinente, mais incomplète
 
@@ -64,7 +64,7 @@ La transformation technique ne constitue pas automatiquement un progrès profess
 
 ### La question dépasse les seuls associés
 
-Lorsque des tâches traditionnellement confiées aux jeunes collaborateurs sont automatisées, les conditions de leur apprentissage évoluent. Comment développer un jugement professionnel lorsque certains exercices qui le formaient disparaissent ou sont profondément médiatisés par des systèmes techniques ?
+Lorsque des tâches traditionnellement confiées aux jeunes collaborateurs sont automatisées, les conditions de leur apprentissage évoluent. Reste à savoir comment développer un jugement professionnel lorsque certains exercices qui le formaient disparaissent ou sont profondément médiatisés par des systèmes techniques ?
 
 La transformation de l'identité professionnelle concerne donc aussi les collaborateurs, les clients et l'organisation des cabinets.
 
@@ -88,5 +88,5 @@ La question décisive est de déterminer **quelles transformations sont souhaita
 
 Une organisation juridique ne peut se contenter de conserver un humain comme validateur final d'un processus largement automatisé. Elle doit préserver les moyens concrets de comprendre, contrôler, corriger, contester et justifier les décisions.
 
-L'IA ne pose pas uniquement la question de ce que feront les avocats demain. Elle interroge la manière dont ils pourront continuer à construire leurs compétences et exercer leur jugement dans un environnement technique profondément transformé.
+Au-delà de ce que feront les avocats demain, l'IA interroge la manière dont ils pourront continuer à construire leurs compétences et exercer leur jugement dans un environnement technique profondément transformé.
 

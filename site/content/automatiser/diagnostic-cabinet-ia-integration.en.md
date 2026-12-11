@@ -1,13 +1,12 @@
 ---
-draft: true
 title: "Where does your firm stand with AI? A six-dimension grid"
 description: "AI diagnostic for a law firm: six dimensions, three levels (uses, integrates, built around AI), concrete signs for firms of 5 to 20 lawyers."
 resume: "Six dimensions and three levels to place AI use in a firm of 5 to 20 lawyers, based on observable signs rather than intentions."
-date: 2026-11-12
+date: 2027-03-29
 weight: 30
 slug: "law-firm-ai-diagnostic-grid"
 traduction:
-  source: "463b6c28f76ddfe52a5027f87dec02b42eca066f"
+  source: "68db4579ec513534f726fe134b03471880496b80"
 ---
 
 The report *The AI-Native Law Firm* by Inside Practice (June 2026) distinguishes three levels of firm: the one that uses AI, the one that has integrated it into its workflows, and the one that is built around it. The distinction is useful, but the report applies it to American and English firms of several hundred lawyers, and its maturity model gives no verifiable criteria. We wrote a [critical review](/revue/recensions/cabinet-avocats-ai-native-inside-practice/) of it.
@@ -39,13 +38,13 @@ One precaution before starting. The highest level is not a goal in itself. A fir
 
 For each dimension, choose the column that describes what actually happens today, not what is planned or wished for. A document that exists but that nobody applies places the dimension in the left-hand column.
 
-The useful result is not a score. It is the profile. Let us take an example: a firm that places itself at "built around" for workflow, but at "uses" for supervision and governance, has built fast production without control. This is the riskiest situation in the grid, riskier than staying in the first column everywhere. Conversely, a firm advanced in governance and lagging on pricing bears the cost of control without drawing any economic benefit from it, and that is the signal to look at its prices.
+The useful result is the profile rather than a score. A firm that places itself at "built around" for workflow, but at "uses" for supervision and governance, has built fast production without control. This is the riskiest situation in the grid, riskier than staying in the first column everywhere. Conversely, a firm advanced in governance and lagging on pricing bears the cost of control without drawing any economic benefit from it, and that is the signal to look at its prices.
 
 Three reading rules seem to us sufficient.
 
 Supervision and governance should never lag behind workflow. Before moving one column forward in the way of producing, one must have moved one column forward in the way of checking.
 
-Pricing follows workflow, not the other way round. Offering a fixed fee for a service that has no procedure amounts to betting on the time it will take.
+Pricing follows workflow and does not precede it. Offering a fixed fee for a service that has no procedure amounts to betting on the time it will take.
 
 Training conditions everything else in the medium term. A firm that advances everywhere except there risks producing lawyers able to review a first draft without being able to write it.
 

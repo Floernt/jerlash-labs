@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "Merging three training runs to read contracts better: Litil's research note"
-date: 2026-11-12
+date: 2027-01-11
 description: "Merging AI models for contract analysis: Litil announces 92.2% of clauses correctly located. What its own tables qualify."
 slug: "model-merging-contract-analysis-litil"
 objet: "article"
@@ -14,16 +13,16 @@ oeuvre:
   consulte_le: 2026-11-12
 programme: "T1"
 date_arret_recherches: 2026-11-12
-controles: "Text reviewed by the author. The figures are taken from the tables published in the note; the October 2026 experimental data cited by Litil are not published and have not been seen. The article by Wortsman et al. (2022) was not reread for this review. No external review."
+controles: "Text reviewed by the author on 25 November 2026; style pass and resolution of open points of 11 December 2026 (see below) not reviewed by the author. The figures are taken from the tables published in the note; the October 2026 experimental data cited by Litil are not published and have not been seen. Of the article by Wortsman et al. (2022), only the title and the list of authors were checked (proceedings page, 11 December 2026). No external review."
 usage_ia: "AI was used to read the note, propose a draft and structure the text according to the angle chosen by the author. The author reviewed the text."
 licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "3afb89029f712437ed7ed2348961d300b1d2f8d2"
+  source: "9d3726e77f0b6c13d6c958445e20caf1a51b1ca1"
 ---
 
-Litil describes itself as a “legal AI laboratory” developing open models for the analysis of legal documents. Its team includes several lawyer-developers. The note reviewed, published on 5 November 2026 without an author's name, recounts a precise technical experiment: how the laboratory improved its model for locating contract clauses by averaging three training runs. The text is written for engineers. We review it because it does something rare for a commercial player: it publishes its tables, including those that do not suit it, which makes it possible to discuss it on the evidence.
+Litil describes itself as a “legal AI laboratory” developing open models for the analysis of legal documents. Its team includes several lawyer-developers. The note reviewed, published on 5 November 2026 without an author's name, recounts a precise technical experiment: how the laboratory improved its model for locating contract clauses by averaging three training runs. The text is written for engineers. We review it because it publishes its tables, including those that do not suit it, which is rare for a commercial player and makes it possible to discuss it on the evidence.
 
 ## What the note says
 
@@ -59,20 +58,20 @@ We retain a methodological practice worth adopting: the laboratory writes its ch
 
 ### The status of the text
 
-The note is published by a company offering its services (“Work with us”, “Book a call”) and presents its own model, without naming it. The earlier trials mentioned at the end of the note are not quantified and the October data are not published. It is an account of an internal experiment, not a peer-reviewed study. This status takes nothing away from the transparency of the tables, which is real and which we would like to see more often.
+The note is published by a company offering its services (“Work with us”, “Book a call”) and presents its own model, without naming it. The earlier trials mentioned at the end of the note are not quantified and the October data are not published. It is an account of an internal experiment that no third party has evaluated. The transparency of the tables, for its part, is real, and we would like to see it more often.
 
 ## Relevance for legal professionals
 
-For a lawyer, the note has no direct use: model merging is done upstream, by whoever trains the model. It has an indirect one, important in our view. It shows from the inside that, with the same data and the same recipe, a simple change of randomness moves a model from “rejected” to “accepted” on a quality criterion. The performance of a contract analysis tool is therefore not a stable property that is measured once. It depends on training choices that the user does not see.
+For a lawyer, the note has no direct use: model merging is done upstream, by whoever trains the model. It has an indirect one, important in our view. It shows from the inside that, with the same data and the same recipe, a simple change of randomness moves a model from “rejected” to “accepted” on a quality criterion. The performance of a contract analysis tool therefore cannot be measured once and for all: it depends on training choices that the user does not see.
 
 The practical consequence, for a firm evaluating a tool, is to ask the provider on which test set its figures were measured, how many positive cases it contains and whether the results were reproduced over several training runs. Most providers do not publish this information; Litil, here, does.
 
-For the jerlash.labs AI & Trust programme, the note provides a concrete case: a headline figure that is accurate but attributed to the wrong cause, and tables that allow the attentive reader to correct it. We will use it in the reading grid for performance claims that the programme is preparing. [À VÉRIFIER : engagement à confirmer par l'auteur.]
+For the jerlash.labs AI & Trust programme, the note provides a concrete case: a headline figure that is accurate but attributed to the wrong cause, and tables that allow the attentive reader to correct it. One option would be to make it an example in a reading grid for performance claims.
 
 ## Reference
 
 LiTiL Research, “Soup du Jour”, Litil, blog, 5 November 2026, https://litil.ai/blog/soup-du-jour (consulted on 12 November 2026).
 
-Article cited by the note: M. Wortsman et al., “Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time”, Proceedings of the 39th International Conference on Machine Learning (ICML), 2022, https://proceedings.mlr.press/v162/wortsman22a.html. [À VÉRIFIER : titre complet et liste des auteurs.]
+Article cited by the note: M. Wortsman, G. Ilharco, S. Y. Gadre, R. Roelofs, R. Gontijo-Lopes, A. S. Morcos, H. Namkoong, A. Farhadi, Y. Carmon, S. Kornblith and L. Schmidt, “Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time”, Proceedings of the 39th International Conference on Machine Learning (ICML), PMLR 162, 2022, pp. 23965-23998, https://proceedings.mlr.press/v162/wortsman22a.html (title and authors checked on the proceedings page on 11 December 2026).
 
 The culinary comparison and the phrase “three times better” are rendered from the French version of this review and are not the original wording of the note.

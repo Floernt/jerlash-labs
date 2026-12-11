@@ -6,7 +6,7 @@ slug: "sources-and-versions"
 url: "/en/tools/ai-governance/sources-and-versions/"
 weight: 80
 traduction:
-  source: "edd4260cd6e47ea09e9a70f307563cdc80b4be14"
+  source: "416a1883e458eb2879c0624363c817b23549e708"
 ---
 
 This page sets out which texts the toolkit rests on, the date at which the law was taken into account and what has not yet been checked.
@@ -23,7 +23,7 @@ Version 0.1 stated that external checks had been stopped on 2 November 2026. The
 
 In the field of justice, the high-risk AI systems covered by Regulation (EU) 2024/1689 concern the administration of justice, that is, the work of judges. The practice of a law firm or of legal professionals does not fall within it. One rule follows: no deviation from the intended purpose of the AI system used should be contemplated.
 
-The regulation was amended in 2026.
+The regulation was amended by Regulation (EU) 2026/1744, known as the "Digital Omnibus on AI", published in the *Official Journal* on 24 July 2026 and in force since 27 July 2026. Among other things, it changes the timetable for the obligations on high-risk systems. Text: [eur-lex.europa.eu/eli/reg/2026/1744/oj](https://eur-lex.europa.eu/eli/reg/2026/1744/oj).
 
 The toolkit's internal levels (U1 to U4 for uses, S1 to S4 for checks, D0 to D4 for data) are organisational tools. They are distinct from the categories of the regulation.
 

@@ -10,6 +10,36 @@ Problèmes / points ouverts :
 Prochaine étape :
 ```
 
+## 2026-12-11 - Backlog, ligne 23, confidentialité, passe d'humanisation, publication programmée
+Fait :
+- `BACKLOG.md` : sections « Maintenant » réécrites sur l'état réel (Factory : lots 1 à 3 faits, lot 0 non relu) ; bloc Vikunja régénéré.
+- `sources-et-versions.md` ligne 23 (FR, EN) : modification du règlement IA référencée, règlement (UE) 2026/1744 (#190, faite).
+- Confidentialité (FR, EN) : shortcode `donnees-pack` qui reprend le bloc « Vos données » de la page du pack, affiché seulement quand cette page est publiée (ADR-038). La phrase « Cette page ne dépose aucun cookie » du pack passe dans une clé `page` (fichiers du pack, non suivis).
+- Recension Kebede : `annee` au lieu d'une date réduite à l'année ; la construction avec brouillons repasse.
+- Passe d'humanisation sur les 35 articles (six agents, rapports et corrections dans `docs/passes/2026-12-11-humanisation/`). Marqueurs des neuf recensions levés par recherche à la source ; corrections de fond : guide du CNB (avril 2026, p. 15), date de l'œuvre du baromètre, pagination des lignes directrices OVB (p. 5 et 6), « cinq usages » (Kebede), article 4 du règlement IA cité tel que remplacé par le règlement 2026/1744. Traductions anglaises créées pour les six recensions du 7 décembre.
+- Publication programmée (ADR-039) : vingt textes, un par lundi, du 2026-12-14 au 2027-04-26 ; ouverture des rubriques Automatiser (2027-01-04) et Éthique (2027-02-01), ajoutées au menu.
+- `python scripts/verifier.py --exiger-hugo --publication --site-seul` : 17/17. Construction contrôlée sans et avec `--buildFuture` (textes et menu absents aujourd'hui, présents à leur date).
+Décisions : ADR-039 (acceptée par Florian ; l'entrée Automatiser au menu est un choix de l'agent, à confirmer).
+Problèmes / points ouverts :
+- Six recensions (cartes #256 à #261) et les textes d'Automatiser et d'Éthique partiront sans relecture de Florian, ce que leur champ `controles` dit. Engagements reformulés en pistes : phrases d'origine dans les rapports.
+- Arrêt d'Anvers 2025/RK/12 : date et représentation des appelants non établies (la RTBF titre sur « un avocat condamné ») ; la recension Bell-Legg le dit. Arrêt complet toujours à obtenir (#262).
+- Questions de concret (cas, chiffres, positions) : une par section dans les rapports.
+- Hook pre-commit : `python3` pointe sur l'alias du Microsoft Store ; commits faits avec un relais temporaire vers le Python du venv d'infofaillite.
+Prochaine étape : fusion de `dev` dans `main` avant le lundi 14 décembre, sinon rien ne paraît.
+
+## 2026-12-07 - otf : tri des huit dépôts non indexés, six recensions en brouillon
+Fait :
+- Tri `/otf` des huit fichiers non indexés de `../otf/`. Six recensions produites (`/produire`), toutes en `draft: true` dans `site/content/revue/recensions/` : `supervision-humaine-agents-ia-mitchell` (H1, P15), `ia-generative-juges-sanctions-bell-legg` (T1), `evaluer-outil-ia-juridique-judgmentbench` (T1, P12), `barometre-ia-avocats-opinionway-cnb` (H1), `formation-juristes-ia-blueprint-iba` (C1), `referentiel-competences-ia-juristes-kebede` (C1, P14). Sources rangées dans `../otf/traite/recension-*/`.
+- Note interne `docs/veille/anvers-2025-rk-12-ia-generative-appel-temeraire.md` sur l'extrait (p. 9 à 11) de l'arrêt de la cour d'appel d'Anvers ; le PDF reste à la racine d'otf jusqu'à l'arrêt complet.
+- `../otf/INDEX.md` : deux lignes (arrêt d'Anvers, doublon Waldron). Vikunja : cartes 256 à 261 (relecture des recensions, prises de position listées), 262 (arrêt complet, doublon).
+- `python scripts/typographie.py` appliqué aux nouvelles recensions.
+Décisions : aucune ADR. Tâches créées dans Vikunja et non dans `BACKLOG.md` (la commande `/otf` mentionne encore `BACKLOG.md`, CLAUDE.md prime).
+Problèmes / points ouverts :
+- `python scripts/verifier.py` : 21/27. Construction Hugo, typographie et marqueurs passent ; six recensions à traduire (avertissement). Échecs : tests des jeux F-CPCG-01, F-DOCX-01, F-DEF-01, F-DOSSIER-01, F-IDENT-01 (pièces .docx régénérées non identiques) et archive reproductible. Aucun fichier suivi n'a changé : échecs liés à l'interpréteur (Python 3.14 du venv d'infofaillite), à vérifier avec la version de la CI. `[À VÉRIFIER]`
+- Chaque recension attend la lecture de Florian : prises de position à faire siennes, `usage_ia` à compléter, slug et description à valider.
+- La commande `.claude/commands/otf.md` renvoie encore à `BACKLOG.md` : à aligner sur Vikunja.
+Prochaine étape : relecture de Florian (cartes 256 à 261), puis `/traduire`.
+
 ## 2026-11-11 - Gouvernance de l'IA : les trois téléchargements (étape 3, FLO-74)
 Fait :
 - `outils/gouvernance-ia/telechargements/generer_telechargements.py` : construit le pack complet en zip, la charte modèle en .docx et le kit « petit cabinet » (les six éléments du niveau 1), en français et en anglais, à partir des pages de `site/content/outils/gouvernance-ia/` et du référentiel. Bibliothèque standard seule : le .docx est écrit en WordprocessingML, sans dépendance. Reproductible, sur le modèle de `scripts/empaqueter.py`.

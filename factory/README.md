@@ -42,7 +42,7 @@ factory/
 
 ## Comment la supervision fonctionne dans Claude Code
 
-Les sous-agents de Claude Code sont appelés par la session principale. D'après ce que je sais de Claude Code, un sous-agent ne peut pas en lancer un autre [À VÉRIFIER dans la documentation à jour]. La supervision repose donc sur deux éléments :
+Les sous-agents de Claude Code sont appelés par la session principale. Un sous-agent peut en lancer un autre, jusqu'à trois niveaux sous la conversation principale (réglable par `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH`, `1` pour l'interdire) ; un agent qui ne doit pas déléguer n'a pas l'outil `Agent` dans sa liste `tools` (ou l'a dans `disallowedTools`). Source : https://code.claude.com/docs/en/sub-agents, consultée le 2026-12-06 avec Claude Code 2.1.292 installé. Aucun agent de `.claude/agents/` ne liste `Agent` dans ses outils : la délégation reste réservée à la session principale, ce qui garde la supervision lisible. La documentation mentionne aussi une mémoire propre à chaque sous-agent (champ `memory`) et des hooks propres à un sous-agent (champ `hooks`) ; la Factory ne les utilise pas (voir AM-006). La supervision repose donc sur deux éléments :
 
 1. La commande `/factory` met la session principale en mode supervision : elle lit le registre, choisit l'étape suivante, délègue au bon agent, puis fait contrôler le résultat.
 2. L'agent `ops-factory` est appelé pour les contrôles de passage d'étape, l'audit de la Factory et les propositions d'amélioration. Il lit tout, écrit seulement dans `factory/` et ne modifie jamais le code d'un outil.

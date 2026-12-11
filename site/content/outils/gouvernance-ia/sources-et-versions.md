@@ -20,7 +20,7 @@ La version 0.1 indiquait que les vérifications externes avaient été arrêtée
 
 Dans le domaine de la justice, les systèmes d'IA à haut risque visés par le règlement (UE) 2024/1689 concernent l'administration de la justice, c'est-à-dire le travail des magistrats. La pratique d'un cabinet d'avocats ou de juristes n'en relève pas. Une règle en découle : aucune déviation de la destination du système d'IA utilisé ne doit être envisagée.
 
-Le règlement a été modifié en 2026.
+Le règlement a été modifié par le règlement (UE) 2026/1744, dit « omnibus numérique sur l'IA », publié au *Journal officiel* le 24 juillet 2026 et entré en vigueur le 27 juillet 2026. Il modifie notamment le calendrier d'application des obligations relatives aux systèmes à haut risque. Texte : [eur-lex.europa.eu/eli/reg/2026/1744/oj](https://eur-lex.europa.eu/eli/reg/2026/1744/oj).
 
 Les niveaux internes du toolkit (U1 à U4 pour les usages, S1 à S4 pour les contrôles, D0 à D4 pour les données) sont des outils d'organisation. Ils sont distincts des catégories du règlement.
 

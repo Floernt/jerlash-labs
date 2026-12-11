@@ -20,20 +20,20 @@ licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "a9e804e485e1302cd4a532dab088ef25a9bfc562"
+  source: "ae3e233953b3d059f4870ed2d7d4a8910fe6d915"
 ---
 
 ## Resistance to innovation that goes beyond technology
 
-Why do some innovations, even when they promise to improve professional practice significantly, meet persistent resistance from those who should be their first beneficiaries?
+Some innovations, even when they promise to improve professional practice significantly, meet persistent resistance from those who should be their first beneficiaries.
 
-In his article of 2 November 2026, Richard Tromans offers an answer: the obstacle to the adoption of artificial intelligence may be less technological than a matter of identity.
+In his article of 2 November 2026, Richard Tromans offers an explanation: the obstacle to the adoption of artificial intelligence may be less technological than a matter of identity.
 
-Drawing on a talk given by Malcolm Gladwell at ClioCon 2026, Tromans puts forward a hypothesis: adopting an innovation does not simply mean changing one's working methods. It may require professionals to transform the way they see their own role.
+Drawing on a talk given by Malcolm Gladwell at ClioCon 2026, Tromans puts forward a hypothesis: adopting an innovation may require professionals to transform the way they see their own role, beyond simply changing their working methods.
 
 He takes up two examples mentioned by Gladwell: less invasive surgical techniques, which involve tools and greater cooperation, and policing strategies based on prevention and community intervention. In both cases, according to the interpretation reported in the article, the innovation touches the symbolic foundations of professional legitimacy: the surgeon would no longer be the sole master of the technical gesture, and the police officer would no longer identify exclusively with law enforcement.
 
-These are **analogies reported by Tromans**, not empirical demonstrations establishing that legal AI will produce the same effects.
+These examples are **analogies reported by Tromans**: they do not empirically demonstrate that legal AI will produce the same effects.
 
 ## The traditional identity of the partner called into question
 
@@ -45,7 +45,7 @@ Intensive integration of AI could alter this balance. Associates perform part of
 
 According to Tromans, the partner keeps their commercial role, the client relationship and final responsibility, but becomes more of a process planner, an arbiter of the division between human work and automation, and an organiser of quality control. Billing and internal training could also change.
 
-The issue is therefore not only one of acquiring an instrumental skill: it touches the activities in which professionals recognise their own expertise.
+The issue goes beyond acquiring an instrumental skill: it touches the activities in which professionals recognise their own expertise.
 
 ## A relevant but incomplete explanation
 
@@ -67,7 +67,7 @@ Technical transformation does not automatically amount to professional progress.
 
 ### The question goes beyond partners alone
 
-When tasks traditionally entrusted to junior associates are automated, the conditions of their learning change. How can professional judgement be developed when some of the exercises that formed it disappear or are profoundly mediated by technical systems?
+When tasks traditionally entrusted to junior associates are automated, the conditions of their learning change. The question remains how professional judgement can be developed when some of the exercises that formed it disappear or are profoundly mediated by technical systems?
 
 The transformation of professional identity therefore also concerns associates, clients and the organisation of firms.
 
@@ -91,5 +91,5 @@ The decisive question is to determine **which transformations are desirable, for
 
 A legal organisation cannot be content with keeping a human as the final validator of a largely automated process. It must preserve the concrete means to understand, check, correct, challenge and justify decisions.
 
-AI does not only raise the question of what lawyers will do tomorrow. It questions how they will be able to keep building their skills and exercising their judgement in a profoundly transformed technical environment.
+Beyond what lawyers will do tomorrow, AI questions how they will be able to keep building their skills and exercising their judgement in a profoundly transformed technical environment.
 

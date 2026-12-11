@@ -19,10 +19,10 @@ usage_ia: "AI was used to analyse the article and to write a first draft."
 licence: "CC BY 4.0"
 financement: "none"
 traduction:
-  source: "49c98a9a0793b7b0e09640ecd7491654ed9fb768"
+  source: "c1d262b932b1b9da5e7fa804774e71d3f4a8136c"
 ---
 
-The language used to describe artificial intelligence shapes the way its users picture its capabilities and grant it their trust. In an exchange published by *EDHEC Vox*, Arnaud Billion and Björn Fasterling examine three expressions that have become familiar: “bias”, “companion” and “hallucinations”. Their conversation invites us to be wary of words that implicitly attribute human faculties or intentions to a technical system. It also opens a difficulty: how can these metaphors be criticised without giving up the technical and legal distinctions they can usefully designate?
+The language used to describe artificial intelligence shapes the way its users picture its capabilities and grant it their trust. In an exchange published by *EDHEC Vox*, Arnaud Billion and Björn Fasterling examine three expressions that have become familiar: “bias”, “companion” and “hallucinations”. Their conversation invites us to be wary of words that implicitly attribute human faculties or intentions to a technical system. It also opens a difficulty: criticising these metaphors without giving up the technical and legal distinctions they can usefully designate.
 
 ## The argument: three words, three shifts
 
@@ -40,7 +40,7 @@ The last discussion concerns **hallucinations** (section “Peut-on vraiment dir
 
 The most convincing contribution of this conversation lies in separating registers. Describing a classification operation, judging whether it is fair and attributing an intention to the tool are different acts. Confusing them makes it harder to identify the human choices that organise the production and use of answers. This distinction is useful in professions where the way a problem is framed already determines part of how it is handled.
 
-The passage on bias nevertheless calls for a reservation. The fact that a statistical or normative reference results from a choice does not necessarily make the measurement useless. A system can be compared with a defined population, a decision rule or an explicit non-discrimination requirement. The problem is then not the existence of the word “bias”, but the lack of information on the chosen reference, its legitimacy and the consequences of the deviation observed. The distinction introduced by Fasterling precisely keeps this possibility of analysis open. In law, moreover, the relevance of a selection criterion and the justification of a difference in treatment are not settled merely by observing that an algorithm distinguishes between files.
+The passage on bias nevertheless calls for a reservation. The fact that a statistical or normative reference results from a choice does not necessarily make the measurement useless. A system can be compared with a defined population, a decision rule or an explicit non-discrimination requirement. The problem then lies less in the existence of the word “bias” than in the lack of information on the chosen reference, its legitimacy and the consequences of the deviation observed. The distinction introduced by Fasterling precisely keeps this possibility of analysis open. In law, moreover, the relevance of a selection criterion and the justification of a difference in treatment are not settled merely by observing that an algorithm distinguishes between files.
 
 The analysis of the “companion” is relevant for understanding the role of the interface. A continuous dialogue, a proper name or a personalised answer can give an appearance of coherence to a much larger technical and commercial assembly. On the other hand, reducing AI to “a piece of code”, as Billion does in the section on the companion, risks producing a simplification symmetrical to the one he denounces. Models, their training, their integration into services and the rules governing their operation cannot be understood through that description alone. Fasterling’s attention to infrastructure offers a more precise way of examining responsibilities and dependencies.
 

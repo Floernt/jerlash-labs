@@ -13,7 +13,7 @@ usage_ia: "Claude Opus 5.5 (November 2026) was used to write a first draft from 
 licence: "CC BY 4.0"
 financement: "none"
 traduction:
-  source: "e616e9f09ca67b65fc318b9380750d30b75f02b8"
+  source: "8d73d6da879ed06b85d9e0a525bef15f0763956e"
 ---
 
 We regularly talk with young legaltech companies that are trying to understand the legal market before building their product. One question often comes up at the end of these conversations: which problem is really worth solving for law firms? The difficulty these teams describe is almost always the same: every lawyer they meet wants something different, and the list of requested features keeps growing. This text brings together the answer we give them, because it touches on a tension we also run into every time we build a tool.
@@ -32,13 +32,13 @@ Lawyers do follow a method, though. Facing a client, they ask questions; the ans
 
 The challenge is to get this algorithm out of the head, first onto paper, then into a digital tool. Each sequence has to be broken down, each step identified. Whether there are ten, a hundred or a thousand of them matters little. What counts is that each step is small enough, “atomic”, to be automated.
 
-Let us take two examples from our own practice. The first is very simple: a workflow that lets clients book a video call. An email arrives, it is fed into a template, and the rest runs on its own. Anyone at the firm can use it. The second is more elaborate: scheduled tasks entrusted to an AI, which carry out part of the research and whose results are then taken up by the lawyer. In both cases, we apply the same principle: do something once, so that it can be done again a million times. A reply sent to a client by email can often become a template for others.
+Here are two examples from our own practice. The first is very simple: a workflow that lets clients book a video call. An email arrives, it is fed into a template, and the rest runs on its own. Anyone at the firm can use it. The second is more elaborate: scheduled tasks entrusted to an AI, which carry out part of the research and whose results are then taken up by the lawyer. In both cases, we apply the same principle: do something once, so that it can be done again a million times. A reply sent to a client by email can often become a template for others.
 
 ## The tension
 
 This is where the problem appears. Automation requires precisely what lawyers refuse: making explicit, breaking down, standardising. For a technology to solve a pain point, the solution has to be formalised. Yet most lawyers have neither the wish nor, often, the flexibility of mind needed to think of their practice as processes. Legal training encourages a certain rigidity, and we do not exclude ourselves from this observation.
 
-Let us illustrate this point. A lawyer recently made an MCP server public (Model Context Protocol, a protocol that connects an AI to external tools and sources). We plugged it into our own assistant: it is a way of communicating with his firm. We infer that he has built a system that passes the information received from a client through a series of tools, in order to better prepare his advice. What strikes us in this example is that this lawyer had to think of the way he produces advice as a chain of steps, something most lawyers never do. Many like technology; few ask themselves how to share, build or optimise their knowledge with it.
+A lawyer recently made an MCP server public (Model Context Protocol, a protocol that connects an AI to external tools and sources). We plugged it into our own assistant: it is a way of communicating with his firm. We infer that he has built a system that passes the information received from a client through a series of tools, in order to better prepare his advice. This example strikes us because this lawyer had to think of the way he produces advice as a chain of steps, something most lawyers never do. Many like technology; few ask themselves how to share, build or optimise their knowledge with it.
 
 ## One way forward: let lawyers adapt the tool
 
@@ -46,7 +46,7 @@ If standardisation cannot be imposed, another route remains: opening the tool up
 
 AI makes this adaptation far more accessible than before, since one can now describe in natural language what one wants to create or change. We think this is how tools will find their place in law firms: through customisation rather than standardisation.
 
-We are not claiming here that customisation solves everything. It shifts the difficulty. To adapt a tool, users must be able to say what they want, and many lawyers have never put their practice into words. They do not have the elements to provide, because they have never thought about them. Customising therefore requires prior extraction work: getting out of the lawyer's head the algorithm they follow without knowing it. This is where the tension is resolved, at least in part. Lawyers do not have to bend to someone else's method; they only need to make their own explicit, and the tool adapts to it.
+We are not claiming here that customisation solves everything. It shifts the difficulty. To adapt a tool, users must be able to say what they want, and many lawyers have never put their practice into words. They do not have the elements to provide, because they have never thought about them. Customising therefore requires prior extraction work: getting out of the lawyer's head the algorithm they follow without knowing it. This is where the tension is resolved, at least in part. They only need to make their own method explicit, and the tool adapts to it, without having to bend to someone else's.
 
 ## What we take from this for those who build tools
 

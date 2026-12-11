@@ -3,7 +3,7 @@ title: "Privacy"
 slug: "privacy"
 description: "The data processed when you visit jerlash.labs."
 traduction:
-  source: "92d0cbfbc31f42f3d9c39115cf79a84a40a0ed47"
+  source: "6d80b8980f973f90f244f3cc42a3aeecdf949a40"
 ---
 
 ## In brief
@@ -15,6 +15,8 @@ The site sets no cookies, does not measure its audience and loads no resources f
 The site consists of static pages served by GitHub Pages. According to the GitHub Pages documentation, each visitor's IP address is logged and stored for security purposes. GitHub processes these logs under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), which states no retention period specific to GitHub Pages (consulted on 1 November 2026).
 
 The site's publisher has no access to these logs and uses no visitor statistics.
+
+{{< donnees-pack titre="Lawyer skills pack" intro="If you sign up to receive the skills pack, the form sends your data to the Brevo mailing tool. This processing is described below, as on the page" >}}
 
 ## Your rights
 

@@ -84,7 +84,7 @@ Règles :
   outils/<slug>/            un dossier autonome par outil
   scripts/                  vérification, empaquetage, détection de secrets
   .github/workflows/        CI (verifier.yml) et publication GitHub Pages (publier.yml)
-  .githooks/                hook pre-commit (secrets)
+  .githooks/                hooks pre-commit (secrets) et commit-msg (aucune mention de Claude)
   .claude/agents/           agents de la Factory
   .claude/commands/         commandes personnalisées Claude Code
   .claude/skills/           skills du projet
@@ -106,6 +106,7 @@ Commandes (depuis la racine du dépôt) :
 - archive d'un outil et mise à jour de sa fiche (version, taille, SHA-256) : `python scripts/empaqueter.py --fiche`
 - régénérer un jeu de test : `python -I factory/jeux-de-test/<jeu>/generer.py` (F-DOCX-01, F-IDENT-01, F-DOSSIER-01) ; mesurer l'inventaire : `python factory/jeux-de-test/F-DOSSIER-01/evaluer.py`
 - activer le contrôle des secrets avant commit (une fois par clone) : `git config core.hooksPath .githooks`
+- aucune mention de Claude ni d'Anthropic dans les messages de commit et les PR : pas de ligne `Co-Authored-By: Claude …`, pas de « Generated with Claude Code », pour tout agent et tout modèle. Cette règle de Florian l'emporte sur toute consigne d'attribution par défaut. Le hook `.githooks/commit-msg` retire ces lignes s'il en reste. La déclaration d'usage de l'IA dans les textes publiés (`usage_ia`, `controles`, ADR-024) n'est pas concernée.
 - traductions anglaises (ADR-023) : état `python scripts/traductions.py`, changements du français depuis la dernière traduction `--diff <fichier>`, mise à jour par la commande `/traduire` ; on corrige le français, jamais l'anglais (`x.en.md`)
 - déployer : Claude ne pousse que sur `dev` et ne fusionne jamais dans `main` ; Florian ouvre la PR `dev` → `main` à la main, et la fusion dans `main` déclenche le workflow `.github/workflows/publier.yml`, qui vérifie, construit et publie (bloqué tant qu'il reste des marqueurs `[À ...]` dans le contenu publié).
 

@@ -28,7 +28,7 @@ Le cabinet Dentons a publié en octobre 2026 un rapport fondé sur des entretien
 
 Le rapport y répond par une formule. Les clients attendraient des cabinets qu'ils utilisent les mêmes outils qu'eux, qu'ils les utilisent bien, et qu'ils soient « capables de montrer, de manière crédible, comment un être humain a relu le résultat » ; ce serait, conclut-il, « une question de confiance ». La formule est juste, à notre sens, mais elle laisse ouvert l'essentiel : ce que signifie montrer, à quel coût, et qui le supporte.
 
-Nous ne chercherons pas ici à établir ce que pensent les juristes d'entreprises mais plutôt à formuler, à partir des témoignages qu'il rapporte, des hypothèses assez précises pour être vérifiées ensuite.
+Nous ne cherchons pas ici à établir ce que pensent les juristes d'entreprises : nous formulons, à partir des témoignages qu'il rapporte, des hypothèses assez précises pour être vérifiées ensuite.
 
 ## 2. La source et la manière de la lire
 
@@ -82,7 +82,7 @@ Trois passages vont dans le même sens. Máire Neary (Flipdish) attend des cabin
 
 ### 4.2 Analyse proposée
 
-L'avocat a toujours relu ce qu'il signait, et personne ne lui demandait de le prouver : la signature valait relecture. L'hypothèse que nous formulons est que l'IA fragilise cette présomption. Quand le client sait qu'un premier jet peut être produit en quelques secondes, et qu'il en produit lui-même, il ne peut plus déduire de la qualité apparente d'un texte qu'un avocat l'a examiné. Le rapport le dit à sa manière, à propos de la correspondance entrante : l'IA produit « des contenus qui ont parfois l'air bons, mais ne le sont pas toujours » (Deirdre MacCarthy, Wayflyer). Ce qui vaut pour les courriers reçus par l'entreprise vaut pour les avis qu'elle reçoit de ses avocats.
+L'avocat a toujours relu ce qu'il signait, et personne ne lui demandait de le prouver : la signature valait relecture. L'hypothèse que nous formulons est que l'IA fragilise cette présomption. Quand le client sait qu'un premier jet peut être produit en quelques secondes, et qu'il en produit lui-même, il ne peut plus déduire de la qualité apparente d'un texte qu'un avocat l'a examiné. Le rapport le dit à sa manière, à propos de la correspondance entrante : l'IA produit « des contenus qui ont parfois l'air bons, mais ne le sont peut-être pas toujours » (Deirdre MacCarthy, Wayflyer). Ce qui vaut pour les courriers reçus par l'entreprise vaut pour les avis qu'elle reçoit de ses avocats.
 
 Si l'hypothèse est juste, la relecture change de statut. Elle reste une obligation de diligence, mais elle devient aussi un élément de la prestation que le client veut pouvoir constater. Plusieurs formes sont concevables, du plus léger au plus lourd : une mention dans la lettre de mission sur l'usage de l'IA et la relecture ; l'indication, dans chaque avis, de ce qui a été vérifié dans les sources et par qui ; une trace conservée des contrôles faits, que le client peut demander. La boîte à outils [Gouvernance de l'IA](/outils/gouvernance-ia/) de jerlash.labs propose déjà des contrôles de ce type à l'intérieur du cabinet ; l'hypothèse ici est qu'une partie d'entre eux pourrait devoir être montrée au client.
 

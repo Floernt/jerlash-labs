@@ -105,9 +105,17 @@ removePathAccents = true
       pageRef = "/outils"
       weight = 5
     [[languages.fr.menus.principal]]
+      name = "Automatiser"
+      pageRef = "/automatiser"
+      weight = 7
+    [[languages.fr.menus.principal]]
       name = "Revue"
       pageRef = "/revue"
       weight = 10
+    [[languages.fr.menus.principal]]
+      name = "Éthique"
+      pageRef = "/ethique"
+      weight = 15
     [[languages.fr.menus.principal]]
       name = "À propos"
       pageRef = "/a-propos"
@@ -164,9 +172,17 @@ removePathAccents = true
       pageRef = "/outils"
       weight = 5
     [[languages.en.menus.principal]]
+      name = "Automate"
+      pageRef = "/automatiser"
+      weight = 7
+    [[languages.en.menus.principal]]
       name = "Review"
       pageRef = "/revue"
       weight = 10
+    [[languages.en.menus.principal]]
+      name = "Ethics"
+      pageRef = "/ethique"
+      weight = 15
     [[languages.en.menus.principal]]
       name = "About"
       pageRef = "/a-propos"
