@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "Fusionner trois entraînements pour mieux lire les contrats : la note de recherche de Litil"
-date: 2026-11-12
+date: 2027-01-11
 description: "Fusion de modèles d'IA pour l'analyse de contrats : Litil annonce 92,2 % de clauses bien repérées. Ce que ses propres tableaux nuancent."
 objet: "article"
 oeuvre:
@@ -13,14 +12,14 @@ oeuvre:
   consulte_le: 2026-11-12
 programme: "T1"
 date_arret_recherches: 2026-11-12
-controles: "Texte relu par l'auteur. Les chiffres sont repris des tableaux publiés dans la note ; les données d'expérience d'octobre 2026 citées par Litil ne sont pas publiées et n'ont pas été vues. L'article de Wortsman et al. (2022) n'a pas été relu pour cette recension. Aucune relecture externe."
+controles: "Texte relu par l'auteur le 25 novembre 2026 ; passe de style et levée des points à vérifier du 11 décembre 2026 (voir ci-après) non relues par l'auteur. Les chiffres sont repris des tableaux publiés dans la note ; les données d'expérience d'octobre 2026 citées par Litil ne sont pas publiées et n'ont pas été vues. De l'article de Wortsman et al. (2022), seuls le titre et la liste des auteurs ont été vérifiés (page des actes, 11 décembre 2026). Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire la note, proposer une rédaction et structurer le texte selon l'angle retenu par l'auteur. L'auteur a relu le texte."
 licence: "CC BY 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---
 
-Litil se présente comme un « laboratoire d'IA juridique » qui développe des modèles ouverts pour l'analyse de documents juridiques. Son équipe compte plusieurs avocats-développeurs. La note recensée, publiée le 5 novembre 2026 sans nom d'auteur, raconte une expérience technique précise : comment le laboratoire a amélioré son modèle de repérage de clauses contractuelles en faisant la moyenne de trois entraînements. Le texte est rédigé pour des ingénieurs. Nous le recensons parce qu'il fait une chose rare chez un acteur commercial : il publie ses tableaux, y compris ceux qui ne l'arrangent pas, ce qui permet de le discuter sur pièces.
+Litil se présente comme un « laboratoire d'IA juridique » qui développe des modèles ouverts pour l'analyse de documents juridiques. Son équipe compte plusieurs avocats-développeurs. La note recensée, publiée le 5 novembre 2026 sans nom d'auteur, raconte une expérience technique précise : comment le laboratoire a amélioré son modèle de repérage de clauses contractuelles en faisant la moyenne de trois entraînements. Le texte est rédigé pour des ingénieurs. Nous le recensons parce qu'il publie ses tableaux, y compris ceux qui ne l'arrangent pas, chose rare chez un acteur commercial, ce qui permet de le discuter sur pièces.
 
 ## Le propos de la note
 
@@ -56,20 +55,20 @@ Nous retenons une pratique de méthode qui mérite d'être reprise : le laborat
 
 ### Le statut du texte
 
-La note est publiée par une société qui propose ses services (« Work with us », « Book a call ») et présente son propre modèle, sans le nommer. Les essais antérieurs évoqués en fin de note ne sont pas chiffrés et les données d'octobre ne sont pas publiées. Il s'agit d'un compte rendu d'expérience interne, pas d'une étude évaluée. Ce statut n'enlève rien à la transparence des tableaux, qui est réelle et que nous aimerions voir plus souvent.
+La note est publiée par une société qui propose ses services (« Work with us », « Book a call ») et présente son propre modèle, sans le nommer. Les essais antérieurs évoqués en fin de note ne sont pas chiffrés et les données d'octobre ne sont pas publiées. C'est un compte rendu d'expérience interne, que nul tiers n'a évalué. La transparence des tableaux, elle, est réelle, et nous aimerions la voir plus souvent.
 
 ## L'intérêt pour les juristes
 
-Pour un avocat, la note n'a pas d'utilité directe : la fusion de modèles se pratique en amont, chez celui qui entraîne le modèle. Elle en a une indirecte, à notre sens importante. Elle montre de l'intérieur qu'avec les mêmes données et la même recette, un simple changement de hasard fait passer un modèle de « refusé » à « accepté » sur un critère de qualité. La performance d'un outil d'analyse de contrats n'est donc pas une propriété stable que l'on mesure une fois. Elle dépend de choix d'entraînement que l'utilisateur ne voit pas.
+Pour un avocat, la note n'a pas d'utilité directe : la fusion de modèles se pratique en amont, chez celui qui entraîne le modèle. Elle en a une indirecte, à notre sens importante. Elle montre de l'intérieur qu'avec les mêmes données et la même recette, un simple changement de hasard fait passer un modèle de « refusé » à « accepté » sur un critère de qualité. La performance d'un outil d'analyse de contrats ne se mesure donc pas une fois pour toutes : elle dépend de choix d'entraînement que l'utilisateur ne voit pas.
 
 La conséquence pratique, pour un cabinet qui évalue un outil, est de demander au fournisseur sur quel jeu de test ses chiffres ont été mesurés, combien de cas positifs il contient et si les résultats ont été reproduits sur plusieurs entraînements. La plupart des fournisseurs ne publient pas ces informations ; Litil, ici, le fait.
 
-Pour le programme IA & confiance de jerlash.labs, la note fournit un cas concret : un chiffre de titre exact mais attribué à la mauvaise cause, et des tableaux qui permettent au lecteur attentif de le rectifier. Nous nous en servirons dans la grille de lecture des annonces de performance que prépare le programme. [À VÉRIFIER : engagement à confirmer par l'auteur.]
+Pour le programme IA & confiance de jerlash.labs, la note fournit un cas concret : un chiffre de titre exact mais attribué à la mauvaise cause, et des tableaux qui permettent au lecteur attentif de le rectifier. Une piste serait d'en faire un exemple dans une grille de lecture des annonces de performance.
 
 ## La référence
 
 LiTiL Research, « Soup du Jour », Litil, blog, 5 novembre 2026, https://litil.ai/blog/soup-du-jour (consulté le 12 novembre 2026).
 
-Article cité par la note : M. Wortsman et al., « Model soups : averaging weights of multiple fine-tuned models improves accuracy without increasing inference time », Proceedings of the 39th International Conference on Machine Learning (ICML), 2022, https://proceedings.mlr.press/v162/wortsman22a.html. [À VÉRIFIER : titre complet et liste des auteurs.]
+Article cité par la note : M. Wortsman, G. Ilharco, S. Y. Gadre, R. Roelofs, R. Gontijo-Lopes, A. S. Morcos, H. Namkoong, A. Farhadi, Y. Carmon, S. Kornblith et L. Schmidt, « Model soups : averaging weights of multiple fine-tuned models improves accuracy without increasing inference time », Proceedings of the 39th International Conference on Machine Learning (ICML), PMLR 162, 2022, p. 23965-23998, https://proceedings.mlr.press/v162/wortsman22a.html (titre et auteurs vérifiés sur la page des actes le 11 décembre 2026).
 
 La comparaison culinaire et l'expression « trois fois mieux » sont traduites par l'auteur de la recension.

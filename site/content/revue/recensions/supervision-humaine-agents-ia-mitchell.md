@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "Supervision humaine des agents d'IA : quand le contrôle use celui qui contrôle"
-date: 2026-12-07
+date: 2027-01-25
 description: "Supervision humaine des agents d'IA : Mitchell, Ghosh et Passi soutiennent que le contrôle use le contrôleur. Ce que cela change pour l'avocat qui valide."
 objet: "article"
 oeuvre:
@@ -15,14 +14,14 @@ oeuvre:
 programme: "H1"
 projet: "P15"
 date_arret_recherches: 2026-12-07
-controles: "Version 4 du texte (PDF arXiv) lue en entier, corps et annexes ; la bibliographie a été consultée pour les références citées dans la recension, sans vérification des sources elles-mêmes. Page arXiv consultée le 2026-12-07 (titre, auteurs, historique des versions, licence, DOI). Aucune relecture externe."
-usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. [À COMPLÉTER : vérifications faites par l'auteur.]"
+controles: "Version 4 du texte (PDF arXiv) lue en entier, corps et annexes ; la bibliographie a été consultée pour les références citées dans la recension, sans vérification des sources elles-mêmes. Page arXiv consultée le 2026-12-07 (titre, auteurs, historique des versions, licence, DOI). Acceptation à NeurIPS 2026 (piste « Position Paper ») vérifiée le 11 décembre 2026 sur la page arXiv et sur la page du programme de la conférence. Lignes directrices AVOCATS.BE et OVB citées d'après le PDF de l'OVB, consulté le 11 décembre 2026. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
+usage_ia: "L'IA (Claude, Anthropic) a été utilisée pour lire la source, rechercher les références et proposer une rédaction. Le texte est programmé pour publication sans relecture préalable de l'auteur."
 licence: "CC BY 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---
 
-Quand un avocat relit le projet de conclusions produit par un outil d'IA et le signe, le droit et la déontologie tiennent cette relecture pour un contrôle. Le texte de Margaret Mitchell, Avijit Ghosh (Hugging Face) et Samir Passi (Data & Society) part d'une hypothèse moins confortable : la position de contrôleur use les capacités qu'elle exige. Le texte est un *position paper* déposé sur arXiv, dont la quatrième version date du 12 novembre 2026. La page arXiv indique qu'il a été accepté dans la piste « Position Paper » de NeurIPS 2026 [À VÉRIFIER : acceptation à confirmer sur le programme de la conférence]. Il vise les agents d'IA, ces systèmes qui enchaînent plusieurs actions sans intervention humaine à chaque étape, et non le seul assistant conversationnel.
+Quand un avocat relit le projet de conclusions produit par un outil d'IA et le signe, le droit et la déontologie tiennent cette relecture pour un contrôle. Le texte de Margaret Mitchell, Avijit Ghosh (Hugging Face) et Samir Passi (Data & Society) part d'une hypothèse moins confortable : la position de contrôleur use les capacités qu'elle exige. Le texte est un *position paper* déposé sur arXiv, dont la quatrième version date du 12 novembre 2026. La page arXiv indique qu'il a été accepté dans la piste « Position Paper » de NeurIPS 2026, ce que confirme le programme de la conférence, qui le place en session de posters le 12 décembre 2026. Il vise les agents d'IA, ces systèmes qui enchaînent plusieurs actions sans intervention humaine à chaque étape, et non le seul assistant conversationnel.
 
 ## Le propos du texte
 
@@ -38,7 +37,7 @@ La section 5 propose un inventaire de mesures, réparties entre les développeur
 
 ### Un diagnostic solide, une preuve inégale
 
-L'ancrage dans Bainbridge et dans quarante ans de recherche en facteurs humains donne au texte une assise que n'ont pas beaucoup de discours sur le « human in the loop ». À notre sens, c'est sa principale force : il montre que le problème n'est pas propre à l'IA générative et qu'il a déjà été étudié en aviation et en médecine.
+L'ancrage dans Bainbridge et dans quarante ans de recherche en facteurs humains donne au texte une assise. À notre sens, c'est sa principale force : il montre que le problème n'est pas propre à l'IA générative et qu'il a déjà été étudié en aviation et en médecine.
 
 Les preuves propres aux agents d'IA sont plus fragiles. Le texte s'appuie en partie sur des témoignages publiés en ligne par des développeurs (section 4.3), sur des travaux encore en prépublication et, pour le « coût cognitif », sur une étude consacrée à la rédaction d'essais avec ChatGPT, présentée comme une « initial evidence » (section 4.1). Les auteurs ne cachent pas ce caractère préliminaire. Nous pensons néanmoins que le passage de ces indices à la conclusion générale, « In the current state of the art, oversight degrades the overseer » (section 7), est plus affirmé que ce que les données établissent. Le genre du *position paper* l'autorise ; le lecteur doit le savoir.
 
@@ -56,11 +55,11 @@ Le texte mentionne l'article 14 de l'AI Act parmi les cadres qui exigent une sup
 
 ## L'intérêt pour les juristes
 
-L'avocat qui relit un projet produit par l'IA occupe exactement la position que décrit le texte. Sa signature engage sa responsabilité, quel que soit l'outil utilisé [À VÉRIFIER : fondement déontologique et règles belges applicables à citer précisément]. Le texte lui donne une raison de se méfier de sa propre relecture : la centième validation d'un projet correct n'a pas la qualité de la première, et l'habitude de lire des sorties fluides émousse la vigilance qui permettrait de repérer la sortie fausse.
+L'avocat qui relit un projet produit par l'IA occupe exactement la position que décrit le texte. Sa responsabilité reste engagée quel que soit l'outil : selon les lignes directrices d'AVOCATS.BE et de l'OVB, dans la version de l'OVB datée du 20 janvier 2025, « L'avocat(e) reste toujours responsable en dernier ressort des résultats de l'IA qu'il/elle utilise » (p. 6 du PDF, https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Digitalisering/Richtlijnen-voor-advocaten-voor-het-gebruik-van-Artifici%C3%ABle-Intelligentie.pdf). Le texte lui donne une raison de se méfier de sa propre relecture : la centième validation d'un projet correct n'a pas la qualité de la première, et l'habitude de lire des sorties fluides émousse la vigilance qui permettrait de repérer la sortie fausse.
 
 Plusieurs mesures de la section 5 se transposent sans outillage particulier. Le « pre-commitment » revient à noter sa propre réponse, même sommaire, avant de lire celle de l'outil, ce qui limite l'ancrage. L'entretien de la compétence suppose que des tâches soient encore faites sans IA, en particulier par les jeunes collaborateurs, dont le texte souligne que la compétence risque de ne jamais se former (section 4.1). La séparation des rôles pose une question au cabinet : quand l'avocat qui relit est aussi celui dont le forfait ou l'objectif de facturation dépend de la rapidité de la validation, l'incitation joue contre le contrôle. Les erreurs plantées volontairement dans des projets soumis à relecture, enfin, peuvent servir de test interne, à condition d'être présentées comme un exercice et non comme une évaluation.
 
-Pour le projet de research paper « L'humain dans la boucle » de jerlash.labs (programme Autonomie & IA), le texte apporte une base documentée à l'idée de départ : un humain présent à la validation ne garantit pas un contrôle réel. Il ne recouvre pas la thèse de la « supervision contestable », qui porte sur la capacité effective du professionnel à refuser un résultat. Les deux approches se complètent : Mitchell, Ghosh et Passi montrent pourquoi cette capacité s'use, et leurs indicateurs (taux de désaccord avec l'agent, durée de relecture rapportée à la complexité, erreurs plantées) donnent des moyens de vérifier si elle existe encore. Nous pensons que le protocole falsifiable prévu dans ce research paper peut reprendre ces indicateurs, adaptés au travail d'un cabinet. [À VÉRIFIER : orientation à confirmer par l'auteur.]
+Pour le projet de research paper « L'humain dans la boucle » de jerlash.labs (programme Autonomie & IA), le texte apporte une base documentée à l'idée de départ : un humain présent à la validation ne garantit pas un contrôle réel. Il ne recouvre pas la thèse de la « supervision contestable », qui porte sur la capacité effective du professionnel à refuser un résultat. Les deux approches se complètent : Mitchell, Ghosh et Passi montrent pourquoi cette capacité s'use, et leurs indicateurs (taux de désaccord avec l'agent, durée de relecture rapportée à la complexité, erreurs plantées) donnent des moyens de vérifier si elle existe encore. Une piste serait de reprendre ces indicateurs, adaptés au travail d'un cabinet, dans le protocole falsifiable prévu pour ce research paper.
 
 ## La référence
 

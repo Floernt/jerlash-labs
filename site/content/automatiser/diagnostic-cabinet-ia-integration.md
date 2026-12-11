@@ -1,9 +1,8 @@
 ---
-draft: true
 title: "Où en est votre cabinet avec l'IA ? Une grille en six dimensions"
 description: "Diagnostic IA d'un cabinet d'avocats : six dimensions, trois niveaux (utilise, intègre, conçu autour de l'IA), des signes concrets pour 5 à 20 avocats."
 resume: "Six dimensions et trois niveaux pour situer l'usage de l'IA dans un cabinet de 5 à 20 avocats, à partir de signes observables plutôt que d'intentions."
-date: 2026-11-12
+date: 2027-03-29
 weight: 30
 ---
 
@@ -36,13 +35,13 @@ Une précaution avant de commencer. Le niveau le plus élevé n'est pas un objec
 
 Pour chaque dimension, choisir la colonne qui décrit ce qui se passe réellement aujourd'hui, et non ce qui est prévu ou souhaité. Un document qui existe mais que personne n'applique place la dimension dans la colonne de gauche.
 
-Le résultat utile n'est pas un score. C'est le profil. Prenons un exemple : un cabinet qui se place en « conçu autour de » pour le flux de travail, mais en « utilise » pour la supervision et la gouvernance, a construit une production rapide sans contrôle. C'est la situation la plus risquée de la grille, plus risquée que de rester partout dans la première colonne. À l'inverse, un cabinet avancé en gouvernance et en retard sur la tarification paie le coût du contrôle sans en tirer de bénéfice économique, et c'est le signal qu'il faut regarder ses prix.
+Le résultat utile est le profil plutôt qu'un score. Un cabinet qui se place en « conçu autour de » pour le flux de travail, mais en « utilise » pour la supervision et la gouvernance, a construit une production rapide sans contrôle. C'est la situation la plus risquée de la grille, plus risquée que de rester partout dans la première colonne. À l'inverse, un cabinet avancé en gouvernance et en retard sur la tarification paie le coût du contrôle sans en tirer de bénéfice économique, et c'est le signal qu'il faut regarder ses prix.
 
 Trois règles de lecture nous paraissent suffire.
 
 La supervision et la gouvernance ne devraient jamais être en retard sur le flux de travail. Avant d'avancer d'une colonne dans la manière de produire, il faut avoir avancé d'une colonne dans la manière de contrôler.
 
-La tarification suit le flux de travail, pas l'inverse. Proposer un forfait sur une prestation qui n'a pas de procédure revient à parier sur le temps qu'elle prendra.
+La tarification suit le flux de travail et ne le précède pas. Proposer un forfait sur une prestation qui n'a pas de procédure revient à parier sur le temps qu'elle prendra.
 
 La formation conditionne tout le reste à moyen terme. Un cabinet qui avance partout sauf là risque de produire des avocats capables de relire un premier jet sans être capables de l'écrire.
 

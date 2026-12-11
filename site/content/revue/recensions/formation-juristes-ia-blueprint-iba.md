@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "Former les juristes à l'IA : ce que dit la mise à jour du Blueprint de l'IBA"
-date: 2026-12-07
+date: 2027-03-22
 description: "Formation des juristes et IA : la mise à jour 2026 du Blueprint de l'IBA interroge 26 facultés de droit. Ce que ses chiffres permettent de dire."
 objet: "article"
 oeuvre:
@@ -13,8 +12,8 @@ oeuvre:
   consulte_le: 2026-12-07
 programme: "C1"
 date_arret_recherches: 2026-12-07
-controles: "Rapport lu en entier lors de la préparation du brouillon, le 2026-12-07. Les chiffres sont repris du texte du rapport ; les figures, publiées sous forme d'images, n'ont pas été lues séparément. Cohérence des pourcentages avec 26 réponses recalculée. Adresse du rapport et date du communiqué de l'IBA vérifiées sur ibanet.org le 2026-12-07 ; le PDF téléchargé à cette adresse est identique au fichier lu. Références bibliographiques du rapport non vérifiées. Aucune relecture externe."
-usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. [À COMPLÉTER : vérifications faites par l'auteur.]"
+controles: "Rapport lu en entier lors de la préparation du brouillon, le 2026-12-07. Les chiffres sont repris du texte du rapport ; les figures, publiées sous forme d'images, n'ont pas été lues séparément. Cohérence des pourcentages avec 26 réponses recalculée. Adresse du rapport et date du communiqué de l'IBA vérifiées sur ibanet.org le 2026-12-07 ; le PDF téléchargé à cette adresse est identique au fichier lu. Références bibliographiques du rapport non vérifiées. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
+usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. Le texte n'a pas été relu par l'auteur avant sa programmation."
 licence: "CC BY 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
@@ -54,7 +53,7 @@ Les auteures déclarent avoir utilisé l'IA générative uniquement pour la corr
 
 Avec 26 réponses, chaque faculté pèse environ 3,8 points. Les 7,7 % de politiques complètes désignent donc deux facultés ; les 19,2 % de cours obligatoires, cinq. Les pourcentages du rapport sont cohérents avec cet effectif, mais leur précision au dixième donne une impression d'échelle que l'échantillon n'a pas.
 
-L'échantillon n'est pas neutre, et le rapport ne le cache pas : il présente les membres de la LSGL comme des « early adopters » et un « ideal testing ground » (p. 6 ; « des pionniers », « un terrain d'essai idéal », notre traduction). Il entend pourtant guider « law deans, academic leadership and legal regulators worldwide » jusqu'en 2030 (p. 6). À notre sens, les chiffres décrivent ce que perçoivent les dirigeants d'un réseau de facultés en avance, pas l'état de l'enseignement du droit en général. Ils mesurent d'ailleurs des perceptions : le rapport ne dit pas que 53,8 % des étudiants utilisent beaucoup l'IA, mais que 53,8 % des doyens interrogés le pensent.
+L'échantillon n'est pas neutre, et le rapport ne le cache pas : il présente les membres de la LSGL comme des « early adopters » et un « ideal testing ground » (p. 6 ; « des pionniers », « un terrain d'essai idéal », notre traduction). Il entend pourtant guider « law deans, academic leadership and legal regulators worldwide » jusqu'en 2030 (p. 6). À notre sens, les chiffres décrivent ce que perçoivent les dirigeants d'un réseau de facultés en avance, pas l'état de l'enseignement du droit en général. Ils mesurent d'ailleurs des perceptions : 53,8 % des doyens interrogés estiment que les étudiants utilisent beaucoup l'IA, et le rapport ne mesure pas cet usage.
 
 ### Des recommandations plus fermes que les données
 
@@ -66,7 +65,7 @@ Deux erreurs de détail invitent aussi à revenir aux pages de résultats plutô
 
 Le profil attendu du futur juriste est décrit comme la capacité « to question, contextualise and take responsibility for AI-assisted work » (p. 11 ; « à interroger, à replacer dans son contexte et à assumer la responsabilité d'un travail assisté par l'IA », notre traduction). Le rapport constate que les répondants sont partagés sur la répartition des rôles « as routine tasks become increasingly automated » (p. 11), sans en tirer de conséquence pour l'apprentissage.
 
-C'est, à notre sens, l'angle mort du texte. Le premier jet, la recherche de jurisprudence et la note de synthèse sont précisément les tâches par lesquelles un juriste débutant apprend à raisonner. Si l'outil les prend en charge, le rapport ne dit pas comment se forme le jugement qu'on attend ensuite de lui pour contrôler l'outil. On ne juge pas la sortie d'un modèle sur une matière qu'on n'a jamais travaillée soi-même.
+C'est, à notre sens, l'angle mort du texte. Le premier jet, la recherche de jurisprudence et la note de synthèse sont précisément les tâches par lesquelles un juriste débutant apprend à raisonner. Si l'outil les prend en charge, le rapport ne dit pas comment se forme le jugement qu'on attend ensuite de lui pour contrôler l'outil.
 
 La partie consacrée à l'évaluation est, en revanche, la plus utile du rapport, parce qu'elle pose le problème au bon endroit. Les facultés doivent déterminer si les travaux traditionnels « still provide credible evidence of individual learning and independent reasoning » (p. 10 ; « constituent encore une preuve crédible de l'apprentissage individuel et d'un raisonnement autonome », notre traduction). Au-delà de la fraude, il s'agit de savoir ce qu'un écrit prouve encore.
 
@@ -80,7 +79,7 @@ Sur la gouvernance, le rapport observe que les règles des facultés sont nées 
 
 Sur la Belgique, le rapport ne dit rien. Il ne nomme ni les facultés répondantes ni leurs pays, et ne livre aucune donnée nationale. Il ne traite pas non plus de la formation professionnelle organisée après le diplôme : ses recommandations aux régulateurs portent sur l'accréditation des cursus et sur les examens d'accès.
 
-Pour le programme Ingénierie juridique de jerlash.labs, qui étudie la formalisation et la transmission du savoir juridique, le rapport confirme qu'une part de ce savoir ne se transmet qu'en faisant. Le stage reste, dans les cabinets, le lieu principal de cette transmission, et c'est lui que l'automatisation des tâches de base modifie en premier.
+Pour le programme Ingénierie juridique de jerlash.labs, qui étudie la formalisation et la transmission du savoir juridique, le rapport rejoint, à notre sens, l'idée qu'une part de ce savoir ne se transmet qu'en faisant. Le stage reste, dans les cabinets, le lieu principal de cette transmission, et c'est lui que l'automatisation des tâches de base modifie en premier.
 
 ## La référence
 

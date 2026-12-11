@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "The “AI-native” law firm: a useful framework, fragile evidence"
-date: 2026-11-12
+date: 2026-12-14
 description: "AI-native law firm: review of the Inside Practice report (2026). A useful framework for taking stock, fragile figures, and nothing on Europe."
 slug: "ai-native-law-firm-inside-practice"
 objet: "article"
@@ -14,13 +13,13 @@ oeuvre:
   consulte_le: 2026-11-12
 programme: "H1"
 date_arret_recherches: 2026-11-12
-controles: "Full reading of the thirteen chapters, in a copy extracted from the website on 2026-11-12. The inconsistencies identified were checked in the text of the report. The figures cited are not checked in their primary sources, except for the calculations redone here. Publication date given by the website: “June 2026”, with no day. No external review."
+controles: "Text reviewed by the author on 25 November 2026; style pass of 11 December 2026 (wording only, no change of substance) not reviewed by the author. Full reading of the thirteen chapters, in a copy extracted from the website on 2026-11-12. The inconsistencies identified were checked in the text of the report. The figures cited are not checked in their primary sources, except for the calculations redone here. Publication date given by the website: “June 2026”, with no day. No external review."
 usage_ia: "Claude Opus 5.5 (November 2026) was used to extract the figures and sources of the report, identify its internal inconsistencies and propose a draft. The author reviewed the text and checked the passages cited."
 licence: "CC BY 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "114ef1114a41cbbfd96d5f23d085a412a3cd15b3"
+  source: "f54e6cc8199e05cbd92a61a08e32c9214a60c8ce"
 ---
 
 The report *The AI-Native Law Firm* was published in June 2026 by Inside Practice, a monitoring publication that also organises conferences and maintains a directory of “77 AI-native firms and 100 vendor platforms”. It has thirteen chapters, a little under three hours of reading according to the website, and is explicitly addressed to the managing partners and boards of large law firms. The summary and the beginning of a few chapters are freely accessible: the rest sits behind a form that asks for a professional e-mail address.
@@ -37,11 +36,11 @@ The definition adopted is more cautious than the title suggests. The AI-native f
 
 Three tools in the report seem to us directly usable, including by a small firm.
 
-The first is the segmentation of pricing by type of work (chapter 7). The report rejects the idea that the billable hour will disappear and proposes keeping hourly billing for bespoke, high-stakes work, moving to fixed fees or unit pricing for repeatable work, to managed services for volume, and to subscriptions for monitoring and recurring advice. This is the most measured position in the report, and in our view the soundest.
+First comes the segmentation of pricing by type of work (chapter 7). The report rejects the idea that the billable hour will disappear and proposes keeping hourly billing for bespoke, high-stakes work, moving to fixed fees or unit pricing for repeatable work, to managed services for volume, and to subscriptions for monitoring and recurring advice. This is the most measured position in the report, and in our view the soundest.
 
-The second is the allocation of tasks across four risk levels (chapters 4 and 6), from non-confidential internal work, which calls for a light review, up to procedural documents and investigations covered by secrecy, which call for source checking, restricted tools, traceability and a named signature. A list of prohibited uses completes the grid: unsupervised advice, automatic filing of a document, confidential data in a public tool, unchecked citation.
+Next comes the allocation of tasks across four risk levels (chapters 4 and 6), from non-confidential internal work, which calls for a light review, up to procedural documents and investigations covered by secrecy, which call for source checking, restricted tools, traceability and a named signature. A list of prohibited uses completes the grid: unsupervised advice, automatic filing of a document, confidential data in a public tool, unchecked citation.
 
-The third is the notion of stopping criteria (chapter 11): a pilot project is stopped or redesigned if it produces unreliable results, imposes an excessive review burden, breaches the client's instructions, is not adopted or does not improve the economics of the case file. The formula “Kill criteria preserve credibility and prevent transformation theater” sums up the idea well.
+Last is the notion of stopping criteria (chapter 11): a pilot project is stopped or redesigned if it produces unreliable results, imposes an excessive review burden, breaches the client's instructions, is not adopted or does not improve the economics of the case file. The formula “Kill criteria preserve credibility and prevent transformation theater” sums up the idea well.
 
 ## An evidentiary apparatus that does not deliver what it announces
 
@@ -65,13 +64,13 @@ We add a piece of context that the report does not mention: its publisher sells 
 
 The report is built entirely on two markets, the United States and England. Across the chapters devoted to the market, organisation, technology, governance, staff, practice areas, clients, the roadmap and the scenarios, the GDPR does not appear, nor do Belgium or France, and professional secrecy is never named as such. The European regulation on artificial intelligence is mentioned in one chapter, in passing, within a list of frameworks. Secrecy is dealt with exclusively from the angle of American “privilege”, opinion 512 of the American Bar Association and a New York federal decision.
 
-This absence is not a detail, because the model the report describes depends on it. The report says so itself in chapter 12: “The decisive constraint is structural rather than ethical”. In most American states, Rule 5.4 of the American Bar Association's model rules prohibits the ownership of a law firm by non-lawyers, and the report explains that the AI-native firms it cites were able to raise funds thanks to the exceptions of Arizona and the English Legal Services Act 2007. Norm Law is backed by Blackstone, Bain Capital and Vanguard; Crosby by Sequoia. Chapter 7 adopts Bloomberg Law's thesis that the most direct route to the AI-native firm runs through outside capital.
+This absence matters, because the model the report describes depends on it. The report says so itself in chapter 12: “The decisive constraint is structural rather than ethical”. In most American states, Rule 5.4 of the American Bar Association's model rules prohibits the ownership of a law firm by non-lawyers, and the report explains that the AI-native firms it cites were able to raise funds thanks to the exceptions of Arizona and the English Legal Services Act 2007. Norm Law is backed by Blackstone, Bain Capital and Vanguard; Crosby by Sequoia. Chapter 7 adopts Bloomberg Law's thesis that the most direct route to the AI-native firm runs through outside capital.
 
 The Belgian reader must therefore ask a question that the report does not ask: what remains of the model when this capital is not available? We do not answer it here. It requires examining the Belgian rules of professional ethics on practising through a company and on the ownership of capital, with the texts to hand, and will be the subject of a separate note in Perspectives.
 
 ## What a Belgian law firm can take from it
 
-Read with these reservations, the report remains useful, provided it is taken for what it is: an interpretive grid for taking stock, not a demonstration.
+Read with these reservations, the report remains useful as an interpretive grid for taking stock, and demonstrates nothing.
 
 A firm of five to twenty lawyers has no pyramid of associates to protect and no budget of 500 million dollars to commit, and most of the report's recommendations (a steering committee with an IT security officer, a competitive intelligence function, a vectorised repository of the firm's entire history) do not concern it. Three elements, on the other hand, carry over effortlessly: classifying one's services by type of work before choosing a pricing method, writing a rule for allocating tasks by risk level, and setting in advance the criteria that will stop a trial.
 

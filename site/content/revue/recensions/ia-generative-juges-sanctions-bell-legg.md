@@ -1,22 +1,20 @@
 ---
-draft: true
 title: "IA générative devant les juges : la pyramide des sanctions de Bell, Legg et McNamara"
-date: 2026-12-07
+date: 2027-02-22
 description: "IA générative et sanctions des juges : Bell, Legg et McNamara classent en pyramide les réponses des tribunaux australasiens. Ce qu'en tirer en cabinet."
 objet: "article"
 oeuvre:
   auteurs: ["Felicity Bell", "Michael Legg", "Vicki McNamara"]
   titre: "Putting the GenAI back into the bottle ? Judicial regulation of generative artificial intelligence in legal proceedings"
   publication: "Cambridge Forum on AI : Law and Governance, vol. 2, e16, p. 1-23"
-  # [À VÉRIFIER : date de mise en ligne de l'article (le PDF indique seulement « accepted 19 May 2026 »). Remplacer alors « annee » par « date: AAAA-MM-JJ ».]
-  annee: "2026"
+  date: 2026-09-04
   url: "https://doi.org/10.1017/cfl.2026.10056"
   doi: "10.1017/cfl.2026.10056"
   consulte_le: 2026-12-07
 programme: "T1"
 date_arret_recherches: 2026-12-07
-controles: "Brouillon établi à partir du texte intégral de l'article (PDF de 23 pages) et d'un extrait de l'arrêt de la cour d'appel d'Anvers 2025/RK/12 (p. 9 à 11). Les décisions australasiennes et l'annexe 1 en ligne n'ont pas été consultées : elles sont citées d'après l'article. Lignes directrices AVOCATS.BE et OVB citées d'après la fiche de la bibliothèque du projet. [À COMPLÉTER : relecture par l'auteur.] Aucune relecture externe."
-usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. [À COMPLÉTER : vérifications faites par l'auteur.]"
+controles: "Brouillon établi à partir du texte intégral de l'article (PDF de 23 pages) et d'un extrait de l'arrêt de la cour d'appel d'Anvers 2025/RK/12 (p. 9 à 11). Les décisions australasiennes et l'annexe 1 en ligne n'ont pas été consultées : elles sont citées d'après l'article. Date de mise en ligne vérifiée sur la page de l'éditeur le 11 décembre 2026. Citations des lignes directrices AVOCATS.BE et OVB vérifiées le 11 décembre 2026 sur le PDF de l'OVB. Date de l'arrêt d'Anvers et représentation des appelants non établies à une source primaire. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
+usage_ia: "L'IA (Claude, Anthropic) a été utilisée pour lire la source, rechercher les références et proposer une rédaction. Le texte est programmé pour publication sans relecture préalable de l'auteur."
 licence: "CC BY 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
@@ -42,7 +40,7 @@ La quatrième partie relève cinq faiblesses du modèle. Il suppose une personne
 
 ### Un régulateur qui n'en est pas tout à fait un
 
-La régulation responsive suppose un régulateur unique qui suit dans la durée ceux qu'il régule. Une juridiction est faite de juges qui voient chacun une affaire. Les auteurs le reconnaissent : « ultimately it is an individual judge addressing the specific misconduct that is before them » (section 4.5, p. 20). Nous pensons que cette limite pèse plus lourd qu'ils ne l'admettent. La pyramide décrit les réponses disponibles, pas une stratégie que quelqu'un conduirait. L'acteur qui entretient une relation suivie avec les avocats est l'autorité ordinale, et le modèle s'appliquerait plus naturellement à elle. L'article évoque le rôle des tiers (« tripartism », section 4.1, p. 17) sans le développer pour la profession.
+La régulation responsive suppose un régulateur unique qui suit dans la durée ceux qu'il régule. Une juridiction est faite de juges qui voient chacun une affaire. Les auteurs le reconnaissent : « ultimately it is an individual judge addressing the specific misconduct that is before them » (section 4.5, p. 20). Nous pensons que cette limite pèse plus lourd qu'ils ne l'admettent. La pyramide décrit les réponses disponibles, et personne ne les conduit comme une stratégie. L'acteur qui entretient une relation suivie avec les avocats est l'autorité ordinale, et le modèle s'appliquerait plus naturellement à elle. L'article évoque le rôle des tiers (« tripartism », section 4.1, p. 17) sans le développer pour la profession.
 
 ### Des chiffres qui mesurent ce que les juges écrivent
 
@@ -50,24 +48,24 @@ Les auteurs signalent eux-mêmes que leurs 1 027 affaires sous-estiment le phén
 
 ## L'intérêt pour les juristes
 
-La règle appliquée par les juges australasiens rejoint celle des ordres belges. Les lignes directrices communes d'AVOCATS.BE et de l'OVB énoncent : « L'avocat(e) vérifie le résultat, y compris les sources mentionnées. » (p. 2) et « L'avocat(e) reste toujours responsable en dernier ressort des résultats de l'IA qu'il/elle utilise. » (p. 3) [À VÉRIFIER : date d'adoption et URL officielle des lignes directrices]. L'article montre ce que coûte, ailleurs, l'oubli de cette règle : dépens à charge personnelle de l'avocat, renvoi disciplinaire, publication du nom.
+La règle appliquée par les juges australasiens rejoint celle des ordres belges. Les lignes directrices communes d'AVOCATS.BE et de l'OVB, dans la version publiée par l'OVB et datée du 20 janvier 2025, énoncent : « L'avocat(e) vérifie le résultat, y compris les sources mentionnées. » (p. 5 du PDF) et « L'avocat(e) reste toujours responsable en dernier ressort des résultats de l'IA qu'il/elle utilise. » (p. 6). L'article montre ce que coûte, ailleurs, l'oubli de cette règle : dépens à charge personnelle de l'avocat, renvoi disciplinaire, publication du nom.
 
-Une décision belge illustre le haut de la pyramide. Dans un arrêt 2025/RK/12 [À VÉRIFIER : date de l'arrêt], la cour d'appel d'Anvers confirme une ordonnance du 22 mai 2025 et approuve le premier juge en ces termes : « De vlijmscherpe kritiek van de eerste rechter op de houding van appellanten, die duidelijk met behulp van een met generatieve kunstmatige intelligentie functionerende chatbotdienst onsamenhangende, volledig irrelevante en niet ter zake doende onzinsargumenten spuien, die dan nog onderbouwd worden met niet bestaande rechtspraak en verzonnen rechtsbronnen, kan alleen maar worden bijgetreden. » (p. 9). Soit, dans notre traduction : « La critique acérée du premier juge à l'égard de l'attitude des appelants, qui, manifestement à l'aide d'un service de chatbot fonctionnant avec une intelligence artificielle générative, déversent des arguments absurdes, incohérents, totalement dénués de pertinence et hors de propos, étayés de surcroît par une jurisprudence inexistante et des sources de droit inventées, ne peut qu'être approuvée. »
+Une décision belge illustre le haut de la pyramide. Dans un arrêt 2025/RK/12, dont nous n'avons pas pu établir la date à une source primaire (la presse en a rendu compte le 25 décembre 2025), la cour d'appel d'Anvers confirme une ordonnance du 22 mai 2025 et approuve le premier juge en ces termes : « De vlijmscherpe kritiek van de eerste rechter op de houding van appellanten, die duidelijk met behulp van een met generatieve kunstmatige intelligentie functionerende chatbotdienst onsamenhangende, volledig irrelevante en niet ter zake doende onzinsargumenten spuien, die dan nog onderbouwd worden met niet bestaande rechtspraak en verzonnen rechtsbronnen, kan alleen maar worden bijgetreden. » (p. 9). Soit, dans notre traduction : « La critique acérée du premier juge à l'égard de l'attitude des appelants, qui, manifestement à l'aide d'un service de chatbot fonctionnant avec une intelligence artificielle générative, déversent des arguments absurdes, incohérents, totalement dénués de pertinence et hors de propos, étayés de surcroît par une jurisprudence inexistante et des sources de droit inventées, ne peut qu'être approuvée. »
 
 La cour alloue 7 500 EUR de dommages et intérêts pour appel téméraire et vexatoire à chacune des trois parties intimées qui les demandaient, et inflige une amende de 2 500 EUR en application de l'article 780bis du Code judiciaire (p. 10 et 11). Elle relève que « Het hoger beroep geeft blijk van een roekeloze, schadelijke overconsumptie door appellanten van het schaarse goed dat rechtsbedeling is » (p. 10), soit, dans notre traduction : « L'appel témoigne d'une surconsommation téméraire et dommageable, par les appelants, de ce bien rare qu'est l'administration de la justice. »
 
-Deux précautions de lecture s'imposent. D'abord, l'IA n'est pas le fondement de la condamnation : la cour vise l'attitude de plaideurs qu'elle qualifie de « querulanten » dans « de tientallen procedures » (p. 9). C'est ce qu'observent les auteurs : l'usage de matériaux fictifs produits par l'IA « likely contributes to a court's findings that proceedings are hopeless, vexatious or constitute an abuse of process but has not yet independently founded such a finding » (section 3.3.3, p. 15). Ensuite, l'extrait ne dit pas si les appelants étaient assistés d'un avocat [À VÉRIFIER : représentation des appelants]. Selon la réponse, l'arrêt relève de l'une ou de l'autre pyramide, et la réserve de l'article sur l'effet dissuasif des sanctions pécuniaires à l'égard des plaideurs sans avocat prend tout son poids.
+Cet arrêt appelle deux réserves. D'abord, l'IA n'est pas le fondement de la condamnation : la cour vise l'attitude de plaideurs qu'elle qualifie de « querulanten » dans « de tientallen procedures » (p. 9). C'est ce qu'observent les auteurs : l'usage de matériaux fictifs produits par l'IA « likely contributes to a court's findings that proceedings are hopeless, vexatious or constitute an abuse of process but has not yet independently founded such a finding » (section 3.3.3, p. 15). Ensuite, l'extrait ne dit pas si les appelants étaient assistés d'un avocat, et les comptes rendus de presse que nous avons trouvés ne concordent pas sur ce point : la RTBF, le 25 décembre 2025, titre sur un avocat condamné, sans que nous ayons pu le vérifier dans l'arrêt. Selon la réponse, l'arrêt relève de l'une ou de l'autre pyramide, et la réserve de l'article sur l'effet dissuasif des sanctions pécuniaires à l'égard des plaideurs sans avocat prend tout son poids.
 
-Pour un cabinet, l'enseignement pratique se situe, à notre sens, au milieu de la pyramide, là où il peut agir seul. Dans *Re Mr Dayal*, l'avocat a évité une condamnation aux dépens en indemnisant spontanément les conseils de la partie adverse (section 3.2.4, p. 11). Dans *Wamba Wemba*, c'est le cabinet, et non la jeune collaboratrice, qui a supporté les dépens, la cour retenant l'insuffisance des systèmes de supervision (ibid.). La vérification de chaque référence avant dépôt et la correction spontanée d'une erreur relèvent de l'organisation du cabinet, pas de la seule vigilance individuelle.
+Pour un cabinet, l'enseignement pratique se situe, à notre sens, au milieu de la pyramide, là où il peut agir seul. Dans *Re Mr Dayal*, l'avocat a évité une condamnation aux dépens en indemnisant spontanément les conseils de la partie adverse (section 3.2.4, p. 11). Dans *Wamba Wemba*, c'est le cabinet, et non la jeune collaboratrice, qui a supporté les dépens, la cour retenant l'insuffisance des systèmes de supervision (ibid.). La vérification de chaque référence avant dépôt et la correction spontanée d'une erreur relèvent de l'organisation du cabinet autant que de la vigilance de chacun.
 
-Pour le programme IA & confiance de jerlash.labs, l'article fournit une grille de lecture des décisions belges à venir. Il manque la matière : nous n'avons connaissance d'aucun recensement des décisions belges comparable à la base de l'UNSW [À VÉRIFIER : existence d'un tel recensement].
+Pour le programme IA & confiance de jerlash.labs, l'article fournit une grille de lecture des décisions belges à venir. Il manque la matière : au 11 décembre 2026, nous n'avons trouvé aucun recensement officiel des décisions belges comparable à la base de l'UNSW.
 
 ## La référence
 
-Bell, F., Legg, M. et McNamara, V. (2026), « Putting the GenAI back into the bottle ? Judicial regulation of generative artificial intelligence in legal proceedings », *Cambridge Forum on AI : Law and Governance*, 2, e16, p. 1-23, https://doi.org/10.1017/cfl.2026.10056 (consulté le 7 décembre 2026). Licence CC BY 4.0.
+Bell, F., Legg, M. et McNamara, V. (2026), « Putting the GenAI back into the bottle ? Judicial regulation of generative artificial intelligence in legal proceedings », *Cambridge Forum on AI : Law and Governance*, 2, e16, p. 1-23, mis en ligne le 4 septembre 2026, https://doi.org/10.1017/cfl.2026.10056 (consulté le 7 décembre 2026). Licence CC BY 4.0.
 
-Anvers, 2025/RK/12, [À VÉRIFIER : date de l'arrêt], p. 9 à 11 (extrait consulté).
+Anvers, 2025/RK/12, date non établie (un article de doctrine l'indique au 4 décembre 2025, sans pouvoir être recoupé), p. 9 à 11 (extrait consulté).
 
-AVOCATS.BE et Orde van Vlaamse Balies, « Lignes directrices à l'intention des avocat(e)s sur l'utilisation de l'intelligence artificielle », [À VÉRIFIER : date et URL].
+AVOCATS.BE et Orde van Vlaamse Balies, « Richtlijnen voor advocaten voor het gebruik van Artificiële Intelligentie » (version française dans le même document), 20 janvier 2025, p. 5 et 6, https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Digitalisering/Richtlijnen-voor-advocaten-voor-het-gebruik-van-Artifici%C3%ABle-Intelligentie.pdf (consulté le 11 décembre 2026).
 
 Les citations en anglais et en néerlandais sont reprises telles quelles des sources ; les traductions du néerlandais sont les nôtres.

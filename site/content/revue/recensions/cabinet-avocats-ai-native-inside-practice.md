@@ -1,7 +1,6 @@
 ---
-draft: true
 title: "Le cabinet d'avocats « AI-native » : un cadre utile, des preuves fragiles"
-date: 2026-11-12
+date: 2026-12-14
 description: "Cabinet d'avocats AI-native : recension du rapport d'Inside Practice (2026). Un cadre utile pour se situer, des chiffres fragiles, et rien sur l'Europe."
 objet: "article"
 oeuvre:
@@ -13,7 +12,7 @@ oeuvre:
   consulte_le: 2026-11-12
 programme: "H1"
 date_arret_recherches: 2026-11-12
-controles: "Lecture intégrale des treize chapitres, dans une copie extraite du site le 2026-11-12. Les incohérences relevées ont été vérifiées dans le texte du rapport. Les chiffres cités ne sont pas vérifiés dans leurs sources primaires, sauf les calculs refaits ici. Date de publication indiquée par le site : « juin 2026 », sans jour. Aucune relecture externe."
+controles: "Texte relu par l'auteur le 25 novembre 2026 ; passe de style du 11 décembre 2026 (tournures, sans changement de fond) non relue par l'auteur. Lecture intégrale des treize chapitres, dans une copie extraite du site le 2026-11-12. Les incohérences relevées ont été vérifiées dans le texte du rapport. Les chiffres cités ne sont pas vérifiés dans leurs sources primaires, sauf les calculs refaits ici. Date de publication indiquée par le site : « juin 2026 », sans jour. Aucune relecture externe."
 usage_ia: "Claude Opus 5.5 (novembre 2026) a été utilisé pour extraire les chiffres et les sources du rapport, relever ses incohérences internes et proposer une rédaction. L'auteur a relu le texte et vérifié les passages cités."
 licence: "CC BY 4.0"
 financement: "aucun"
@@ -34,11 +33,11 @@ La définition retenue est plus prudente que le titre ne le laisse croire. Le ca
 
 Trois outils du rapport nous paraissent directement utilisables, y compris par un cabinet de petite taille.
 
-Le premier est la segmentation de la tarification par type de travail (chapitre 7). Le rapport refuse l'idée d'une disparition de l'heure facturable et propose de garder l'horaire pour le travail sur mesure à fort enjeu, de passer au forfait ou au prix unitaire pour le travail répétable, aux services gérés pour le volume et à l'abonnement pour la veille et le conseil récurrent. C'est la position la plus mesurée du rapport, et à notre sens la plus juste.
+Il y a d'abord la segmentation de la tarification par type de travail (chapitre 7). Le rapport refuse l'idée d'une disparition de l'heure facturable et propose de garder l'horaire pour le travail sur mesure à fort enjeu, de passer au forfait ou au prix unitaire pour le travail répétable, aux services gérés pour le volume et à l'abonnement pour la veille et le conseil récurrent. C'est la position la plus mesurée du rapport, et à notre sens la plus juste.
 
-Le deuxième est la répartition des tâches en quatre niveaux de risque (chapitres 4 et 6), du travail interne non confidentiel, qui demande une relecture légère, jusqu'aux actes de procédure et aux enquêtes couvertes par le secret, qui demandent une vérification des sources, des outils restreints, une traçabilité et une signature nominative. Une liste d'usages interdits complète la grille : conseil sans supervision, dépôt automatique d'un acte, données confidentielles dans un outil public, citation non vérifiée.
+Vient ensuite la répartition des tâches en quatre niveaux de risque (chapitres 4 et 6), du travail interne non confidentiel, qui demande une relecture légère, jusqu'aux actes de procédure et aux enquêtes couvertes par le secret, qui demandent une vérification des sources, des outils restreints, une traçabilité et une signature nominative. Une liste d'usages interdits complète la grille : conseil sans supervision, dépôt automatique d'un acte, données confidentielles dans un outil public, citation non vérifiée.
 
-Le troisième est la notion de critères d'arrêt (chapitre 11) : un projet pilote s'arrête ou se redessine s'il produit des résultats peu fiables, impose une charge de relecture excessive, viole les instructions du client, n'est pas adopté ou n'améliore pas l'économie du dossier. La formule « Kill criteria preserve credibility and prevent transformation theater » résume bien l'idée.
+Reste la notion de critères d'arrêt (chapitre 11) : un projet pilote s'arrête ou se redessine s'il produit des résultats peu fiables, impose une charge de relecture excessive, viole les instructions du client, n'est pas adopté ou n'améliore pas l'économie du dossier. La formule « Kill criteria preserve credibility and prevent transformation theater » résume bien l'idée.
 
 ## Un appareil de preuves qui ne tient pas ce qu'il annonce
 
@@ -62,13 +61,13 @@ Nous ajoutons un élément de contexte que le rapport ne mentionne pas : son é
 
 Le rapport est entièrement construit sur deux marchés, les États-Unis et l'Angleterre. Sur les chapitres consacrés au marché, à l'organisation, à la technologie, à la gouvernance, au personnel, aux domaines de pratique, aux clients, à la feuille de route et aux scénarios, le RGPD n'apparaît pas, la Belgique et la France non plus, et le secret professionnel n'est jamais nommé en tant que tel. Le règlement européen sur l'intelligence artificielle est mentionné dans un chapitre, au détour d'une liste de référentiels. Le secret est traité exclusivement sous l'angle du « privilege » américain, de l'opinion 512 de l'American Bar Association et d'une décision fédérale de New York.
 
-Cette absence n'est pas un détail, parce que le modèle que décrit le rapport en dépend. Le rapport l'écrit lui-même au chapitre 12 : « The decisive constraint is structural rather than ethical ». Dans la plupart des États américains, la règle 5.4 du modèle de l'American Bar Association interdit la détention d'un cabinet par des non-avocats, et le rapport explique que les cabinets AI-native qu'il cite ont pu se financer grâce aux exceptions de l'Arizona et du Legal Services Act anglais de 2007. Norm Law est soutenu par Blackstone, Bain Capital et Vanguard ; Crosby par Sequoia. Le chapitre 7 reprend à son compte la thèse de Bloomberg Law selon laquelle la voie la plus directe vers le cabinet AI-native passe par le capital extérieur.
+Cette absence compte, parce que le modèle que décrit le rapport en dépend. Le rapport l'écrit lui-même au chapitre 12 : « The decisive constraint is structural rather than ethical ». Dans la plupart des États américains, la règle 5.4 du modèle de l'American Bar Association interdit la détention d'un cabinet par des non-avocats, et le rapport explique que les cabinets AI-native qu'il cite ont pu se financer grâce aux exceptions de l'Arizona et du Legal Services Act anglais de 2007. Norm Law est soutenu par Blackstone, Bain Capital et Vanguard ; Crosby par Sequoia. Le chapitre 7 reprend à son compte la thèse de Bloomberg Law selon laquelle la voie la plus directe vers le cabinet AI-native passe par le capital extérieur.
 
 Le lecteur belge doit donc se poser une question que le rapport ne pose pas : que reste-t-il du modèle lorsque ce capital n'est pas disponible ? Nous n'y répondons pas ici. Elle demande d'examiner les règles déontologiques belges sur l'exercice en société et la détention du capital, texte à l'appui, et fera l'objet d'une note distincte dans les Perspectives.
 
 ## Ce qu'un cabinet belge peut en retenir
 
-Lu avec ces réserves, le rapport reste utile, à condition de le prendre pour ce qu'il est : une grille de lecture pour se situer, pas une démonstration.
+Lu avec ces réserves, le rapport reste utile comme grille de lecture pour se situer, et ne démontre rien.
 
 Un cabinet de cinq à vingt avocats n'a pas de pyramide de collaborateurs à protéger ni de budget de 500 millions de dollars à engager, et la plupart des recommandations du rapport (comité de pilotage avec un responsable de la sécurité informatique, fonction de veille concurrentielle, référentiel vectorisé de tout l'historique du cabinet) ne le concernent pas. Trois éléments, en revanche, se transposent sans effort : classer ses prestations par type de travail avant de choisir un mode de tarification, écrire une règle de répartition des tâches par niveau de risque, et fixer à l'avance les critères qui feront arrêter un essai.
 

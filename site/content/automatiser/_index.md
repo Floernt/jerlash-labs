@@ -1,6 +1,6 @@
 ---
-draft: true
 title: "Automatiser une prestation"
+publishDate: 2027-01-04
 description: "Deux grilles pratiques pour décider quelles prestations d'un cabinet d'avocats automatiser, et comment les proposer."
 ---
 

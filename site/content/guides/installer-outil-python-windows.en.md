@@ -6,7 +6,7 @@ niveau: "debutant"
 derniere_verification: 2026-10-31
 slug: "install-python-tool-windows"
 traduction:
-  source: "151702bffc25afc4cd83d0e2e02fc0b3a71e0331"
+  source: "4750444385a9ea562f5477ab5addc662fe3a4020"
 ---
 
 By the end of this guide, you will have installed a jerlash.labs tool on your Windows computer, checked that the downloaded file is indeed the one that was published, and run the tool.
@@ -41,7 +41,7 @@ The jerlash.labs tools are written in Python, a free and very widely used langua
 
 6. Compare the string of characters shown under `Hash` with the SHA-256 hash given on the tool page. Upper and lower case do not matter. If the two differ, do not use the file: delete it and report it.
 
-The hash is a kind of digital signature of the file: the slightest change to the file produces a completely different hash. This check guarantees that you have exactly the published file, and not a version altered along the way.
+The hash is a kind of digital signature of the file: the slightest change to the file produces a completely different hash. This check establishes that you have exactly the published file, and not a version altered along the way.
 
 ### Unzipping and running
 

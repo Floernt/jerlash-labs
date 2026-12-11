@@ -38,7 +38,7 @@ Les outils de jerlash.labs sont écrits en Python, un langage gratuit et très r
 
 6. Comparez la suite de caractères affichée sous `Hash` avec l'empreinte SHA-256 indiquée sur la fiche de l'outil. Les majuscules ne comptent pas. Si les deux diffèrent, n'utilisez pas le fichier : supprimez-le et signalez-le.
 
-L'empreinte est une sorte de signature numérique du fichier : la moindre modification du fichier donne une empreinte complètement différente. Cette vérification garantit que vous avez exactement le fichier publié, et non une version altérée en chemin.
+L'empreinte est une sorte de signature numérique du fichier : la moindre modification du fichier donne une empreinte complètement différente. Cette vérification établit que vous avez exactement le fichier publié, et non une version altérée en chemin.
 
 ### Décompresser et lancer
 
