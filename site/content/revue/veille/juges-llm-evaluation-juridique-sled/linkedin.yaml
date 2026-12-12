@@ -1,0 +1,17 @@
+format: illustration
+titre: "Juges LLM en droit : ce que mesure l'étude SLED"
+alt: "Illustration de l'étude SLED : des modèles correcteurs stables avec eux-mêmes (ICC 0,92) mais en désaccord entre eux sur l'exactitude (0,42)."
+post: |
+  J'ai lu SLED, un préprint déposé sur arXiv le 30 novembre 2026 par trois chercheurs de Riyad et de Cardiff.
+
+  L'étude teste des modèles d'IA comme correcteurs de réponses juridiques.
+
+  Le terrain : 125 questions en arabe sur la loi koweïtienne de 2010 sur le travail, tirées de décisions sous abonnement et d'un ouvrage imprimé. Quatre modèles répondent, puis notent toutes les réponses, les leurs comprises, trois fois.
+
+  Chaque modèle est très stable avec lui-même (ICC moyen de 0,92). Mais les modèles s'accordent mal entre eux sur l'exactitude juridique (0,42).
+
+  Autre mesure : quand la recherche ne retrouve aucun article de loi pertinent, la note d'exactitude perd 1,5 point sur cinq.
+
+  Les auteurs listent leurs limites : un seul expert pour la vérification humaine, une seule réponse par question, quatre modèles et une seule loi.
+
+  L'article reprend le protocole, les résultats et ces limites. Lien en commentaire.
