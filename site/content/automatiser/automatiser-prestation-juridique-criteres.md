@@ -6,7 +6,7 @@ date: 2027-01-04
 weight: 10
 ---
 
-Chaque semaine, un avocat entrepreneur nous pose une variante de la même question : « Est-ce que je peux automatiser ça ? » La réponse courte est parfois oui, parfois non, et la distinction n’est pas toujours là où on la croit.
+Chaque semaine, un avocat entrepreneur se pose une variante de la même question : « Est-ce que je peux automatiser ça ? » La réponse courte est parfois oui, parfois non, et la distinction n’est pas toujours là où on la croit.
 
 Avant de se lancer dans l’automatisation d’une prestation, il y a quatre variables à examiner. Elles ne donnent pas une réponse définitive, mais elles permettent d’éviter deux erreurs symétriques : automatiser ce qui ne devrait pas l’être, et ne pas automatiser ce qui pourrait l’être sans risque.
 

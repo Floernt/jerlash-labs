@@ -1,28 +1,6 @@
-# Secrets
 .env
-config-ia.json
 .env.*
-!.env.example
-*.key
-secrets/
-
-# Données de test réelles : interdites dans le dépôt
-donnees-reelles/
-*.client.*
-
-# Dépendances et build
-node_modules/
-dist/
-build/
-.venv/
 __pycache__/
-
-# Textes de tiers : originaux non redistribués (ADR-018)
-bibliotheque/sources/
-
-# Système
-.DS_Store
-Thumbs.db
-
-# Archives des outils, reconstruites par scripts/empaqueter.py
+*.pyc
 site/static/telechargements/
+public/

@@ -277,3 +277,65 @@ main:focus { outline: none; }
 /* Rubrique Recherche : sections rapprochées du chapeau (programmes, puis projets) */
 .recherche-section { padding-top: var(--space-12); gap: var(--space-8); }
 .recherche-section .filtres { margin-bottom: 0; }
+
+/* Page du pack de skills avocat (ADR-038) : héros avec formulaire, blocs, barres SVG, références */
+.pack-mono { font-family: var(--font-mono); font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.pack-heros { padding-top: var(--space-12); }
+.pack-heros__grille { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-12); align-items: start; }
+.pack-heros__titre { font-size: clamp(40px, 5.4vw, 68px); line-height: 1.04; margin: var(--space-4) 0 var(--space-6); max-width: 18ch; }
+.pack-heros__bande { margin-top: var(--space-8); height: 300px; }
+.pack-chiffres { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); margin: 0; padding: var(--space-6) 0 0; border-top: var(--stroke-hairline) solid var(--line); }
+.pack-chiffres div { display: flex; flex-direction: column; gap: 6px; }
+.pack-chiffres dt { font-size: 28px; line-height: 32px; font-weight: 600; letter-spacing: -.02em; }
+.pack-chiffres dd { margin: 0; color: var(--ink-muted); }
+.pack-inscription { background: var(--paper-raised); border: var(--stroke-hairline) solid var(--line); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); }
+.pack-inscription h2 { margin: 0; font-size: 28px; line-height: 32px; font-weight: 600; letter-spacing: -.02em; }
+.pack-inscription__sous, .pack-retour { margin: 0; font-size: 14px; line-height: 22px; color: var(--ink-muted); }
+.pack-champ { display: flex; flex-direction: column; gap: 6px; }
+.pack-champ label { color: var(--ink-muted); }
+.pack-champ input, .pack-champ select { font: 16px/24px var(--font-sans); color: var(--ink); background: var(--paper); border: var(--stroke-hairline) solid var(--line-strong); border-radius: var(--radius-0); padding: 10px 12px; min-height: 46px; width: 100%; }
+.pack-champ input:hover, .pack-champ select:hover { border-color: var(--ink); }
+.pack-coche { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 22px; }
+.pack-coche input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--brique); }
+.pack-inscription .ia-btn { justify-content: center; min-height: 46px; }
+.pack-inscription .ia-btn:disabled { opacity: .5; cursor: not-allowed; }
+.pack-piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.pack-petit { margin: 0; font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+.pack-blocs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: var(--space-6); }
+.pack-blocs .ia-card__thumb { height: 96px; }
+.pack-blocs .ia-card__title { font-size: 22px; }
+.pack-blocs__liste { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 22px; color: var(--ink-muted); }
+.pack-blocs__liste li { padding: 6px 0; border-top: var(--stroke-hairline) solid var(--line); }
+.pack-blocs__liste li:first-child { border-top: 0; }
+.pack-profil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: start; }
+.pack-barres h3 { margin: 0 0 var(--space-6); font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.01em; }
+.pack-barre { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) 2.4em; gap: var(--space-3); align-items: center; padding: 7px 0; border-top: var(--stroke-hairline) solid var(--line); font-size: 14px; line-height: 22px; }
+.pack-barre__piste { display: block; width: 100%; height: 12px; background: var(--paper-sunk); }
+.pack-barre__piste rect { fill: var(--brique); }
+.pack-barre--tous .pack-barre__piste rect { fill: var(--bleu); }
+.pack-barre__n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.pack-barres .pack-petit { margin-top: var(--space-3); }
+.pack-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-6); }
+.pack-note { grid-template-columns: 1fr; }
+.pack-refs summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ink); }
+.pack-refs summary:hover { color: var(--brique-text); }
+.pack-tableau { overflow-x: auto; margin-top: var(--space-4); }
+.pack-tableau table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 24px; }
+.pack-tableau th, .pack-tableau td { border: var(--stroke-hairline) solid var(--line); padding: var(--space-2) var(--space-3); text-align: left; vertical-align: top; }
+.pack-tableau th { background: var(--paper-sunk); font-weight: 600; }
+.pack-installation { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-12); align-items: start; }
+.pack-donnees { margin-top: var(--space-24); padding-top: var(--space-8); border-top: var(--stroke-hairline) solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-8); }
+.pack-donnees p { margin: 0 0 var(--space-3); font-size: 14px; line-height: 22px; color: var(--ink-muted); max-width: 72ch; }
+@media (max-width: 900px) {
+  .pack-heros__grille, .pack-profil, .pack-installation { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) { .pack-donnees { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .pack-heros__bande { height: 200px; } }
+@media (max-width: 600px) {
+  .pack-tableau table { font-size: 13px; }
+  .pack-tableau thead { display: none; }
+  .pack-tableau tr { display: grid; border-bottom: var(--stroke-hairline) solid var(--line); padding: 6px 0; }
+  .pack-tableau td { border: 0; padding: 2px 0; display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 8px; }
+  .pack-tableau td::before { content: attr(data-l); color: var(--ink-muted); }
+}
+@media (max-width: 480px) { .pack-barre { grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr) 2.2em; } }
