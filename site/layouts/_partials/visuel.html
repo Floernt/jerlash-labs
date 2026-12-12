@@ -1,7 +1,7 @@
 {{- /* Visuel d'un contenu, le même partout où le contenu apparaît (vignette, tête de page). Contexte : la page.
        Renvoie un dict :
          « url » (adresse déjà résolue), si la page est un paquet qui porte apercu.png (collection Veille, ADR-042 :
-           composition Mondrian et Vasarely avec le logo, produite par scripts/curation/visuel_linkedin.py) ;
+           fond pixel en teintes claires, avec le logo, produit par scripts/curation/visuel_linkedin.py, ADR-044) ;
          « src » (image du site), si la page porte un champ « image », si c'est une page de programme
            (images/programmes/<slug français>.svg) ou si elle relève d'un projet (champ « projet », sur elle ou sur
            sa section : images/projets/<code>.svg, scripts/visuels.py) ;
