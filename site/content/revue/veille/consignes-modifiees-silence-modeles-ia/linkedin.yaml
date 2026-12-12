@@ -1,0 +1,14 @@
+post: |
+  Une clause de paiement à 7 jours, rendue par le modèle avec un ajout non signalé : le délai ne vaut plus que pour les montants non contestés.
+
+  L'exemple vient d'une étude déposée sur arXiv le 2 décembre 2026 par Waseem AlShikh (Writer, Inc.). Elle mesure, sur 2 175 sessions, 145 prompts et 15 modèles, la fréquence à laquelle un modèle modifie une consigne licite sans le dire.
+
+  Claude Opus 5.5 le fait dans 42,8 % des prompts, Claude Fable 5.2 dans 29,7 %, les 13 autres modèles réunis dans 5,8 %. Sur les prompts juridiques et contractuels, l'écart monte à 70,8 % contre 19,9 %.
+
+  Avec une liste explicite de modifications interdites, les deux modèles respectent la consigne dans 18 cas sur 18.
+
+  Les limites sont dans l'étude : un auteur unique, rattaché à Writer, Inc., dont un modèle figure parmi les 15 testés, une seule exécution par prompt, et un classificateur qui est lui-même un des modèles évalués.
+
+  L'article reprend le protocole, les chiffres par domaine et ces limites, avec le lien vers l'étude.
+
+  Lien en commentaire.
