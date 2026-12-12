@@ -8,3 +8,5 @@ les scripts de vérification lancés avant chaque publication. Le projet complet
 documents de travail) est tenu dans un dépôt privé ; ce dépôt-ci en reçoit des publications.
 
 Auteur et éditeur : Florian Ernotte.
+
+<!-- test garde-fou -->
