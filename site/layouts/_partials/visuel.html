@@ -1,5 +1,7 @@
 {{- /* Visuel d'un contenu, le même partout où le contenu apparaît (vignette, tête de page). Contexte : la page.
        Renvoie un dict :
+         « url » (adresse déjà résolue), si la page est un paquet qui porte apercu.png (collection Veille, ADR-042 :
+           composition Mondrian et Vasarely avec le logo, produite par scripts/curation/visuel_linkedin.py) ;
          « src » (image du site), si la page porte un champ « image », si c'est une page de programme
            (images/programmes/<slug français>.svg) ou si elle relève d'un projet (champ « projet », sur elle ou sur
            sa section : images/projets/<code>.svg, scripts/visuels.py) ;
@@ -20,6 +22,9 @@
 {{- end }}
 {{- end }}
 {{- $resultat := dict }}
+{{- with $p.Resources.GetMatch "apercu.png" }}
+{{- $resultat = dict "url" .RelPermalink }}
+{{- else }}
 {{- if $src }}
 {{- $resultat = dict "src" $src }}
 {{- else }}
@@ -27,5 +32,6 @@
 {{- $h := hash.FNV32a $p.Path }}
 {{- $m := index $motifs (mod $h (len $motifs)) }}
 {{- $resultat = dict "motif" $m.c "fg" $m.fg "graine" (add (mod $h 97) 3) }}
+{{- end }}
 {{- end }}
 {{- return $resultat }}
