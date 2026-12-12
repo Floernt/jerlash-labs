@@ -19,6 +19,7 @@ Un juriste qui travaille avec un outil d'IA délègue quelque chose. Parfois l'e
 - **Savoirs et apprentissage** : ce que l'usage répété fait à la compétence et à la capacité d'agir sans assistance.
 - **Confiance et biais d'automatisation** : quand une réponse plausible, une interface soignée ou le vocabulaire employé font accepter une erreur.
 - **Organisation et pouvoir d'agir** : si le temps, les objectifs et la hiérarchie laissent vraiment la possibilité de contester l'outil.
+- **Coût humain** : la charge mentale, le temps non facturable et les tensions avec les clients, les confrères et les juridictions que l'usage de l'IA fait naître, chez celui qui l'utilise comme chez celui qui en subit l'usage par d'autres.
 - **Responsabilité et justification** : comment garder une décision motivée dont l'auteur s'est approprié le raisonnement.
 
 ## Où en est le programme

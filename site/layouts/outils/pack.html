@@ -1,0 +1,178 @@
+{{- /* Page du pack de skills avocat (ADR-038) : texte dans le front matter, aucun script propre,
+   aucun style en ligne. Le formulaire part directement vers Brevo (formulaire HTML ordinaire) ;
+   la CSP de baseof.html n'ouvre form-action qu'à l'origine de .Params.formulaire.action.
+   Tant que cette adresse n'est pas une URL https, le formulaire est affiché mais inactif.
+   Fonds pixel : bundle.js du design system (ADR-022). */ -}}
+{{ define "main" }}
+{{- $p := .Params }}
+{{- $f := $p.formulaire }}
+{{- $actif := hasPrefix $f.action "https://" }}
+{{- $i := $p.inscription }}
+<div class="conteneur">
+
+  <section class="pack-heros" aria-labelledby="titre-pack">
+    <div class="pack-heros__grille">
+      <div>
+        {{- with $p.heros }}
+        <p class="ia-eyebrow">{{ .surtitre }}</p>
+        <h1 class="ia-hero__title pack-heros__titre" id="titre-pack">{{ .titre }}{{ with .suite }} <span>{{ . }}</span>{{ end }}</h1>
+        <p class="ia-hero__lead">{{ .texte }}</p>
+        {{- with .note_langue }}
+        <p class="pack-petit">{{ . }}</p>
+        {{- end }}
+        <dl class="pack-chiffres">
+          {{- range .chiffres }}
+          <div><dt>{{ .valeur }}</dt><dd class="pack-mono">{{ .libelle }}</dd></div>
+          {{- end }}
+          {{- with $p.mise_a_jour }}
+          <div><dt>{{ partial "date.html" . }}</dt><dd class="pack-mono">{{ T "mise_a_jour" }}</dd></div>
+          {{- end }}
+        </dl>
+        {{- end }}
+      </div>
+
+      <form class="pack-inscription" id="inscription"{{ if $actif }} method="post" action="{{ $f.action }}"{{ end }}>
+        <p class="ia-eyebrow">{{ $i.surtitre }}</p>
+        <h2>{{ $i.titre }}</h2>
+        <p class="pack-inscription__sous">{{ $i.texte }}</p>
+        <div class="pack-champ"><label class="pack-mono" for="f-prenom">{{ $i.prenom }}</label><input id="f-prenom" name="{{ $f.champs.prenom }}" autocomplete="given-name" maxlength="60"></div>
+        <div class="pack-champ"><label class="pack-mono" for="f-email">{{ $i.email }}</label><input id="f-email" name="{{ $f.champs.email }}" type="email" autocomplete="email" required maxlength="120"></div>
+        <div class="pack-champ"><label class="pack-mono" for="f-profil">{{ $i.profil }}</label>
+          <select id="f-profil" name="{{ $f.champs.profil }}"><option value="">{{ $i.profil_vide }}</option>{{ range $i.profils }}<option>{{ . }}</option>{{ end }}</select></div>
+        <label class="pack-coche" for="f-accord"><input id="f-accord" name="{{ $f.champs.accord }}" value="1" type="checkbox" required><span>{{ $i.accord }}</span></label>
+        <label class="pack-coche" for="f-lettre"><input id="f-lettre" name="{{ $f.champs.lettre }}" value="1" type="checkbox"><span>{{ $i.lettre }}</span></label>
+        <div class="pack-piege" aria-hidden="true"><label for="f-piege">-</label><input id="f-piege" name="{{ $f.champs.piege }}" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="locale" value="{{ $f.locale }}">
+        <button class="ia-btn ia-btn--brique" type="submit"{{ if not $actif }} disabled{{ end }}>{{ $i.bouton }} <span class="ia-btn__arrow" aria-hidden="true">→</span></button>
+        {{- if not $actif }}
+        <p class="pack-retour" role="status">{{ $i.inactif }}</p>
+        {{- end }}
+        <p class="pack-petit">{{ $i.note }}</p>
+      </form>
+    </div>
+    <div class="ia-hero__band pack-heros__bande ia-pixel" data-pixel="orbe" data-fg="paper" data-bg="brique" data-cell="pixel-moyen" data-pointer="true" aria-hidden="true"></div>
+  </section>
+
+  {{- with $p.pack }}
+  <section class="accueil-section" id="pack" aria-labelledby="titre-blocs">
+    <div class="accueil-section__tete">
+      <div>
+        <p class="ia-eyebrow">{{ .surtitre }}</p>
+        <h2 class="accueil-section__titre" id="titre-blocs">{{ .titre }}</h2>
+        <p class="accueil-section__chapeau">{{ .chapeau }}</p>
+      </div>
+    </div>
+    {{- $unite := .unite }}
+    <div class="pack-blocs">
+      {{- range .blocs }}
+      <article class="ia-card">
+        <div class="ia-card__thumb pack-blocs__visuel ia-pixel" data-pixel="{{ .motif }}" data-fg="{{ .couleur }}" data-bg="paper" data-cell="pixel-fin" aria-hidden="true"></div>
+        <h3 class="ia-card__title">{{ .titre }}</h3>
+        <ul class="pack-blocs__liste">{{ range .skills }}<li>{{ . }}</li>{{ end }}</ul>
+        <div class="ia-card__foot"><span class="ia-tag">{{ len .skills }} {{ $unite }}</span></div>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with $p.profil }}
+  <section class="accueil-section" id="profil" aria-labelledby="titre-profil">
+    <div class="accueil-section__tete">
+      <div>
+        <p class="ia-eyebrow">{{ .surtitre }}</p>
+        <h2 class="accueil-section__titre" id="titre-profil">{{ .titre }}</h2>
+      </div>
+    </div>
+    <div class="pack-profil">
+      <ol class="liste-numerotee">
+        {{- range $n, $e := .etapes }}
+        <li><span class="liste-numerotee__rang">{{ printf "%02d" (add $n 1) }}</span><div><h3>{{ $e.titre }}</h3><p>{{ $e.texte }}</p></div></li>
+        {{- end }}
+      </ol>
+      <div class="pack-barres">
+        <h3>{{ .barres_titre }}</h3>
+        {{- $total := .total }}
+        {{- range .sections }}
+        {{- $n := index . 1 }}
+        <div class="pack-barre{{ if eq $n $total }} pack-barre--tous{{ end }}">
+          <span>{{ index . 0 }}</span>
+          <svg class="pack-barre__piste" viewBox="0 0 {{ $total }} 1" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{ $n }}" height="1"/></svg>
+          <span class="pack-barre__n">{{ $n }}</span>
+        </div>
+        {{- end }}
+        <p class="pack-petit">{{ .barres_note }}</p>
+      </div>
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with $p.garde_fous }}
+  <section class="accueil-section" id="garde-fous" aria-labelledby="titre-garde-fous">
+    <div class="accueil-section__tete">
+      <div>
+        <p class="ia-eyebrow">{{ .surtitre }}</p>
+        <h2 class="accueil-section__titre" id="titre-garde-fous">{{ .titre }}</h2>
+        <p class="accueil-section__chapeau">{{ .chapeau }}</p>
+      </div>
+    </div>
+    <div class="pack-notes">
+      {{- range .notes }}
+      <div class="ia-note pack-note{{ with .variante }} ia-note--{{ . }}{{ end }}"><div><p class="ia-note__title">{{ .titre }}</p><p>{{ .texte }}</p></div></div>
+      {{- end }}
+    </div>
+    <details class="pack-refs">
+      <summary class="pack-mono">{{ .refs_titre }}</summary>
+      {{- $col := .refs_colonnes }}
+      <div class="pack-tableau"><table>
+        <thead><tr><th>{{ index $col 0 }}</th><th>{{ index $col 1 }}</th></tr></thead>
+        <tbody>
+          {{- range .refs }}
+          <tr><td data-l="{{ index $col 0 }}">{{ index . 0 }}</td><td data-l="{{ index $col 1 }}">{{ index . 1 }}</td></tr>
+          {{- end }}
+        </tbody>
+      </table></div>
+    </details>
+  </section>
+  {{- end }}
+
+  {{- with $p.mise_en_route }}
+  <section class="accueil-section" aria-labelledby="titre-mise-en-route">
+    <div class="accueil-section__tete">
+      <div>
+        <p class="ia-eyebrow">{{ .surtitre }}</p>
+        <h2 class="accueil-section__titre" id="titre-mise-en-route">{{ .titre }}</h2>
+      </div>
+      <a class="ia-btn ia-btn--ghost" href="#inscription">{{ .bouton }} <span class="ia-btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="pack-installation">
+      <ol class="liste-numerotee">
+        {{- range $n, $e := .etapes }}
+        <li><span class="liste-numerotee__rang">{{ printf "%02d" (add $n 1) }}</span><div><h3>{{ $e.titre }}</h3><p>{{ $e.texte }}</p></div></li>
+        {{- end }}
+      </ol>
+      <div class="ia-code">
+        <div class="ia-code__head"><span>{{ .demande_titre }}</span></div>
+        <pre>{{ .demande }}</pre>
+      </div>
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with $p.donnees }}
+  <section class="pack-donnees" aria-labelledby="titre-donnees">
+    <p class="ia-eyebrow" id="titre-donnees">{{ .surtitre }}</p>
+    <div>
+      {{- range .paragraphes }}
+      <p>{{ . }}</p>
+      {{- end }}
+      {{- with .page }}
+      <p>{{ . }}</p>
+      {{- end }}
+      <p>{{ .licence }}</p>
+    </div>
+  </section>
+  {{- end }}
+
+</div>
+{{ end }}

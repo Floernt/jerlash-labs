@@ -7,7 +7,7 @@ layout: "programme"
 programme: "H1"
 weight: 1
 traduction:
-  source: "2e3019f8e3ad79f47447580d30e91d885486d751"
+  source: "64337b5c385c40af77cdc46a062fd9c132f1113f"
 ---
 
 ## The question
@@ -21,6 +21,7 @@ A lawyer who works with an AI tool delegates something. Sometimes the execution 
 - **Knowledge and learning**: what repeated use does to competence and to the ability to act without assistance.
 - **Trust and automation bias**: when a plausible answer, a polished interface or the vocabulary used leads people to accept an error.
 - **Organisation and agency**: whether time, targets and hierarchy really leave room to challenge the tool.
+- **Human cost**: the mental load, the unbillable time and the tensions with clients, fellow lawyers and courts that the use of AI gives rise to, both for those who use it and for those who bear its use by others.
 - **Responsibility and justification**: how to keep a reasoned decision whose author has made the reasoning their own.
 
 ## Where the programme stands
