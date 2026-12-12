@@ -83,6 +83,7 @@ niveau_avance: "Advanced"
 sommaire_toolkit: "Pages of the toolkit"
 
 recension: "Review"
+sources: "Sources"
 recensions_objet: "Reviews: {{ . }}"
 oeuvre_recensee: "Work reviewed"
 objet_livre: "Book"

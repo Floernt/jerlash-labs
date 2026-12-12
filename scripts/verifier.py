@@ -195,6 +195,15 @@ def verifier_visuels() -> None:
     etape(r.returncode == 0, r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr.strip())
 
 
+def verifier_curation() -> None:
+    print("\n[4 quinquies] Articles de la collection Veille (ADR-042)")
+    r = lancer([sys.executable, "scripts/verifier_curation.py"])
+    sortie = r.stdout.strip().splitlines()
+    if r.returncode:
+        print("\n".join(sortie[:-1]))
+    etape(r.returncode == 0, sortie[-1] if sortie else r.stderr.strip())
+
+
 def verifier_marqueurs(publication: bool) -> None:
     print("\n[5] Marqueurs de travail dans ce qui sera publié")
     trouves = []
@@ -235,6 +244,7 @@ def main(argv=None) -> int:
     verifier_site(args.exiger_hugo)
     verifier_typographie()
     verifier_visuels()
+    verifier_curation()
     verifier_traductions()
     verifier_marqueurs(args.publication)
     echecs = [m for ok, m in resultats if not ok]

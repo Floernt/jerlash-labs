@@ -20,6 +20,7 @@
       <div class="prose">
         {{ .Content }}
       </div>
+      {{ partial "sources-veille.html" . }}
       {{- if or .PrevInSection .NextInSection }}
       <nav class="suite-textes" aria-label="{{ .Parent.Title }}">
         {{- with .PrevInSection }}<a class="suite-textes__lien" href="{{ .RelPermalink }}"><span class="ia-eyebrow">← {{ T "texte_precedent" }}</span><span class="suite-textes__titre">{{ .Title }}</span></a>{{ else }}<span></span>{{ end }}
