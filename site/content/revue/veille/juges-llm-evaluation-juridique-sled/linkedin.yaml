@@ -10,7 +10,7 @@ post: |
 
   Chaque modèle est très stable avec lui-même (ICC moyen de 0,92). Mais les modèles s'accordent mal entre eux sur l'exactitude juridique (0,42).
 
-  Autre mesure : quand la recherche ne retrouve aucun article de loi pertinent, la note d'exactitude perd 1,5 point sur cinq.
+  Autre mesure : les questions pour lesquelles la recherche n'a retrouvé aucun article de loi pertinent obtiennent une note d'exactitude inférieure de 1,5 point sur cinq.
 
   Les auteurs listent leurs limites : un seul expert pour la vérification humaine, une seule réponse par question, quatre modèles et une seule loi.
 
