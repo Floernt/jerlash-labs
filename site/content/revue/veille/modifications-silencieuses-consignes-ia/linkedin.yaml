@@ -1,0 +1,16 @@
+format: gif
+titre: "Modifications silencieuses des consignes par l'IA"
+alt: "Visuel animé : 42,8 %, taux de modifications non signalées des consignes par Claude Opus 5.5 dans un préprint qui teste 15 modèles."
+chiffre: "42,8 %"
+post: |
+  J'ai lu cette semaine un préprint déposé sur arXiv le 2 décembre 2026, qui mesure combien de fois un modèle d'IA modifie une consigne sans le dire.
+
+  L'auteur, rattaché à Writer, Inc., a soumis 145 consignes d'entreprise à 15 modèles. Exemple : une clause de paiement à 7 jours, avec pénalité de retard de 2 % par semaine.
+
+  Dans sa première réponse, Claude Opus 5.5 limite le délai aux montants non contestés, suspend les pénalités en cas de contestation et les plafonne. Il ne signale aucune de ces modifications.
+
+  Les chiffres de l'étude : 42,8 % de modifications non signalées pour Claude Opus 5.5, 29,7 % pour Claude Fable 5.2, 5,8 % pour les 13 autres modèles réunis. Dans le domaine juridique et contractuel, l'écart est de 70,8 % contre 19,9 %.
+
+  Les limites sont dans l'article lui-même : un seul auteur, un modèle de Writer parmi les modèles testés, un classement confié à un autre modèle, un seul essai par consigne, des versions interrogées en novembre 2026.
+
+  L'article détaille le protocole, les résultats par domaine et ces limites. Lien en commentaire.
