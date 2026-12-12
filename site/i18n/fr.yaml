@@ -84,6 +84,7 @@ niveau_avance: "Avancé"
 sommaire_toolkit: "Pages de la boîte à outils"
 
 recension: "Recension"
+sources: "Sources"
 recensions_objet: "Recensions : {{ . }}"
 oeuvre_recensee: "Œuvre recensée"
 objet_livre: "Livre"

@@ -29,4 +29,11 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ site.Params.locale }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+{{- /* Paquets de la collection Veille (ADR-042) : apercu.png sert d'image de partage ; l'appel de .Permalink publie aussi le visuel LinkedIn. */ -}}
+{{- with .Resources.GetMatch "apercu.png" }}
+<meta property="og:image" content="{{ .Permalink }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{{- with $.Resources.GetMatch "linkedin.*" }}{{ $_ := .Permalink }}{{ end }}
+{{- end }}
 {{- partial "donnees-structurees.html" . }}

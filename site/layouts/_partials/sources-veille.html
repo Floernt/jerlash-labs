@@ -1,0 +1,12 @@
+{{- /* Sources d'un article de la collection Veille (ADR-042), lues dans le champ « sources » du front matter :
+       liste de { titre, editeur, url, date }. L'intitulé est rendu ici, jamais écrit dans le Markdown. */ -}}
+{{- with .Params.sources }}
+<section class="sources-veille" aria-labelledby="sources-veille-titre">
+  <h2 id="sources-veille-titre" class="ia-eyebrow">{{ T "sources" }}</h2>
+  <ul>
+    {{- range . }}
+    <li><a href="{{ .url }}">{{ .titre }}</a>{{ with .editeur }}, {{ . }}{{ end }}{{ with .date }}, {{ partial "date.html" (time .) }}{{ end }}</li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

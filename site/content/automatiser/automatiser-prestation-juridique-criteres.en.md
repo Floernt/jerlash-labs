@@ -6,10 +6,10 @@ date: 2027-01-04
 weight: 10
 slug: "automating-legal-services-criteria"
 traduction:
-  source: "9544bb2d12c74cf0b147c6f0f1f16bdab58e7924"
+  source: "c9d339b9c77d07e147c5bb0e0fc7efb53e86875f"
 ---
 
-Every week, an entrepreneurial lawyer asks us a variant of the same question: “Can I automate this?” The short answer is sometimes yes, sometimes no, and the distinction is not always where you think it is.
+Every week, an entrepreneurial lawyer asks themselves a variant of the same question: “Can I automate this?” The short answer is sometimes yes, sometimes no, and the distinction is not always where you think it is.
 
 Before setting out to automate a service, there are four variables to examine. They do not give a definitive answer, but they help avoid two symmetrical mistakes: automating what should not be automated, and not automating what could be automated without risk.
 
