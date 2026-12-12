@@ -1,13 +1,15 @@
 # Construction et publication du site sur GitHub Pages (ADR-003).
 # Publication bloquée tant que des marqueurs [À COMPLÉTER] / [À VÉRIFIER] / [À DÉCIDER] subsistent.
-# Reconstruction hebdomadaire : l'avertissement des guides anciens est calculé à la construction.
+# Reconstruction chaque jour ouvrable à 04:00 UTC : met en ligne les articles de veille datés du jour (Hugo ne construit
+# pas une page datée du futur, ADR-045), avant le premier post LinkedIn (7 h 01, heure de Bruxelles) ; l'avertissement
+# des guides anciens est calculé à la construction.
 name: Publication
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 5 * * 1"
+    - cron: "0 4 * * 1-5"
   workflow_dispatch:
 
 permissions:
