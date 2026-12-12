@@ -2,9 +2,9 @@
 
     python scripts/verifier_curation.py      code 1 et un message par écart, code 0 si tout passe
 
-Chaque article est un paquet de page : site/content/revue/veille/<slug>/ avec index.md, linkedin.yaml (texte du post)
-et apercu.png, l'illustration de l'article. Pas de visuel LinkedIn : le post part sans image (décision de Florian du
-2026-12-12, ADR-044). Les paquets en brouillon (draft: true) sont ignorés.
+Chaque article est un paquet de page : site/content/revue/veille/<slug>/ avec index.md et linkedin.yaml (texte du
+post), sans aucune image : le post part sans visuel et la page reçoit le fond pixel du site, comme les recensions
+(décisions de Florian du 2026-12-12, ADR-044). Les paquets en brouillon (draft: true) sont ignorés.
 Bibliothèque standard seule : le front matter est lu par un sous-ensemble de YAML suffisant pour ces fichiers.
 """
 
@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import os
 import re
-import struct
 import sys
 
 DEPOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,7 +27,6 @@ CHAMPS_OBLIGATOIRES = ("title", "date", "description", "programme", "date_arret_
                        "licence", "statut", "version")
 CHAMPS_INTERDITS = ("usage_ia", "controles")
 PROGRAMMES = ("H1", "C1", "T1", "transversal")
-APERCU = (1200, 630)  # illustration de l'article et image de partage
 OPINION = ("à notre sens", "à mon sens", "nous pensons", "nous paraît", "nous semble", "selon nous", "nous estimons",
            "à notre avis", "il nous semble", "selon moi", "à mon avis", "à mon estime", "à nos yeux", "nous considérons",
            "nous jugeons", "il faut", "il convient de", "je pense", "j'estime", "je crois")
@@ -192,27 +190,6 @@ def controler_texte(texte: str, nom: str) -> list[str]:
     return erreurs
 
 
-# --- Médias --------------------------------------------------------------------------------------------
-def dimensions(chemin: str) -> tuple[int, int] | None:
-    with open(chemin, "rb") as f:
-        tete = f.read(32)
-    if tete.startswith(b"\x89PNG\r\n\x1a\n") and tete[12:16] == b"IHDR":
-        return struct.unpack(">II", tete[16:24])
-    if tete[:6] in (b"GIF87a", b"GIF89a"):
-        return struct.unpack("<HH", tete[6:10])
-    return None
-
-
-def _verifier_medias(dossier: str) -> list[str]:
-    erreurs = []
-    apercu = os.path.join(dossier, "apercu.png")
-    if not os.path.isfile(apercu):
-        erreurs.append("apercu.png manquant (illustration de l'article et image de partage, 1200 × 630)")
-    elif dimensions(apercu) != APERCU:
-        erreurs.append(f"apercu.png : {dimensions(apercu)} au lieu de 1200 × 630")
-    return erreurs
-
-
 def _verifier_linkedin(linkedin: dict) -> list[str]:
     """linkedin.yaml ne porte que le texte du post (plus de visuel LinkedIn, ADR-044)."""
     erreurs = []
@@ -319,7 +296,6 @@ def verifier_paquet(dossier: str, autres: list[dict]) -> list[str]:
         with open(chemin_yaml, encoding="utf-8") as f:
             linkedin = lire_yaml(f.read())
         erreurs += _verifier_linkedin(linkedin)
-    erreurs += _verifier_medias(dossier)
     return erreurs
 
 
@@ -334,7 +310,7 @@ def _slugs_existants(contenu: str, exclure: str) -> set[str]:
     return slugs
 
 
-FICHIERS_PAQUET = {"index.md": 200 * 1024, "linkedin.yaml": 50 * 1024, "apercu.png": 5 * 1024 * 1024}
+FICHIERS_PAQUET = {"index.md": 200 * 1024, "linkedin.yaml": 50 * 1024}  # aucune image (ADR-044)
 
 
 def verifier_contenu_dossier(dossier: str) -> list[str]:
