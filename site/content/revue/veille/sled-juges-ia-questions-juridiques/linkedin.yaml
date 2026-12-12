@@ -1,0 +1,14 @@
+post: |
+  Quatre modèles d'IA notent des réponses juridiques. Chacun redonne presque les mêmes notes d'une série à l'autre (ICC moyen de 0,92), mais ils s'accordent mal entre eux sur l'exactitude (ICC de 0,42).
+
+  C'est le résultat principal de SLED, une étude publiée sur arXiv le 30 novembre 2026. Le corpus : 125 questions en arabe sur la loi koweïtienne de 2010 relative au travail, tirées de décisions sous abonnement et d'un commentaire imprimé, pour limiter le risque que les modèles les aient déjà vues.
+
+  GPT-4o, Qwen, LLaMA-3 et DeepSeek répondent, puis notent toutes les réponses, trois fois. Une experte juridique note à l'aveugle un échantillon de 100 réponses. Le correcteur le plus proche d'elle change selon le critère.
+
+  Quand la recherche documentaire ne retrouve aucun article de loi pertinent, la note d'exactitude moyenne tombe à 2,17 sur 5, contre 3,67.
+
+  Les auteurs limitent eux-mêmes la portée : quatre modèles, une langue, une loi, une seule génération par réponse.
+
+  L'article détaille la méthode, les chiffres et ces limites, avec le lien vers l'étude.
+
+  Lien en commentaire.
