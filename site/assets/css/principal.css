@@ -272,6 +272,7 @@ main:focus { outline: none; }
 .visuel-tete + .tete-page, .visuel-tete + .article .tete-page, .visuel-tete + .mise-en-page .tete-page { padding-top: var(--space-8); }
 @media (min-width: 1024px) { .visuel-tete + .mise-en-page .mise-en-page__cote { padding-top: var(--space-8); } }
 .ia-card__thumb--image { display: block; width: 100%; object-fit: cover; image-rendering: pixelated; }
+.visuel-apercu { object-position: left center; } /* illustration de la Veille (ADR-042) : le logo est à gauche, il reste visible si le cadre rogne en largeur */
 
 
 /* Rubrique Recherche : sections rapprochées du chapeau (programmes, puis projets) */

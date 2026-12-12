@@ -3,7 +3,7 @@
     python scripts/verifier_curation.py      code 1 et un message par écart, code 0 si tout passe
 
 Chaque article est un paquet de page : site/content/revue/veille/<slug>/ avec index.md, linkedin.yaml,
-un visuel linkedin.png, .gif ou .pdf, et apercu.png. Les paquets en brouillon (draft: true) sont ignorés.
+un visuel linkedin.png (copie d'apercu.png) ou linkedin.gif, et apercu.png, l'illustration de l'article. Les paquets en brouillon (draft: true) sont ignorés.
 Bibliothèque standard seule : le front matter est lu par un sous-ensemble de YAML suffisant pour ces fichiers.
 """
 
@@ -23,15 +23,16 @@ DESCRIPTION_MAX = 155
 CITATION_MOTS_MAX, CITATIONS_MAX = 30, 2
 INTERTITRE_MOTS_MAX = 8
 TICS_MAX = 2
-PAGE_MOTS_MAX = 20
-PAGES_MIN, PAGES_MAX = 3, 6  # pages de contenu du carrousel, hors couverture et page finale : 5 à 8 pages en tout
-GIF_MAX, PDF_MAX = 3 * 1024 * 1024, 10 * 1024 * 1024
+PHRASE_MOTS_MAX = 20
+GIF_MAX = 3 * 1024 * 1024
 CHAMPS_OBLIGATOIRES = ("title", "date", "description", "programme", "date_arret_recherches", "veille_note", "sources",
                        "licence", "statut", "version")
 CHAMPS_INTERDITS = ("usage_ia", "controles")
 PROGRAMMES = ("H1", "C1", "T1", "transversal")
-FORMATS = {"illustration": ("linkedin.png", (1200, 1200)), "gif": ("linkedin.gif", (1080, 1080)), "carrousel": ("linkedin.pdf", None)}
+# Visuel LinkedIn : l'illustration de l'article, ou un GIF à phrase ; carrousel abandonné (décision de Florian du 2026-12-12).
 APERCU = (1200, 630)
+FORMATS = {"illustration": ("linkedin.png", APERCU), "gif": ("linkedin.gif", (1080, 1080))}
+CHIFFRE = re.compile(r"\d+(?:[.,]\d+)?")
 OPINION = ("à notre sens", "à mon sens", "nous pensons", "nous paraît", "nous semble", "selon nous", "nous estimons",
            "à notre avis", "il nous semble", "selon moi", "à mon avis", "à mon estime", "à nos yeux", "nous considérons",
            "nous jugeons", "il faut", "il convient de", "je pense", "j'estime", "je crois")
@@ -134,7 +135,7 @@ def _sans_markdown(texte: str) -> str:
 
 
 def compter_mots(texte: str) -> int:
-    return len(re.findall(r"[\w’'-]+", _sans_markdown(texte), re.UNICODE))
+    return len(re.findall(r"\d+(?:[.,]\d+)*|[\w’'-]+", _sans_markdown(texte), re.UNICODE))
 
 
 def intertitres(corps: str, niveau: str = "#{2,3}") -> list[str]:
@@ -179,14 +180,15 @@ def extraire_citations(corps: str) -> list[str]:
     return citations
 
 
-def controler_texte(texte: str, nom: str, je_admis: bool = False) -> list[str]:
-    """Contrôles de voix communs au corps, au titre, à la description, au visuel et au post : pas de « je » (sauf
-    dans le post, au nom de Florian), pas de marqueur d'opinion, pas de conditionnel, pas de mention de l'IA."""
+def controler_texte(texte: str, nom: str) -> list[str]:
+    """Contrôles de voix communs au corps, au titre, à la description, au visuel et au post : pas de « je » (le post
+    aussi, relais d'information depuis le 2026-12-12), pas de marqueur d'opinion, pas de conditionnel, pas de mention
+    de l'IA."""
     erreurs = []
     for m in MENTION_IA.finditer(texte):
         erreurs.append(f"{nom} : mention de l'usage de l'IA « {m.group(0)} » (interdite, ADR-042)")
-    if not je_admis and _a_du_je(texte):
-        erreurs.append(f"{nom} : « je » interdit (article au « nous », sans opinion)")
+    if _a_du_je(texte):
+        erreurs.append(f"{nom} : « je » interdit (texte sans première personne, sans opinion)")
     for o in _opinion(texte):
         erreurs.append(f"{nom} : marqueur d'opinion « {o} »")
     for c in conditionnels(texte):
@@ -205,19 +207,14 @@ def dimensions(chemin: str) -> tuple[int, int] | None:
     return None
 
 
-def pages_pdf(chemin: str) -> int:
-    with open(chemin, "rb") as f:
-        return len(re.findall(rb"/Type\s*/Page(?!s)", f.read()))
-
-
 def _verifier_medias(dossier: str, linkedin: dict) -> list[str]:
     erreurs = []
     apercu = os.path.join(dossier, "apercu.png")
     if not os.path.isfile(apercu):
-        erreurs.append("apercu.png manquant (image de partage, 1200 × 630)")
+        erreurs.append("apercu.png manquant (illustration de l'article et image de partage, 1200 × 630)")
     elif dimensions(apercu) != APERCU:
         erreurs.append(f"apercu.png : {dimensions(apercu)} au lieu de 1200 × 630")
-    visuels = [n for n in ("linkedin.png", "linkedin.gif", "linkedin.pdf") if os.path.isfile(os.path.join(dossier, n))]
+    visuels = [n for n in ("linkedin.png", "linkedin.gif") if os.path.isfile(os.path.join(dossier, n))]
     if len(visuels) != 1:
         erreurs.append(f"un seul visuel linkedin.* attendu, trouvé : {visuels or 'aucun'}")
         return erreurs
@@ -225,48 +222,42 @@ def _verifier_medias(dossier: str, linkedin: dict) -> list[str]:
     chemin = os.path.join(dossier, nom)
     fmt = linkedin.get("format")
     if fmt not in FORMATS:
-        erreurs.append(f"linkedin.yaml : format « {fmt} » inconnu (illustration, gif ou carrousel)")
+        erreurs.append(f"linkedin.yaml : format « {fmt} » inconnu (illustration ou gif)")
         return erreurs
     attendu, taille = FORMATS[fmt]
     if nom != attendu:
         erreurs.append(f"linkedin.yaml : format « {fmt} » mais visuel {nom} (attendu : {attendu})")
         return erreurs
-    if taille and dimensions(chemin) != taille:
+    if dimensions(chemin) != taille:
         erreurs.append(f"{nom} : {dimensions(chemin)} au lieu de {taille[0]} × {taille[1]}")
+    if nom == "linkedin.png" and os.path.isfile(apercu):
+        with open(chemin, "rb") as a, open(apercu, "rb") as b:
+            if a.read() != b.read():
+                erreurs.append("linkedin.png : doit être identique à apercu.png (l'illustration du site)")
     poids = os.path.getsize(chemin)
     if nom.endswith(".gif") and poids > GIF_MAX:
         erreurs.append(f"{nom} : {poids} octets, plus de 3 Mo")
-    if nom.endswith(".pdf"):
-        if poids > PDF_MAX:
-            erreurs.append(f"{nom} : {poids} octets, plus de 10 Mo")
-        attendues = len(linkedin.get("pages") or []) + 2
-        if pages_pdf(chemin) != attendues:
-            erreurs.append(f"{nom} : {pages_pdf(chemin)} page(s), {attendues} attendues (couverture, pages, fin)")
     return erreurs
 
 
-def _verifier_linkedin(linkedin: dict) -> list[str]:
+def _verifier_linkedin(linkedin: dict, corps: str) -> list[str]:
     erreurs = []
     for cle in ("format", "titre", "alt", "post"):
         if not linkedin.get(cle):
             erreurs.append(f"linkedin.yaml : champ « {cle} » manquant")
-    fmt = linkedin.get("format")
-    if fmt == "gif" and not linkedin.get("chiffre"):
-        erreurs.append("linkedin.yaml : format gif sans « chiffre »")
-    if fmt == "carrousel":
-        pages = linkedin.get("pages") or []
-        if not PAGES_MIN <= len(pages) <= PAGES_MAX:
-            erreurs.append(f"linkedin.yaml : {len(pages)} pages de contenu, {PAGES_MIN} à {PAGES_MAX} attendues")
-        for n, p in enumerate(pages, start=1):
-            texte = p.get("texte", "") if isinstance(p, dict) else str(p)
-            if compter_mots(texte) > PAGE_MOTS_MAX:
-                erreurs.append(f"linkedin.yaml : page {n} de plus de 20 mots")
-            if not isinstance(p, dict) or not p.get("source"):
-                erreurs.append(f"linkedin.yaml : page {n} sans source")
-    textes = [str(linkedin.get(c, "")) for c in ("titre", "alt", "chiffre")]
-    textes += [p.get("texte", "") for p in linkedin.get("pages") or [] if isinstance(p, dict)]
+    if linkedin.get("format") == "gif":
+        phrase = str(linkedin.get("phrase") or "")
+        if not phrase:
+            erreurs.append("linkedin.yaml : format gif sans « phrase »")
+        elif compter_mots(phrase) > PHRASE_MOTS_MAX:
+            erreurs.append("linkedin.yaml : phrase du GIF de plus de 20 mots")
+        article = corps.translate(ESPACES)
+        for chiffre in CHIFFRE.findall(phrase.translate(ESPACES)):
+            if not re.search(rf"(?<![\d.,]){re.escape(chiffre)}(?![\d]|[.,]\d)", article):
+                erreurs.append(f"linkedin.yaml : chiffre « {chiffre} » de la phrase absent de l'article")
+    textes = [str(linkedin.get(c, "")) for c in ("titre", "alt", "phrase")]
     erreurs += controler_texte("\n".join(textes), "linkedin.yaml (texte du visuel)")
-    erreurs += controler_texte(str(linkedin.get("post", "")), "linkedin.yaml (post)", je_admis=True)
+    erreurs += controler_texte(str(linkedin.get("post", "")), "linkedin.yaml (post)")
     return erreurs
 
 
@@ -363,7 +354,7 @@ def verifier_paquet(dossier: str, autres: list[dict]) -> list[str]:
     else:
         with open(chemin_yaml, encoding="utf-8") as f:
             linkedin = lire_yaml(f.read())
-        erreurs += _verifier_linkedin(linkedin)
+        erreurs += _verifier_linkedin(linkedin, corps)
     erreurs += _verifier_medias(dossier, linkedin)
     return erreurs
 
@@ -380,7 +371,7 @@ def _slugs_existants(contenu: str, exclure: str) -> set[str]:
 
 
 FICHIERS_PAQUET = {"index.md": 200 * 1024, "linkedin.yaml": 50 * 1024, "linkedin.png": 5 * 1024 * 1024,
-                   "apercu.png": 5 * 1024 * 1024, "linkedin.gif": GIF_MAX, "linkedin.pdf": PDF_MAX}
+                   "apercu.png": 5 * 1024 * 1024, "linkedin.gif": GIF_MAX}
 
 
 def verifier_contenu_dossier(dossier: str) -> list[str]:

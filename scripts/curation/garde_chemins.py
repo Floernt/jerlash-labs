@@ -2,7 +2,7 @@
 
 Une PR de curation n'est fusionnée automatiquement que si elle ne fait qu'ajouter de nouveaux paquets
 d'articles dans la collection Veille : site/content/revue/veille/<slug>/, avec index.md et seulement les
-fichiers attendus (linkedin.yaml, linkedin.png|gif|pdf, apercu.png), en fichiers ordinaires (mode 100644).
+fichiers attendus (linkedin.yaml, linkedin.png|gif, apercu.png), en fichiers ordinaires (mode 100644).
 Toute modification, suppression, tout renommage, lien symbolique, autre nom ou autre chemin est refusé,
 de même qu'un ajout dans un paquet déjà présent sur la base.
 
@@ -19,7 +19,7 @@ import sys
 
 COLLECTION = "site/content/revue/veille/"
 MOTIF = re.compile(r"site/content/revue/veille/([a-z0-9]+(?:-[a-z0-9]+)*)/([a-z.]+)")
-NOMS = {"index.md", "linkedin.yaml", "linkedin.png", "linkedin.gif", "linkedin.pdf", "apercu.png"}
+NOMS = {"index.md", "linkedin.yaml", "linkedin.png", "linkedin.gif", "apercu.png"}  # plus de carrousel PDF (2026-12-12)
 
 
 def verifier_changements(lignes: list[str], existants: set[str]) -> list[str]:

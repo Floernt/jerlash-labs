@@ -5,7 +5,9 @@
 {{- with .page }}
 {{- $v := partial "visuel.html" . }}
 <a class="ia-card" href="{{ .RelPermalink }}"{{ with $.type }} data-type="{{ . }}"{{ end }}>
-  {{- if $v.src }}
+  {{- if $v.url }}
+  <img class="ia-card__thumb ia-card__thumb--image visuel-apercu" src="{{ $v.url }}" alt="" width="1200" height="630" loading="lazy">
+  {{- else if $v.src }}
   <img class="ia-card__thumb ia-card__thumb--image" src="{{ $v.src | relURL }}" alt="" width="600" height="400" loading="lazy">
   {{- else }}
   <div class="ia-card__thumb ia-pixel" data-pixel="{{ $v.motif }}" data-fg="{{ $v.fg }}" data-bg="paper" data-cell="pixel-fin" data-seed="{{ $v.graine }}" aria-hidden="true"></div>
