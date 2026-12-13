@@ -1,0 +1,12 @@
+post: |
+  Un programme qui applique une règle juridique est souvent noté contre la lecture de la loi de celui qui l'a écrit. LexTemporis, banc d'essai présenté sur arXiv le 18 novembre 2026 par Jinhyung Bae, le compare plutôt à ce qui s'est passé.
+
+  Le cas principal est le statut de PME en droit coréen, confronté à 10 901 déclarations annuelles de sociétés cotées, avec toutes les versions des textes. Une seule disposition transitoire de 2014, absente du texte principal de la loi, fait passer la concordance de 83 à 86 % à 89 à 90 %.
+
+  Quatre modèles de langage ont aussi écrit la règle. Pour Gemini 3.8 Flash, l'avance de la sélection de textes proposée par l'auteur sur une liste fixe d'articles est de 0,021 contre la règle de référence, et de 0,006 contre les déclarations.
+
+  L'auteur pose lui-même les limites : les déclarations sont l'appréciation des sociétés, et non une vérité juridique, et la règle de référence omet le critère d'indépendance.
+
+  L'article reprend la méthode, la disposition contestée de 2014 et les réserves de l'auteur, avec le lien vers la source.
+
+  Lien en commentaire.
