@@ -1,0 +1,14 @@
+post: |
+  Un agent d'IA réécrit les instructions de méthode d'un agent de recherche juridique à partir de ses propres erreurs. Sur des questions de droit suisse, le rappel des dispositions légales pertinentes passe de 0,262 à 0,452.
+
+  C'est la méthode SELAS, déposée sur arXiv le 8 décembre 2026 par quatre auteurs rattachés à Northeastern University, Amazon, au California Institute of Advanced Management et à Stanford.
+
+  Chaque erreur donne une leçon : un élément déclencheur dans les faits et une étape de raisonnement. Un relecteur refuse toute leçon qui cite un article ou un arrêt propre à l'exemple. Un vérificateur annule la modification si le résultat se dégrade.
+
+  Pour la jurisprudence, le rappel monte de 0,235 à 0,882, mais les arrêts cités à tort passent de 11 à 27.
+
+  L'article ne donne pas le nombre de questions de l'évaluation et ne compare pas la skill obtenue à une skill écrite par un juriste.
+
+  L'article détaille la méthode, les chiffres et ces limites, avec le lien vers l'étude.
+
+  Lien en commentaire.
