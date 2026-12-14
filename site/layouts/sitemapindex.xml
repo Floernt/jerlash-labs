@@ -1,0 +1,15 @@
+{{- /*
+  Index des sitemaps. La date de chaque langue est celle de sa page publiée la plus
+  récente, et non la date du site calculée par Hugo, qui inclut les articles programmés.
+*/ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {{- range . }}
+  <sitemap>
+    <loc>{{ .SitemapAbsURL }}</loc>
+    {{- with .RegularPages.ByLastmod.Reverse }}
+    <lastmod>{{ (index . 0).Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</lastmod>
+    {{- end }}
+  </sitemap>
+  {{- end }}
+</sitemapindex>
