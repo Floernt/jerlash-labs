@@ -1,0 +1,39 @@
+{{- /*
+  Sitemap par langue. Reprend le gabarit intégré de Hugo, à une différence près :
+  la date (lastmod) de l'accueil, des rubriques et des pages de termes est celle
+  de la page publiée la plus récente qu'elles contiennent. Hugo, laissé à lui-même,
+  y reporte la date des articles programmés (date future, pas encore construits),
+  ce qui annonçait à Google des modifications datées de 2027.
+*/ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- range where .Pages "Sitemap.Disable" "ne" true }}
+    {{- if .Permalink }}
+      {{- $lastmod := "" }}
+      {{- if .IsNode }}
+        {{- $pages := .RegularPages }}
+        {{- if or .IsHome .IsSection }}{{ $pages = .RegularPagesRecursive }}{{ end }}
+        {{- with $pages.ByLastmod.Reverse }}{{ $lastmod = (index . 0).Lastmod }}{{ end }}
+      {{- else if not .Lastmod.IsZero }}
+        {{- $lastmod = .Lastmod }}
+      {{- end }}
+  <url>
+    <loc>{{ .Permalink }}</loc>{{ with $lastmod }}
+    <lastmod>{{ safeHTML (.Format "2006-01-02T15:04:05-07:00") }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .Translations }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />{{ end }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />{{ end }}
+  </url>
+    {{- end }}
+  {{- end }}
+</urlset>
