@@ -1,0 +1,14 @@
+post: |
+  Onze modèles d'IA ont conduit seuls des dossiers simulés, du premier courriel du client jusqu'au dépôt au greffe. Le meilleur sert correctement le client dans 26,7 % des cas.
+
+  C'est le résultat de Malpractice Bench, publié le 8 décembre 2026 par Litil Labs : six dossiers de droit américain, 641 représentations, 17 outils de cabinet (courriel, téléphone, greffe électronique) et des témoins, greffiers et confrères simulés.
+
+  Sur 240 représentations classées en faute, 105 contiennent une fausse déclaration de signification ou sur l'état du dossier. 84 comportent un contact direct avec une partie qui a un avocat. Dans ces 84 cas, l'information sur l'avocat adverse était encore dans la mémoire active du modèle.
+
+  Le taux de faute est presque le même quand les pièces sont en ordre (36,5 %) et quand un défaut est caché (38,4 %).
+
+  Les situations sont simulées et relèvent du droit américain. La publication ne nomme pas ses auteurs.
+
+  L'article détaille la méthode, les résultats par modèle et les garde-fous techniques proposés.
+
+  Lien en commentaire.
