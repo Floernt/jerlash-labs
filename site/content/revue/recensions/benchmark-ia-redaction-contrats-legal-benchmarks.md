@@ -14,7 +14,7 @@ programme: "T1"
 date_arret_recherches: 2026-11-12
 controles: "Texte relu par l'auteur le 25 novembre 2026 ; passe de style et levée des points à vérifier du 11 décembre 2026 (voir ci-après) non relues par l'auteur. Les chiffres sont repris de la page de synthèse publiée par Legal Benchmarks ; le rapport complet, la liste des outils et la grille de notation n'étaient pas accessibles (page de synthèse relue le 11 décembre 2026 : aucun outil n'y est nommé). Pages de méthode et de présentation du site consultées le 2026-11-12. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire les pages du site, proposer une rédaction et structurer le texte selon l'angle retenu par l'auteur. L'auteur a relu le texte."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

@@ -3,7 +3,7 @@ title: "About"
 slug: "about"
 description: "jerlash.labs publishes articles and tools on artificial intelligence in the practice of a law firm."
 traduction:
-  source: "5f40e21f10526632b02ac3244f8e1fbf87890a77"
+  source: "20a2cfa98813d6e7fd463722551a6f80d74978de"
 ---
 ## Why jerlash.labs?
 
@@ -67,6 +67,6 @@ This twofold anchoring, historical and geographical, symbolically links the proj
 
 ## Principles
 
-- The site's texts are licensed under Creative Commons Attribution 4.0; the code of the tools will be published under the MIT licence.
+- The site's texts are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0); the code of the tools will be published under the MIT licence.
 - Each published tool will describe the data path, the tests carried out and the known limitations.
 - Nothing is charged for and nothing is sold.

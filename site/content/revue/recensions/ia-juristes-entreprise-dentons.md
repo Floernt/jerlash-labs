@@ -13,7 +13,7 @@ oeuvre:
   consulte_le: 2026-11-21
 programme: "H1"
 date_arret_recherches: 2026-11-21
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 
 ---
 Le cabinet Dentons a publié en octobre 2026, dans sa série *Leading Edge*, un rapport de 31 pages intitulé *From AI Adoption to AI Advantage*. Il est signé par deux associés du bureau de Dublin, Carlo Salizzo et David Kirton. Le résumé est signé par Ann O'Dea, directrice et rédactrice en chef de Silicon Republic, un média irlandais consacré à la technologie.

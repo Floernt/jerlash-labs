@@ -311,6 +311,17 @@ def _slugs_existants(contenu: str, exclure: str) -> set[str]:
 
 
 FICHIERS_PAQUET = {"index.md": 200 * 1024, "linkedin.yaml": 50 * 1024}  # aucune image (ADR-044)
+# Traduction anglaise (ADR-023), ajoutée sur dev : admise seulement si elle porte l'empreinte posée par
+# traductions.py. garde_chemins.py continue de la refuser dans les PR fusionnées automatiquement.
+TRADUCTION = "index.en.md"
+EMPREINTE = re.compile(r"\A---\n(?:(?!---\n).*\n)*?traduction:\n  source: \"[0-9a-f]{40}\"\n")
+
+
+def _traduction_marquee(chemin: str) -> bool:
+    if os.path.islink(chemin) or not os.path.isfile(chemin) or os.path.getsize(chemin) > FICHIERS_PAQUET["index.md"]:
+        return False
+    with open(chemin, encoding="utf-8") as f:
+        return bool(EMPREINTE.match(f.read()))
 
 
 def verifier_contenu_dossier(dossier: str) -> list[str]:
@@ -322,7 +333,10 @@ def verifier_contenu_dossier(dossier: str) -> list[str]:
         erreurs.append("index.md manquant (dossier non vérifié, publié tel quel par Hugo)")
     for nom in noms:
         chemin = os.path.join(dossier, nom)
-        if nom not in FICHIERS_PAQUET:
+        if nom == TRADUCTION:
+            if not _traduction_marquee(chemin):
+                erreurs.append(f"« {nom} » : traduction sans empreinte (traductions.py --marquer), ou fichier non admis")
+        elif nom not in FICHIERS_PAQUET:
             erreurs.append(f"fichier ou dossier inattendu « {nom} » (admis : {', '.join(sorted(FICHIERS_PAQUET))})")
         elif os.path.islink(chemin) or not os.path.isfile(chemin):
             erreurs.append(f"« {nom} » n'est pas un fichier ordinaire")

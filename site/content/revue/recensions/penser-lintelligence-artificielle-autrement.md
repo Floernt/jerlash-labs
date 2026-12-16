@@ -15,7 +15,7 @@ programme: "H1"
 date_arret_recherches: 2026-11-05
 controles: "Texte relu par l'auteur le 5 novembre 2026. Rédigé à partir de notes de lecture sélectives. Référence bibliographique vérifiée sur la page de l'éditeur le 5 novembre 2026. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour la rédaction et la structuration à partir des notes de lecture de l'auteur. L'auteur a relu le texte et complété le texte."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

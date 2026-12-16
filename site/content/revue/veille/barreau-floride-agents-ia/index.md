@@ -14,7 +14,7 @@ sources:
     editeur: "ABA Journal"
     url: "https://www.abajournal.com/web/article/florida-bar-takes-aim-at-agentic-ai-in-new-proposed-guidelines"
     date: 2026-12-03
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"

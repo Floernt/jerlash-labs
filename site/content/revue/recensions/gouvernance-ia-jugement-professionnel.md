@@ -15,7 +15,7 @@ programme: "H1"
 date_arret_recherches: 2026-11-04
 controles: "Texte relu par l'auteur. Les données de l'enquête LexisNexis sont reprises de l'article, sans vérification indépendante ni accès à la méthodologie. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour proposer une rédaction et structurer le texte à partir de l'article et de l'angle retenu par l'auteur. L'auteur a relu le texte."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

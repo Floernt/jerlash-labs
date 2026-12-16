@@ -1,7 +1,7 @@
 ---
 draft: false
-title: "Charte modèle"
-description: "Un modèle de charte en seize articles, à rédiger en fin de parcours pour ancrer les choix de gouvernance de l'organisation."
+title: "Charte IA pour cabinet d'avocats : modèle"
+description: "Modèle de charte IA pour cabinet d'avocats, en seize articles : données, secret professionnel, supervision. Version courte pour les petites structures."
 weight: 70
 aliases: ["/fr/outils/gouverner-l-ia-au-cabinet/charte/"]
 niveaux:

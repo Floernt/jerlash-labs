@@ -17,10 +17,10 @@ oeuvre:
 programme: "H1"
 date_arret_recherches: 2026-11-05
 usage_ia: "AI was used to produce a time-stamped summary of the episode and to propose a draft based on the angle chosen by the author."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 traduction:
-  source: "78090631c4730e3c019d7fc2b2a61bcbeeaf1fef"
+  source: "97f067b8c6eacd139680b0fb148f8aaefd0d2246"
 ---
 
 The first episode of the podcast *L'IA juridique en pratique* (“Legal AI in practice”) brings together Hugo Salard, a lawyer at the Paris Bar, and Pierre Colliot, founder of Zevra, a company that develops tailor-made AI tools for law firms. The conversation covers a lot of ground: the models used, the market for legal tools, confidentiality, the future of the profession. We will retain one thesis, because it comes up regularly in law firms, whatever their size: the documentary corpus a firm needs lies, for the most part, in its own case files. Law firms are sitting on a (gold) mine they do not exploit.

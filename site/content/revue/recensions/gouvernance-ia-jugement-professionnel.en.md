@@ -16,11 +16,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-04
 controles: "Text reviewed by the author. The LexisNexis survey data are taken from the article, without independent verification or access to the methodology. No external review."
 usage_ia: "AI was used to propose a draft and structure the text on the basis of the article and the angle chosen by the author. The author reviewed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "538400df0e722d7bfc11089235b91fa293af5ae6"
+  source: "295abf618d48b015993d7e4ab8cc86df602e3fe8"
 ---
 
 The article reviewed is an opinion piece sponsored by LexisNexis.

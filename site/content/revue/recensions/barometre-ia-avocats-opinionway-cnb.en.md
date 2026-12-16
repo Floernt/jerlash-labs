@@ -15,11 +15,11 @@ programme: "H1"
 date_arret_recherches: 2026-12-07
 controles: "Figures taken from the full report (90-page PDF) and compared with the summary of the same report (pp. 79 to 89). The PDF published by the CNB (news page “Baromètre des usages de l'IA dans la profession d'avocat”, link “rapport d'étude complet”) was compared on 2026-12-07 with the working file: identical text. Scoring scale of the “Pulse IA” index (pp. 73 and 74) re-read in the PDF on 2026-12-11: the maximum number of points does go to the deployment of AI agents and to “totally autonomous” use. The CNB news page (10 November 2026), the ethics guide (1st edition, April 2026) and the absence of a comparable Belgian survey were checked on 2026-12-11. Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI was used to read the source and propose a draft. The text was not reviewed by the author before being scheduled."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "378ca0e97f01d6cdc935a6e93d26c0c520fcf1f9"
+  source: "d3fdc795adee9d23956b7ed0b81a4b1c184cd7a0"
 ---
 
 The Conseil national des barreaux (CNB), which represents the legal profession in France, commissioned the polling institute OpinionWay to carry out a barometer of lawyers' use of artificial intelligence. The study report, *IA Pulse. Le baromètre des usages de l'IA*, is dated October 2026. The report requires that any reuse carry the words “Sondage OpinionWay pour CNB” (p. 3): we comply with this in this review.

@@ -10,7 +10,7 @@ sources:
     editeur: "Litil Labs"
     url: "https://litil.ai/malpractice-bench-paper"
     date: 2026-12-08
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"

@@ -1,7 +1,7 @@
 ---
 draft: false
-title: "Model charter"
-description: "A model charter in sixteen articles, to be drafted at the end of the process to anchor the organisation's governance choices."
+title: "Law firm AI policy template"
+description: "Law firm AI policy template in sixteen articles: data, professional secrecy, human oversight. Includes a short version for small firms."
 slug: "model-charter"
 url: "/en/tools/ai-governance/model-charter/"
 weight: 70
@@ -13,7 +13,7 @@ niveaux:
   - niveau: "Level 3"
     texte: "All sixteen articles and their annexes."
 traduction:
-  source: "3e8208a0cfb7ecb573bbc6fddc7f862932336595"
+  source: "6aa00ed153346dea5cc0b7dfd6dc5029ca6e1611"
 ---
 
 This text is the model for a “Charter for the governance and responsible use of artificial intelligence”. It is only a model. Each firm adapts it to its size, its uses and the rules that apply to it, then has it adopted by its competent body. The passages in square brackets are to be completed. The thresholds, weightings and frequencies to which the charter refers are set by each organisation, in its annexes.

@@ -15,11 +15,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-12
 controles: "Text reviewed by the author on 25 November 2026; style pass of 11 December 2026 (wording only, no change of substance) not reviewed by the author. Full reading of the thirteen chapters, in a copy extracted from the website on 2026-11-12. The inconsistencies identified were checked in the text of the report. The figures cited are not checked in their primary sources, except for the calculations redone here. Publication date given by the website: “June 2026”, with no day. No external review."
 usage_ia: "Claude Opus 5.5 (November 2026) was used to extract the figures and sources of the report, identify its internal inconsistencies and propose a draft. The author reviewed the text and checked the passages cited."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "f54e6cc8199e05cbd92a61a08e32c9214a60c8ce"
+  source: "a537fb3488b48796d0a740ef670e6dde5a26af3f"
 ---
 
 The report *The AI-Native Law Firm* was published in June 2026 by Inside Practice, a monitoring publication that also organises conferences and maintains a directory of “77 AI-native firms and 100 vendor platforms”. It has thirteen chapters, a little under three hours of reading according to the website, and is explicitly addressed to the managing partners and boards of large law firms. The summary and the beginning of a few chapters are freely accessible: the rest sits behind a form that asks for a professional e-mail address.

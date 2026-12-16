@@ -15,11 +15,11 @@ programme: "C1"
 date_arret_recherches: 2026-12-07
 controles: "Report read in full while the draft was being prepared, on 2026-12-07. The figures are taken from the text of the report; the figures (charts), published as images, were not read separately. Consistency of the percentages with 26 replies recalculated. Address of the report and date of the IBA press release checked on ibanet.org on 2026-12-07; the PDF downloaded at that address is identical to the file read. Bibliographical references of the report not checked. Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI was used to read the source and propose a draft. The text was not reviewed by the author before being scheduled."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "4beee9b8586dede68f2943505763308b1766d011"
+  source: "466986ffaffa20aff0b7d2dcf4ffbc15c2ffd159"
 ---
 
 In November 2020, the Future of Legal Services Commission of the International Bar Association (IBA) published, with the Law Schools Global League (LSGL) and IE Law School, a “Blueprint for Global Legal Education”: a framework for law schools to adapt to globalisation and technology. The same commission has published its update, signed by Soledad Atienza (IE Law School, Madrid) and Eleonora Lozano (Universidad de los Andes, Bogotá) and put online with an IBA press release of 4 December 2026. In 2020, the context was the pandemic; in 2026, it is generative AI. We read it as practitioners: law schools are not the only ones training lawyers, and the question the report raises is also raised in firms that take on trainees.

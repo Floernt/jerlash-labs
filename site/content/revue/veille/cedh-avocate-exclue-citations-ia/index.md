@@ -14,7 +14,7 @@ sources:
     editeur: "Greffe de la Cour européenne des droits de l'homme"
     url: "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-8699897-12417749&filename=Romanian%20lawyer%20barred%20from%20representing%20applicants%20before%20the%20Court%20over%20unverified%20AI-generated%20case-law%20citations.pdf"
     date: 2026-11-18
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"

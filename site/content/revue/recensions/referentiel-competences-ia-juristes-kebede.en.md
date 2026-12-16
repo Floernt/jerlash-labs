@@ -16,11 +16,11 @@ projet: "P14"
 date_arret_recherches: 2026-12-07
 controles: "Full reading of version V1.0 (9-page PDF), from a text extraction; the quotations were checked against this extraction, whose column layout requires a check against the PDF. Public address found on 11 December 2026: the PDF served by droit.org matches the V1.0 that was read. Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI (Claude, Anthropic) was used to read the source, look up the references and propose a draft. The text is scheduled for publication without prior review by the author."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "acd10c27144b3a716e52c3f2d450f46b13570838"
+  source: "3de12b1cf4a0acfeda7776521d84b945f5c9c17f"
 ---
 
 Fourteen people, practitioners, trainers and heads of legal associations or companies, published in 2026 the first version of a “Référentiel européen de compétences IA pour les juristes” (European framework of AI competencies for lawyers). The document is nine pages long. It describes what a lawyer must know, be able to do and hold as a stance in order to work with AI, and at what level, without saying how to use any particular tool. This is also the question raised by the training section of our [AI governance toolkit](/outils/gouvernance-ia/operations/#training-and-authorisation-to-use), which is why we read it closely.

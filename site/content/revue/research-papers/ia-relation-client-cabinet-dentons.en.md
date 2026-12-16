@@ -11,11 +11,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-21
 controles: "Quotations and page references checked against the PDF of the report (31 pages) on 2026-11-22; text read in full by the author on 2026-11-25; legal sources (GDPR, Code judiciaire, AVOCATS.BE rules) not collated; no external review."
 usage_ia: "Claude (Anthropic, November 2026) was used to draft a first version from the report and to check the quotations and page references. The author read the text in full and validated its hypotheses."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "1d45b7c93782c92be208372ce30a03b15a48b88c"
+  source: "b55fe191f2c26a7e3a4cbbf53d0a7a35540abd79"
 ---
 
 ## 1. The question

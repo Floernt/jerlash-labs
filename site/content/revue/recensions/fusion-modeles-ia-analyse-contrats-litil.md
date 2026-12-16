@@ -14,7 +14,7 @@ programme: "T1"
 date_arret_recherches: 2026-11-12
 controles: "Texte relu par l'auteur le 25 novembre 2026 ; passe de style et levée des points à vérifier du 11 décembre 2026 (voir ci-après) non relues par l'auteur. Les chiffres sont repris des tableaux publiés dans la note ; les données d'expérience d'octobre 2026 citées par Litil ne sont pas publiées et n'ont pas été vues. De l'article de Wortsman et al. (2022), seuls le titre et la liste des auteurs ont été vérifiés (page des actes, 11 décembre 2026). Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire la note, proposer une rédaction et structurer le texte selon l'angle retenu par l'auteur. L'auteur a relu le texte."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

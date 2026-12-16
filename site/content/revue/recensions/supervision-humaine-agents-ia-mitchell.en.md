@@ -17,11 +17,11 @@ projet: "P15"
 date_arret_recherches: 2026-12-07
 controles: "Version 4 of the text (arXiv PDF) read in full, body and annexes; the bibliography was consulted for the references cited in the review, without checking the sources themselves. arXiv page consulted on 2026-12-07 (title, authors, version history, licence, DOI). Acceptance at NeurIPS 2026 (“Position Paper” track) checked on 11 December 2026 on the arXiv page and on the conference programme page. AVOCATS.BE and OVB guidelines cited from the OVB PDF, consulted on 11 December 2026. Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI (Claude, Anthropic) was used to read the source, look up the references and propose a draft. The text is scheduled for publication without prior review by the author."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "b31b7d427e198e813667d1dc636dbe7684236629"
+  source: "23e9e2b89fb02abb91d438a4a83a987b570a74ea"
 ---
 
 When a lawyer reads through a draft pleading produced by an AI tool and signs it, the law and professional ethics treat that reading as a check. The text by Margaret Mitchell, Avijit Ghosh (Hugging Face) and Samir Passi (Data & Society) starts from a less comfortable hypothesis: the position of overseer wears down the capacities it requires. The text is a *position paper* filed on arXiv, whose fourth version dates from 12 November 2026. The arXiv page states that it was accepted in the “Position Paper” track of NeurIPS 2026, which the conference programme confirms, placing it in a poster session on 12 December 2026. It is aimed at AI agents, the systems that chain several actions without human intervention at each step, and not just the conversational assistant.

@@ -10,10 +10,10 @@ programme: "transversal"
 date_arret_recherches: 2026-11-06
 controles: "Working version, with no external review."
 usage_ia: "Claude Opus 5.5 (November 2026) was used to write a first draft from the transcript of an oral interview with the author, following the angle he chose."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 traduction:
-  source: "8d73d6da879ed06b85d9e0a525bef15f0763956e"
+  source: "a2f699fdfd319425136966f0d88211093aa3a1cc"
 ---
 
 We regularly talk with young legaltech companies that are trying to understand the legal market before building their product. One question often comes up at the end of these conversations: which problem is really worth solving for law firms? The difficulty these teams describe is almost always the same: every lawyer they meet wants something different, and the list of requested features keeps growing. This text brings together the answer we give them, because it touches on a tension we also run into every time we build a tool.

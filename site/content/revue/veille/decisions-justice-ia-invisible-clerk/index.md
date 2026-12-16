@@ -10,7 +10,7 @@ sources:
     editeur: "Polaris Lab, Princeton University"
     url: "https://www.polarislab.org/blog/invisible-clerk"
     date: 2026-12-03
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"

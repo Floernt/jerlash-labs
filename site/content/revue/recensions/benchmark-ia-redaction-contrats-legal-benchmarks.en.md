@@ -15,11 +15,11 @@ programme: "T1"
 date_arret_recherches: 2026-11-12
 controles: "Text reviewed by the author on 25 November 2026; style pass and resolution of open points of 11 December 2026 (see below) not reviewed by the author. The figures are taken from the summary page published by Legal Benchmarks; the full report, the list of tools and the scoring grid were not accessible (summary page read again on 11 December 2026: no tool is named on it). Methodology and presentation pages of the site consulted on 2026-11-12. No external review."
 usage_ia: "AI was used to read the site's pages, propose a draft and structure the text according to the angle chosen by the author. The author reviewed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "9cec55c24f2cdec4bc2b6b45038f8c3551495cc8"
+  source: "748ec5a6dbec888fdeaf82c417f2b03b225587ef"
 ---
 
 Legal Benchmarks describes itself as an independent body evaluating legal AI tools. It was founded by Anna Guo, a former large-firm associate and in-house lawyer. Its “Phase 2” study, published in September 2025, is one of the few to place lawyers and AI tools side by side on the same contract drafting tasks, and to measure a third configuration as well: the lawyer assisted by AI. It is this third measurement that brought us back to a text more than a year old.

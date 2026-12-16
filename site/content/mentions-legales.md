@@ -21,7 +21,7 @@ Le site publie des articles et, ensuite, des outils logiciels gratuits. Il ne co
 
 ## Licences
 
-Textes du site : Creative Commons Attribution 4.0 International (CC BY 4.0). Vous pouvez les reprendre, y compris à des fins commerciales, en citant l'auteur et la source.
+Textes du site : [Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr). Vous pouvez les reprendre et les adapter à des fins non commerciales, en citant l'auteur et la source, en indiquant vos modifications et en diffusant vos adaptations sous la même licence.
 
 Code des outils : licence MIT, indiquée dans le fichier `LICENSE` de chaque outil.
 

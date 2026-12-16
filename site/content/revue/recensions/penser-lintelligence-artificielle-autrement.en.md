@@ -16,11 +16,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-05
 controles: "Text reviewed by the author on 5 November 2026. Written from selective reading notes. Bibliographic reference checked on the publisher's page on 5 November 2026. No external review."
 usage_ia: "AI was used for drafting and structuring on the basis of the author's reading notes. The author reviewed and completed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "2868813af80f4681b0545fbfa7aae274d3a59e48"
+  source: "3caf578e3933e533c32402809416af21fe45f67e"
 ---
 
 **Our main difficulty with artificial intelligence may lie less in understanding how it works than in managing to think about what it makes possible.** That, in essence, is the invitation Richard Susskind extends in *How to Think About AI: A Guide for the Perplexed*.

@@ -15,7 +15,7 @@ projet: "P14"
 date_arret_recherches: 2026-12-07
 controles: "Lecture intégrale de la version V1.0 (PDF de 9 pages), à partir d'une extraction de texte ; les citations ont été vérifiées sur cette extraction, dont la mise en page en colonnes impose un contrôle sur le PDF. Adresse publique trouvée le 11 décembre 2026 : le PDF servi par droit.org correspond à la version V1.0 lue. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA (Claude, Anthropic) a été utilisée pour lire la source, rechercher les références et proposer une rédaction. Le texte est programmé pour publication sans relecture préalable de l'auteur."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

@@ -17,11 +17,11 @@ projet: "P12"
 date_arret_recherches: 2026-12-07
 controles: "Reading of the HTML version of v4 (arxiv.org/html/2605.25240v4) in a web copy of 2026-11-07: body text and appendices A to C read in full, NeurIPS checklist read in part. PDF, data and code not consulted. arXiv page consulted on 2026-12-07: authors, version history, DOI and abstract figures checked. Stanford HAI article of 2026-07-20 read in a copy; PNAS article not read in full. arXiv page re-read on 2026-12-11: v5 (6 November 2026) is the current version and its HTML was re-read to look for a conflict-of-interest statement and the abstract figures. Reference of the PNAS article checked on 2026-12-11 on the Stanford Law page (record and abstract). Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI was used to read the source and propose a draft. The text was not reviewed by the author before being scheduled."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "50f06ce3256c3702849fcdf30a8abe3b73a1542f"
+  source: "a7318828bab65fcd87908f64a0c4f942d1315c88"
 ---
 
 When a vendor announces that its legal AI tool does better than the previous version or than a competitor, the useful question is how this was measured. Two methods dominate. The first scores each answer against a set of criteria fixed in advance (a *rubric*). The second places two answers side by side and asks the evaluator which one he or she prefers: this is comparative judgment. A Stanford team, with a researcher from Snorkel AI and one from Harvey, pitted them against each other on real legal tasks. The study, posted on arXiv and accepted at the NeurIPS 2026 conference according to its presentation page, interests us because we have to make this choice for our own test bench.

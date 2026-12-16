@@ -16,7 +16,7 @@ oeuvre:
 programme: "H1"
 date_arret_recherches: 2026-11-05
 usage_ia: "L'IA a été utilisée pour établir une synthèse minutée de l'épisode et proposer une rédaction à partir de l'angle retenu par l'auteur."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 ---
 

@@ -15,11 +15,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-05
 controles: "Text reviewed by the author. Written from a selection of annotated passages from the book, not from a full reading. Bibliographic reference not checked on the publisher's page. No external review."
 usage_ia: "AI was used to propose a draft and structure the text on the basis of passages annotated by the author. The author reviewed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "cf0b0b30a6e6231172e59b7078982f66dd5566da"
+  source: "9d461be6108294e735ecf5066405bda3c44abaa6"
 ---
 
 For Olivier Chaduteau, in *L’impact de l’IA sur les juristes et les avocats d’affaires*, artificial intelligence changes the conditions in which legal services are produced, distributed and valued, beyond being a new tool available to legal professionals. This is the conviction running through his book.

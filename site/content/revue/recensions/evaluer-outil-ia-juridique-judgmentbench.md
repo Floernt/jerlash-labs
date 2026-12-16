@@ -16,7 +16,7 @@ projet: "P12"
 date_arret_recherches: 2026-12-07
 controles: "Lecture de la version HTML de la v4 (arxiv.org/html/2605.25240v4) dans une copie web du 2026-11-07 : corps du texte et annexes A à C lus en entier, liste de vérification NeurIPS lue en partie. PDF, données et code non consultés. Page arXiv consultée le 2026-12-07 : auteurs, historique des versions, DOI et chiffres du résumé vérifiés. Article de Stanford HAI du 2026-07-20 lu dans une copie ; article PNAS non lu en texte intégral. Page arXiv relue le 2026-12-11 : la v5 (6 novembre 2026) est la version courante et son HTML a été relu pour y chercher une déclaration de conflits d'intérêts et les chiffres du résumé. Référence de l'article PNAS vérifiée le 2026-12-11 sur la page de Stanford Law (notice et résumé). Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. Le texte n'a pas été relu par l'auteur avant sa programmation."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---
