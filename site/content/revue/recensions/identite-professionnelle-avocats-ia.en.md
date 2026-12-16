@@ -16,11 +16,11 @@ programme: "H1"
 date_arret_recherches: 2026-11-04
 controles: "Text reviewed by the author. Malcolm Gladwell's examples are reported as Richard Tromans presents them, without going back to the talk. No external review."
 usage_ia: "AI was used to propose a draft and structure the text on the basis of the article and the angle chosen by the author. The author reviewed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "ae3e233953b3d059f4870ed2d7d4a8910fe6d915"
+  source: "630f2b63141d2ffa649fc79e053712d3d188de90"
 ---
 
 ## Resistance to innovation that goes beyond technology

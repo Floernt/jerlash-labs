@@ -14,7 +14,7 @@ programme: "C1"
 date_arret_recherches: 2026-12-07
 controles: "Rapport lu en entier lors de la préparation du brouillon, le 2026-12-07. Les chiffres sont repris du texte du rapport ; les figures, publiées sous forme d'images, n'ont pas été lues séparément. Cohérence des pourcentages avec 26 réponses recalculée. Adresse du rapport et date du communiqué de l'IBA vérifiées sur ibanet.org le 2026-12-07 ; le PDF téléchargé à cette adresse est identique au fichier lu. Références bibliographiques du rapport non vérifiées. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. Le texte n'a pas été relu par l'auteur avant sa programmation."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

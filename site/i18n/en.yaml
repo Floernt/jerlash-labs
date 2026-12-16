@@ -28,7 +28,7 @@ flux_de: "{{ .section }} from {{ .site }}"
 publie_le: "Published on"
 
 pied_licence: "Texts licensed under {{ . }}. This site sets no cookies and uses no trackers."
-licence_url: "https://creativecommons.org/licenses/by/4.0/deed.en"
+licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en"
 
 lien_section: "Link to the section “{{ . }}”"
 

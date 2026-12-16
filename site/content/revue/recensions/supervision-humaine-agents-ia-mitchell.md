@@ -16,7 +16,7 @@ projet: "P15"
 date_arret_recherches: 2026-12-07
 controles: "Version 4 du texte (PDF arXiv) lue en entier, corps et annexes ; la bibliographie a été consultée pour les références citées dans la recension, sans vérification des sources elles-mêmes. Page arXiv consultée le 2026-12-07 (titre, auteurs, historique des versions, licence, DOI). Acceptation à NeurIPS 2026 (piste « Position Paper ») vérifiée le 11 décembre 2026 sur la page arXiv et sur la page du programme de la conférence. Lignes directrices AVOCATS.BE et OVB citées d'après le PDF de l'OVB, consulté le 11 décembre 2026. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA (Claude, Anthropic) a été utilisée pour lire la source, rechercher les références et proposer une rédaction. Le texte est programmé pour publication sans relecture préalable de l'auteur."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

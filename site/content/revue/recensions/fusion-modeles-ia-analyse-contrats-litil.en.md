@@ -15,11 +15,11 @@ programme: "T1"
 date_arret_recherches: 2026-11-12
 controles: "Text reviewed by the author on 25 November 2026; style pass and resolution of open points of 11 December 2026 (see below) not reviewed by the author. The figures are taken from the tables published in the note; the October 2026 experimental data cited by Litil are not published and have not been seen. Of the article by Wortsman et al. (2022), only the title and the list of authors were checked (proceedings page, 11 December 2026). No external review."
 usage_ia: "AI was used to read the note, propose a draft and structure the text according to the angle chosen by the author. The author reviewed the text."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "9d3726e77f0b6c13d6c958445e20caf1a51b1ca1"
+  source: "98e57815bdb9ba047929e14b1624574944aa10f8"
 ---
 
 Litil describes itself as a “legal AI laboratory” developing open models for the analysis of legal documents. Its team includes several lawyer-developers. The note reviewed, published on 5 November 2026 without an author's name, recounts a precise technical experiment: how the laboratory improved its model for locating contract clauses by averaging three training runs. The text is written for engineers. We review it because it publishes its tables, including those that do not suit it, which is rare for a commercial player and makes it possible to discuss it on the evidence.

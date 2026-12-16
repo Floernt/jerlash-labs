@@ -15,7 +15,7 @@ programme: "H1"
 projet: "P19"
 date_arret_recherches: 2026-11-02
 usage_ia: "L'IA a été utilisée pour l'analyse de l'article et la rédaction d'un premier jet."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 ---
 

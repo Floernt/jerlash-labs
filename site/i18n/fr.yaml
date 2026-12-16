@@ -29,7 +29,7 @@ flux_de: "{{ .section }} de {{ .site }}"
 publie_le: "Publié le"
 
 pied_licence: "Textes sous licence {{ . }}. Ce site ne dépose aucun cookie et n'utilise aucun traceur."
-licence_url: "https://creativecommons.org/licenses/by/4.0/deed.fr"
+licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr"
 
 lien_section: "Lien vers la section « {{ . }} »"
 

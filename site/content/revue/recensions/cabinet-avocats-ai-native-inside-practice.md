@@ -14,7 +14,7 @@ programme: "H1"
 date_arret_recherches: 2026-11-12
 controles: "Texte relu par l'auteur le 25 novembre 2026 ; passe de style du 11 décembre 2026 (tournures, sans changement de fond) non relue par l'auteur. Lecture intégrale des treize chapitres, dans une copie extraite du site le 2026-11-12. Les incohérences relevées ont été vérifiées dans le texte du rapport. Les chiffres cités ne sont pas vérifiés dans leurs sources primaires, sauf les calculs refaits ici. Date de publication indiquée par le site : « juin 2026 », sans jour. Aucune relecture externe."
 usage_ia: "Claude Opus 5.5 (novembre 2026) a été utilisé pour extraire les chiffres et les sources du rapport, relever ses incohérences internes et proposer une rédaction. L'auteur a relu le texte et vérifié les passages cités."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

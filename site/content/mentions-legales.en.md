@@ -3,7 +3,7 @@ title: "Legal notice"
 slug: "legal-notice"
 description: "Publisher, host, licences and terms of use of the jerlash.labs site."
 traduction:
-  source: "08702209f995dda6e2a02d1f5f635cb9706e20ab"
+  source: "94c489279e26a5a5210a52071a8c59efb578c896"
 ---
 
 ## Publisher
@@ -24,7 +24,7 @@ The site publishes articles and, later, free software tools. It contains no lega
 
 ## Licences
 
-Site texts: Creative Commons Attribution 4.0 International (CC BY 4.0). You may reuse them, including for commercial purposes, provided you credit the author and the source.
+Site texts: [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may reuse and adapt them for non-commercial purposes, provided you credit the author and the source, indicate your changes and distribute your adaptations under the same licence.
 
 Tool code: MIT licence, stated in the `LICENSE` file of each tool.
 

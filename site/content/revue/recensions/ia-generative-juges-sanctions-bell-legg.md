@@ -15,7 +15,7 @@ programme: "T1"
 date_arret_recherches: 2026-12-07
 controles: "Brouillon établi à partir du texte intégral de l'article (PDF de 23 pages) et d'un extrait de l'arrêt de la cour d'appel d'Anvers 2025/RK/12 (p. 9 à 11). Les décisions australasiennes et l'annexe 1 en ligne n'ont pas été consultées : elles sont citées d'après l'article. Date de mise en ligne vérifiée sur la page de l'éditeur le 11 décembre 2026. Citations des lignes directrices AVOCATS.BE et OVB vérifiées le 11 décembre 2026 sur le PDF de l'OVB. Date de l'arrêt d'Anvers et représentation des appelants non établies à une source primaire. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA (Claude, Anthropic) a été utilisée pour lire la source, rechercher les références et proposer une rédaction. Le texte est programmé pour publication sans relecture préalable de l'auteur."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

@@ -16,11 +16,11 @@ programme: "T1"
 date_arret_recherches: 2026-12-07
 controles: "Draft prepared from the full text of the article (23-page PDF) and an extract of the Antwerp Court of Appeal judgment 2025/RK/12 (pp. 9 to 11). The Australasian decisions and the online annex 1 were not consulted: they are cited from the article. Online publication date checked on the publisher's page on 11 December 2026. Quotations from the AVOCATS.BE and OVB guidelines checked on 11 December 2026 against the OVB PDF. Date of the Antwerp judgment and representation of the appellants not established from a primary source. Text prepared with the assistance of Claude (Anthropic); scheduled for publication on 11 December 2026 without prior review by the author. No external review."
 usage_ia: "AI (Claude, Anthropic) was used to read the source, look up the references and propose a draft. The text is scheduled for publication without prior review by the author."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "5f830a0f3390761a47840145f5776788fe0b6e6f"
+  source: "4456aea15e735368c9b6136d0e3ef582c2edd291"
 ---
 
 Felicity Bell, Michael Legg and Vicki McNamara work at the Centre for the Future of the Legal Profession at the University of New South Wales in Sydney. Their centre keeps a database of decisions in which a litigant's use of generative AI caused a problem. On 16 March 2026 it held 1,027 cases from ten common law or mixed jurisdictions; lawyers appear in 27% of them, self-represented parties in 69% (section 2, p. 3). The article starts from this material to ask two questions: how do courts respond to these failures, and can their responses be put in order? It is the second that held our attention.

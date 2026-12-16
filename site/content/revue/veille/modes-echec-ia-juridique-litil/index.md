@@ -10,7 +10,7 @@ sources:
     editeur: "Litil"
     url: "https://litil.ai/blog/failure-modes-frontier-models"
     date: 2026-11-17
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"

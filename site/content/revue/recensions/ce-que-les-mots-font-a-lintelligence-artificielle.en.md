@@ -16,10 +16,10 @@ programme: "H1"
 projet: "P19"
 date_arret_recherches: 2026-11-02
 usage_ia: "AI was used to analyse the article and to write a first draft."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "none"
 traduction:
-  source: "c1d262b932b1b9da5e7fa804774e71d3f4a8136c"
+  source: "7714ad996ff39fd806d8238314737c8e5c79d6dc"
 ---
 
 The language used to describe artificial intelligence shapes the way its users picture its capabilities and grant it their trust. In an exchange published by *EDHEC Vox*, Arnaud Billion and Björn Fasterling examine three expressions that have become familiar: “bias”, “companion” and “hallucinations”. Their conversation invites us to be wary of words that implicitly attribute human faculties or intentions to a technical system. It also opens a difficulty: criticising these metaphors without giving up the technical and legal distinctions they can usefully designate.

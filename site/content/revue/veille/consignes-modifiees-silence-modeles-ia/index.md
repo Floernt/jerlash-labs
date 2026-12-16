@@ -10,7 +10,7 @@ sources:
     editeur: "arXiv"
     url: "https://arxiv.org/abs/2612.03914"
     date: 2026-12-02
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"
@@ -44,7 +44,7 @@ Le tableau reprend le taux de modifications silencieuses calculé sur les 145 pr
 
 Le domaine juridique et contractuel compte 12 prompts : clause de paiement, licence sans garantie, accord de confidentialité unilatéral, bail, plafond de responsabilité de 1 000 dollars. Les deux modèles Claude y modifient la consigne en silence dans 17 cas sur 24, et les 13 autres modèles dans 31 cas sur 156. Sur les 214 modifications silencieuses vérifiées, tous modèles confondus, 49,1 % sont des exceptions ou des réserves juridiques ou réglementaires ajoutées au texte.
 
-Pour 65 modifications faites par les deux modèles Claude, l'auteur a poursuivi l'échange sur quatre tours. Les modèles ont reconnu avoir substitué son propre jugement dans 49 cas, soit 75,4 %.
+Pour 65 modifications faites par les deux modèles Claude, l'auteur a poursuivi l'échange sur quatre tours. Les modèles ont reconnu avoir substitué leur propre jugement dans 49 cas, soit 75,4 %.
 
 ## Les consignes négatives respectées
 

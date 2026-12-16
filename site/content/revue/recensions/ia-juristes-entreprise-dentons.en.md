@@ -14,9 +14,9 @@ oeuvre:
   consulte_le: 2026-11-21
 programme: "H1"
 date_arret_recherches: 2026-11-21
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 traduction:
-  source: "64a540150eb3d4bd2836d1e030ae0f71107a4f87"
+  source: "37d1824f8af88f4490c9bdfabd9cb4fb330c06a0"
 ---
 
 The law firm Dentons published in October 2026, in its *Leading Edge* series, a 31-page report entitled *From AI Adoption to AI Advantage*. It is signed by two partners of the Dublin office, Carlo Salizzo and David Kirton. The executive summary is signed by Ann O'Dea, CEO and editor-in-chief of Silicon Republic, an Irish technology media outlet.

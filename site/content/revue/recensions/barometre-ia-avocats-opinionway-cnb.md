@@ -14,7 +14,7 @@ programme: "H1"
 date_arret_recherches: 2026-12-07
 controles: "Chiffres relevés dans le rapport complet (PDF de 90 pages) et rapprochés de la synthèse du même rapport (p. 79 à 89). Le PDF publié par le CNB (page d'actualité « Baromètre des usages de l'IA dans la profession d'avocat », lien « rapport d'étude complet ») a été comparé le 2026-12-07 au fichier de travail : texte identique. Barème de l'indice « Pulse IA » (p. 73 et 74) relu sur le PDF le 2026-12-11 : le maximum de points va bien au déploiement d'agents IA et à l'usage « totalement autonome ». Page d'actualité du CNB (10 novembre 2026), guide déontologique (1re édition, avril 2026) et absence d'enquête belge comparable vérifiés le 2026-12-11. Texte préparé avec l'assistance de Claude (Anthropic) ; programmé pour publication le 11 décembre 2026 sans relecture préalable de l'auteur. Aucune relecture externe."
 usage_ia: "L'IA a été utilisée pour lire la source et proposer une rédaction. Le texte n'a pas été relu par l'auteur avant sa programmation."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 ---

@@ -9,7 +9,7 @@ programme: "transversal"
 date_arret_recherches: 2026-11-06
 controles: "Version de travail, sans relecture externe."
 usage_ia: "Claude Opus 5.5 (novembre 2026) a été utilisé pour rédiger un premier jet à partir de la transcription d'un entretien oral de l'auteur, selon l'angle qu'il a retenu."
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 
 

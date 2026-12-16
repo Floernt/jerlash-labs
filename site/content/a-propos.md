@@ -67,6 +67,6 @@ Ce double ancrage, historique et géographique, relie symboliquement le projet a
 
 ## Principes
 
-- Les textes du site sont sous licence Creative Commons Attribution 4.0 ; le code des outils sera publié sous licence MIT.
+- Les textes du site sont sous licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 (CC BY-NC-SA 4.0) ; le code des outils sera publié sous licence MIT.
 - Chaque outil publié décrira le trajet des données, les tests réalisés et les limites connues.
 - Rien n'est payant et rien n'est vendu.

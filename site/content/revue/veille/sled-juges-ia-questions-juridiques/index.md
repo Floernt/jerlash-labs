@@ -10,7 +10,7 @@ sources:
     editeur: "arXiv"
     url: "https://arxiv.org/abs/2612.00337"
     date: 2026-11-30
-licence: "CC BY 4.0"
+licence: "CC BY-NC-SA 4.0"
 financement: "aucun"
 conflits_interets: "aucun"
 statut: "working paper"
