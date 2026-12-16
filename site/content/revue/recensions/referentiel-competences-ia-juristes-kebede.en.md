@@ -20,7 +20,7 @@ licence: "CC BY-NC-SA 4.0"
 financement: "none"
 conflits_interets: "none"
 traduction:
-  source: "3de12b1cf4a0acfeda7776521d84b945f5c9c17f"
+  source: "375d3edb2e017ba849b3fa089d57b7a5f603ce9c"
 ---
 
 Fourteen people, practitioners, trainers and heads of legal associations or companies, published in 2026 the first version of a “Référentiel européen de compétences IA pour les juristes” (European framework of AI competencies for lawyers). The document is nine pages long. It describes what a lawyer must know, be able to do and hold as a stance in order to work with AI, and at what level, without saying how to use any particular tool. This is also the question raised by the training section of our [AI governance toolkit](/outils/gouvernance-ia/operations/#training-and-authorisation-to-use), which is why we read it closely.
@@ -81,7 +81,7 @@ The framework fixes no training duration, no frequency for updating what has bee
 
 ### The licence
 
-The framework is published under a CC BY-NC 4.0 licence, which allows adaptation for non-commercial purposes and with attribution. Our toolkit is under the same licence, which seems to open the way to reusing the grid. Two questions remain open: whether the internal use of a grid adapted by a law firm, a commercial enterprise, counts as a non-commercial purpose, and whether this reuse would be consistent with an express authorisation of internal adoption that could be added to the toolkit's licence. We do not settle them here. In the meantime, we refer to the framework rather than reproduce its grid.
+The framework is published under a CC BY-NC 4.0 licence, which allows adaptation for non-commercial purposes and with attribution. Our toolkit is under a CC BY-NC-SA 4.0 licence, also non-commercial, which seems to open the way to reusing the grid. Two questions remain open: whether the internal use of a grid adapted by a law firm, a commercial enterprise, counts as a non-commercial purpose, and whether this reuse would be consistent with an express authorisation of internal adoption that could be added to the toolkit's licence. We do not settle them here. In the meantime, we refer to the framework rather than reproduce its grid.
 
 ## Reference
 

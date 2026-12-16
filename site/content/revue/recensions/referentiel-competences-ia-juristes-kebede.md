@@ -78,7 +78,7 @@ Le référentiel ne fixe ni durée de formation, ni fréquence de mise à jour d
 
 ### La licence
 
-Le référentiel est publié sous licence CC BY-NC 4.0, qui autorise l'adaptation à des fins non commerciales et avec attribution. Notre boîte à outils est sous la même licence, ce qui paraît ouvrir la voie à une reprise de la grille. Deux questions restent ouvertes : savoir si l'usage interne d'une grille adaptée par un cabinet, entreprise commerciale, relève d'une fin non commerciale, et si cette reprise s'accorderait avec une éventuelle autorisation expresse d'adoption interne qu'on pourrait ajouter à la licence de la boîte à outils. Nous ne les tranchons pas ici. En attendant, nous renvoyons au référentiel plutôt que d'en reproduire la grille.
+Le référentiel est publié sous licence CC BY-NC 4.0, qui autorise l'adaptation à des fins non commerciales et avec attribution. Notre boîte à outils est sous licence CC BY-NC-SA 4.0, elle aussi non commerciale, ce qui paraît ouvrir la voie à une reprise de la grille. Deux questions restent ouvertes : savoir si l'usage interne d'une grille adaptée par un cabinet, entreprise commerciale, relève d'une fin non commerciale, et si cette reprise s'accorderait avec une éventuelle autorisation expresse d'adoption interne qu'on pourrait ajouter à la licence de la boîte à outils. Nous ne les tranchons pas ici. En attendant, nous renvoyons au référentiel plutôt que d'en reproduire la grille.
 
 ## La référence
 
