@@ -5,7 +5,7 @@ description: "Une boîte à outils pour décider quels outils d'IA une organisat
 aliases: ["/fr/outils/gouverner-l-ia-au-cabinet/"]
 statut: "version de travail"
 version: "0.3"
-licence: "CC BY-NC 4.0"
+licence: "CC BY-NC-SA 4.0"
 programme: "H1"
 projet: "P14"
 usage_ia: "L'IA a été utilisée pour la rédaction et la structuration de cette version de travail."

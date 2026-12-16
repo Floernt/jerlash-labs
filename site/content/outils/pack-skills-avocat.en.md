@@ -154,7 +154,7 @@ donnees:
     - "Data controller: Florian Ernotte, publisher of the site, [À COMPLÉTER : adresse de contact pour l'exercice des droits]. Role of Avroy Avocats, holder of the Brevo account: [À VALIDER]."
   # Reused as is by the Privacy page (donnees-pack shortcode), except « page » below.
   page: "This page sets no cookies and loads no resources from another site."
-  licence: "Pack licence: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)."
+  licence: "Pack licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)."
 traduction:
-  source: "9b1691e18c818a2df7d29abca391fe0ef8a04c81"
+  source: "5e6b82423cf364b33f520d99b077ad0acb639ad1"
 ---

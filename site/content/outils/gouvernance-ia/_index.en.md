@@ -7,7 +7,7 @@ url: "/en/tools/ai-governance/"
 aliases: ["/en/tools/governing-ai-in-the-law-firm/"]
 statut: "version de travail"
 version: "0.3"
-licence: "CC BY-NC 4.0"
+licence: "CC BY-NC-SA 4.0"
 programme: "H1"
 projet: "P14"
 usage_ia: "AI was used for drafting and structuring this working version."
@@ -15,7 +15,7 @@ controles: "Working version, with no external review or evaluation."
 cascade:
   type: "toolkit"
 traduction:
-  source: "85dcacb96a3733b426816f5efa328ed65b57df15"
+  source: "b41c639f35265cffe68d65431f55561cea3ceafc"
 ---
 
 AI use charters often repeat the same instructions: “use secure tools”, “have it reviewed”, “do not copy and paste”. These instructions are sound, but they cannot always be checked. They say neither on what conditions a tool was authorised, nor what the person reviewing must be able to do, nor how to show that a check actually took place.

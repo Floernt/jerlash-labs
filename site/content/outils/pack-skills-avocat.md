@@ -151,5 +151,5 @@ donnees:
     - "Responsable du traitement : Florian Ernotte, éditeur du site, [À COMPLÉTER : adresse de contact pour l'exercice des droits]. Rôle d'Avroy Avocats, titulaire du compte Brevo : [À VALIDER]."
   # Repris tels quels par la page Confidentialité (shortcode donnees-pack), sauf « page » ci-dessous.
   page: "Cette page ne dépose aucun cookie et ne charge aucune ressource d'un autre site."
-  licence: "Licence du pack : Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)."
+  licence: "Licence du pack : Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)."
 ---
