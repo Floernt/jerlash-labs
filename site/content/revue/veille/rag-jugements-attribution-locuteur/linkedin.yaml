@@ -1,0 +1,12 @@
+post: |
+  Dans 2 581 578 décisions de juridictions indiennes, 55,89 % des phrases ne sont pas énoncées par la juridiction qui statue.
+
+  Un preprint déposé sur arXiv le 16 décembre 2026 par Ashraya Singh détaille la répartition : 18,63 % de moyens des parties, 12,87 % de précédents cités, 7,13 % de décisions des juridictions inférieures. Un système de RAG qui découpe les jugements sans savoir qui parle peut remonter l'argument d'un avocat qui a perdu à côté du motif de la décision.
+
+  L'auteur présente un modèle de 395 millions de paramètres qui attribue chaque phrase à son locuteur. Pondéré selon le corpus national, il obtient un F1 de 87,30 %, contre 85,15 % pour Claude Sonnet 5.5 ; sans pondération, Claude Sonnet 5.5 passe devant. Le traitement du corpus entier est chiffré à 48 dollars de calcul.
+
+  Pour 140 des 200 jugements du banc d'essai, les réponses de référence ont été établies par un jury de deux modèles d'IA. Le corpus d'entraînement ne couvre que des décisions en anglais.
+
+  L'article reprend les chiffres par juridiction et les limites déclarées par l'auteur, avec le lien vers la source.
+
+  Lien en commentaire.
