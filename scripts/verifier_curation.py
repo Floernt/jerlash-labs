@@ -311,8 +311,8 @@ def _slugs_existants(contenu: str, exclure: str) -> set[str]:
 
 
 FICHIERS_PAQUET = {"index.md": 200 * 1024, "linkedin.yaml": 50 * 1024}  # aucune image (ADR-044)
-# Traduction anglaise (ADR-023), ajoutée sur dev : admise seulement si elle porte l'empreinte posée par
-# traductions.py. garde_chemins.py continue de la refuser dans les PR fusionnées automatiquement.
+# Traduction anglaise (ADR-023), livrée par la tâche de curation dans le paquet (ADR-047) ou ajoutée sur dev :
+# admise seulement si elle porte l'empreinte posée par traductions.py.
 TRADUCTION = "index.en.md"
 EMPREINTE = re.compile(r"\A---\n(?:(?!---\n).*\n)*?traduction:\n  source: \"[0-9a-f]{40}\"\n")
 
