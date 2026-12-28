@@ -1,0 +1,12 @@
+post: |
+  Un modèle de langage couplé à un solveur mathématique rend une décision conforme à toutes les règles et optimale dans 92,5 % des essais, sur un banc de 270 problèmes juridiques.
+
+  Le preprint de Ramy Atawia (Queen's University et Novitai), déposé le 23 décembre 2026, porte sur des décisions d'allocation sous budget : brevets à analyser, contrats à revoir dans un audit, avocats à affecter à des dossiers. Le modèle traduit chaque règle en contrainte, le solveur calcule la décision.
+
+  Quand le modèle répond seul, ses décisions respectent toutes les règles dans 50 % des essais au plus, et atteignent l'optimum dans 10,6 % au plus. L'écart grandit avec le nombre de règles. Les erreurs restantes du montage avec solveur viennent de règles omises ou mal lues.
+
+  Un seul modèle commercial a été testé, et la comparaison principale repose surtout sur des problèmes générés.
+
+  L'article reprend les chiffres, les cinq cas d'usage et les limites de l'étude, avec le lien vers le preprint.
+
+  Lien en commentaire.
