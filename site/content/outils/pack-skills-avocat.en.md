@@ -149,12 +149,12 @@ donnees:
   surtitre: "Your data"
   paragraphes:
     - "The email address, first name and profile you provide are used only to send you the pack, its updates and, if you ticked the box, the newsletter. The basis for this processing is your consent, confirmed through the link in the first email."
-    - "This data is managed in the Brevo mailing tool, in the Avroy Avocats account, in a list reserved for jerlash.labs and kept separate from the firm's contacts. Brevo acts as processor [À VÉRIFIER : contrat de sous-traitance, lieu d'hébergement]. Open and click tracking is disabled for these emails."
+    - "This data is managed in the Brevo mailing tool, in the Avroy Avocats account, in a list reserved for jerlash.labs and kept separate from the firm's contacts. Brevo, a company established in Paris, acts as processor, under the data processing agreement annexed to its terms of use (version of 1 October 2025, consulted on 16 December 2026). Its hosting providers, OVH and Google Cloud, have their servers in France and in the European Union. Other Brevo service providers, such as Cloudflare for security, may process data in the United States; Brevo covers these transfers by the EU-US Data Privacy Framework or by standard contractual clauses. Open and click tracking is disabled for these emails."
     - "It is kept until you unsubscribe [À VALIDER : durée]. You can unsubscribe at any time through the link in every email, request access to, rectification or erasure of your data, and lodge a complaint with the Autorité de protection des données (Data Protection Authority)."
     - "Data controller: Florian Ernotte, publisher of the site, [À COMPLÉTER : adresse de contact pour l'exercice des droits]. Role of Avroy Avocats, holder of the Brevo account: [À VALIDER]."
   # Reused as is by the Privacy page (donnees-pack shortcode), except « page » below.
   page: "This page sets no cookies and loads no resources from another site."
   licence: "Pack licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)."
 traduction:
-  source: "5e6b82423cf364b33f520d99b077ad0acb639ad1"
+  source: "5abab6095b6d190a3ea54ba04befa708b96f4be7"
 ---

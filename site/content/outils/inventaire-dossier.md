@@ -12,8 +12,8 @@ licence: "MIT"
 taches: ["reprendre un dossier", "vérifier"]
 mise_a_jour: 2026-11-01
 telechargement: "/telechargements/inventaire-dossier-0.2.0.zip"
-taille: "67 Ko"
-sha256: "48f568e08fe71280806584ffee7dee62613685e8b96e5a1b8abf6e696e693617"
+taille: "74 Ko"
+sha256: "483c458d7b207537676768aac36e7f8db1ee47f7407bc290e3c7ee23f18a1c06"
 ---
 
 ## Ce que fait l'outil
