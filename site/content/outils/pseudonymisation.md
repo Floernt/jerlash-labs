@@ -3,7 +3,7 @@ draft: true
 title: "Pseudonymisation"
 description: "Pseudonymiser un document avant de l'envoyer à une IA : noms, adresses et identifiants belges remplacés par des marqueurs, puis rétablis dans la réponse."
 resume: "L'outil remplace les noms, adresses et numéros d'un texte par des marqueurs comme [PERSONNE_1], vous fait relire le résultat, puis remet les vrais noms dans la réponse de l'IA. Il ne trouve pas tout : la relecture est obligatoire."
-version: "0.1.0"
+version: "0.2.0"
 statut: "test"
 mode: "local"
 ia: false
@@ -11,9 +11,9 @@ cle_api: false
 licence: "MIT"
 taches: ["préparer un document", "protéger des données"]
 mise_a_jour: 2026-10-31
-telechargement: "/telechargements/pseudonymisation-0.1.0.zip"
-taille: "33 Ko"
-sha256: "c45a4a7ac7719a46e3dc81120959b546dab8538050c0e9c460e4a6cacc071af3"
+telechargement: "/telechargements/pseudonymisation-0.2.0.zip"
+taille: "41 Ko"
+sha256: "da402a1e6a5a92e51e9597d4961874c5e079717ae675177e43a2f5ee171c074f"
 ---
 
 ## Ce que fait l'outil
