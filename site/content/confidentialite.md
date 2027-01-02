@@ -27,7 +27,7 @@ Le responsable du traitement est LF AVOCATS SRL, BCE 0745.693.438, avenue Consta
 
 Les données de visite sont conservées treize mois, ce qui permet de comparer un mois à celui de l'année précédente. Elles sont ensuite effacées automatiquement.
 
-Vous pouvez retirer votre accord à tout moment par le bouton « Mesure d'audience », au pied de chaque page. Le retrait ne remet pas en cause la mesure faite auparavant. Si l'option « Do Not Track » (ne pas me pister) de votre navigateur est activée, le site n'affiche pas le bandeau et ne mesure rien. Pour exercer vos autres droits (accès, rectification, effacement, limitation), écrivez à florian@avroy.be.
+Vous pouvez retirer votre accord à tout moment par le bouton « Mesure d'audience », au pied de chaque page. Le retrait ne remet pas en cause la mesure faite auparavant. Si l'option « Do Not Track » (ne pas me pister) de votre navigateur est activée, le site n'affiche ni le bandeau ni ce bouton, et ne mesure rien. Pour exercer vos autres droits (accès, rectification, effacement, limitation), écrivez à florian@avroy.be.
 
 {{< donnees-pack titre="Pack de skills avocat" intro="Si vous demandez le pack de skills, le formulaire transmet votre adresse e-mail à un serveur de jerlash.labs, qui vous envoie le lien. Ce traitement est décrit ci-dessous, comme sur la page" >}}
 

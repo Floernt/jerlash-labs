@@ -3,7 +3,7 @@ title: "Privacy"
 slug: "privacy"
 description: "The data processed when you visit jerlash.labs."
 traduction:
-  source: "b16888a3b630bf451c395ea67013bad6b0bb829c"
+  source: "e7d6a388852ba8eacdf99db70a82ba787fc3e19f"
 ---
 
 ## In brief
@@ -30,7 +30,7 @@ The data controller is LF AVOCATS SRL, company number 0745.693.438, avenue Const
 
 The visit data is kept for thirteen months, which makes it possible to compare a month with the same month of the previous year. It is then erased automatically.
 
-You may withdraw your consent at any time with the “Audience measurement” button at the foot of each page. Withdrawal does not affect the measurement carried out beforehand. If your browser's “Do Not Track” option is turned on, the site does not show the banner and measures nothing. To exercise your other rights (access, rectification, erasure, restriction), write to florian@avroy.be.
+You may withdraw your consent at any time with the “Audience measurement” button at the foot of each page. Withdrawal does not affect the measurement carried out beforehand. If your browser's “Do Not Track” option is turned on, the site shows neither the banner nor this button, and measures nothing. To exercise your other rights (access, rectification, erasure, restriction), write to florian@avroy.be.
 
 {{< donnees-pack titre="Lawyer skills pack" intro="If you request the skills pack, the form sends your email address to a jerlash.labs server, which sends you the link. This processing is described below, as on the page" >}}
 
