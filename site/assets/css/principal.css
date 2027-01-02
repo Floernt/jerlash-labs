@@ -92,6 +92,20 @@ main:focus { outline: none; }
 .pied-site__nav { display: flex; gap: var(--space-6); flex-wrap: wrap; font-family: var(--font-mono); font-size: 12px; line-height: 16px; letter-spacing: 0.08em; text-transform: uppercase; }
 .pied-site__licences { margin: var(--space-8) 0 0; font-size: 14px; line-height: 22px; }
 
+.pied-site__bouton { padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; text-decoration: underline; cursor: pointer; }
+.pied-site__bouton[hidden] { display: none; }
+
+/* --- Bandeau de consentement (ADR-051) : collé au bas de la fenêtre ; en fin de page, il prend sa place sous le
+       pied de page et ne masque donc rien. --- */
+.consentement { position: sticky; bottom: 0; z-index: 5; padding: var(--space-4) 0; background: var(--paper-raised); border-top: var(--stroke-hairline) solid var(--line-strong); }
+.consentement[hidden] { display: none; }
+.consentement__interieur { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-8); align-items: center; justify-content: space-between; }
+.consentement__texte { flex: 1 1 320px; max-width: 68ch; font-size: 14px; line-height: 22px; }
+.consentement__texte p { margin: 0; }
+.consentement__question { font-size: 16px; font-weight: 600; }
+.consentement__choix { display: flex; gap: var(--space-3); }
+.consentement__choix .ia-btn { min-width: 112px; justify-content: center; }
+
 /* --- Petits écrans -------------------------------------------------------- */
 @media (max-width: 640px) {
   .conteneur { padding: 0 var(--space-4); }
@@ -102,7 +116,7 @@ main:focus { outline: none; }
 }
 
 @media print {
-  .ia-header__nav, .pied-bande, .pied-site, .article__retour { display: none; }
+  .ia-header__nav, .pied-bande, .pied-site, .article__retour, .consentement { display: none; }
 }
 
 /* Revue (ADR-024) : bloc de statut, replié sous le chapeau (« À propos de ce texte ») */

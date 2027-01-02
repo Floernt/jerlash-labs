@@ -141,8 +141,8 @@ donnees:
     - "The record of your request is kept for twelve months, and the address subscribed to the newsletter until you unsubscribe. An unconfirmed subscription is erased after thirty days. To limit abuse, a fingerprint of the address is kept for about one day and that of the IP address for about one hour, in memory only. Backups are erased after fourteen days."
     - "Data controller: LF AVOCATS SRL, company number 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgium, florian@avroy.be. Write to this address to exercise your rights: access, rectification, erasure, restriction, objection, portability. You may lodge a complaint with the Autorité de protection des données (Data Protection Authority)."
   # Reused as is by the Privacy page (donnees-pack shortcode), except « page » below.
-  page: "This page sets no cookies and loads nothing from another site. Visits are counted on a jerlash.labs server (Umami)."
+  page: "This page sets no cookies and loads nothing from another site. Visits are counted only with your consent, on a jerlash.labs server (Umami)."
   licence: "Pack licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)."
 traduction:
-  source: "244f78ba693a8cd5a0b6920b414e7143a35f6e10"
+  source: "3d2e984762c208bdf9f6339cc1078afd164463c4"
 ---

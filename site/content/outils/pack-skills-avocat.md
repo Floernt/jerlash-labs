@@ -138,6 +138,6 @@ donnees:
     - "L'enregistrement de votre demande est conservé douze mois, et l'adresse inscrite à la lettre jusqu'à votre désinscription. Une inscription non confirmée est effacée après trente jours. Pour limiter les abus, une empreinte de l'adresse est gardée environ un jour et celle de l'adresse IP environ une heure, en mémoire seulement. Les sauvegardes sont effacées après quatorze jours."
     - "Responsable du traitement : LF AVOCATS SRL, BCE 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, florian@avroy.be. Écrivez à cette adresse pour exercer vos droits : accès, rectification, effacement, limitation, opposition, portabilité. Vous pouvez introduire une réclamation auprès de l'Autorité de protection des données."
   # Repris tels quels par la page Confidentialité (shortcode donnees-pack), sauf « page » ci-dessous.
-  page: "Cette page ne dépose aucun cookie et ne charge rien depuis un autre site. Les visites sont comptées sur un serveur de jerlash.labs (Umami)."
+  page: "Cette page ne dépose aucun cookie et ne charge rien depuis un autre site. Les visites ne sont comptées qu'avec votre accord, sur un serveur de jerlash.labs (Umami)."
   licence: "Licence du pack : Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)."
 ---

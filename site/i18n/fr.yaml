@@ -28,7 +28,14 @@ flux_rss: "Flux RSS"
 flux_de: "{{ .section }} de {{ .site }}"
 publie_le: "Publié le"
 
-pied_licence: "Textes sous licence {{ . }}. Ce site mesure son audience avec Umami, sur son propre serveur et sans cookie."
+pied_licence: "Textes sous licence {{ . }}. Ce site mesure son audience avec Umami, sur son propre serveur, sans cookie et seulement avec votre accord."
+# Bandeau de consentement à la mesure d'audience (ADR-051)
+consentement_question: "Acceptez-vous que ce site mesure votre visite ?"
+consentement_texte: "Cette mesure nous indique quelles pages sont lues. Elle est faite avec Umami, sur notre serveur et sans cookie."
+consentement_en_savoir_plus: "En savoir plus"
+consentement_refuser: "Refuser"
+consentement_accepter: "Accepter"
+consentement_ouvrir: "Mesure d'audience"
 licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr"
 
 lien_section: "Lien vers la section « {{ . }} »"
