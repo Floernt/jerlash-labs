@@ -5,15 +5,29 @@ description: "Les données traitées lors de la visite de jerlash.labs."
 
 ## En bref
 
-Le site ne dépose aucun cookie, ne mesure pas l'audience et ne charge aucune ressource d'un autre site. Son seul script, servi par le site lui-même, dessine les fonds décoratifs.
+Le site mesure son audience avec Umami, un logiciel installé sur un serveur de jerlash.labs. Il ne dépose aucun cookie, n'enregistre pas votre adresse IP et ne charge rien depuis un autre site.
 
 ## Visite du site
 
 Le site est composé de pages statiques servies par GitHub Pages. Selon la documentation de GitHub Pages, l'adresse IP de chaque visiteur est enregistrée et conservée à des fins de sécurité. GitHub traite ces journaux selon sa [déclaration de confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), qui ne précise pas de durée de conservation propre à GitHub Pages (consultée le 1er novembre 2026).
 
-L'éditeur du site n'a pas accès à ces journaux et n'exploite aucune statistique de visite.
+L'éditeur du site n'a pas accès à ces journaux.
 
-{{< donnees-pack titre="Pack de skills avocat" intro="Si vous vous inscrivez pour recevoir le pack de skills, le formulaire transmet vos données à l'outil d'envoi Brevo. Ce traitement est décrit ci-dessous, comme sur la page" >}}
+## Mesure d'audience
+
+Chaque page contient un script d'[Umami](https://umami.is/), logiciel libre de mesure d'audience. Il envoie les données de visite à audience.jerlash.eu, un serveur de jerlash.labs situé à Paris, chez Hostinger International Ltd (Chypre), qui l'héberge comme sous-traitant.
+
+Sont enregistrés : la page vue et son titre, la page d'où vous venez, la date et l'heure, le navigateur, le système, le type d'appareil, la taille de l'écran, la langue, ainsi que le pays, la région et la ville déduits de votre adresse IP. L'adresse IP parvient au serveur, comme pour toute connexion, mais elle n'est pas enregistrée avec la visite. Elle sert à calculer un identifiant de visiteur, qui change chaque jour : deux visites à des jours différents ne sont pas reliées entre elles.
+
+Le script n'écrit rien dans votre navigateur. Il y lit un seul réglage, « umami.disabled », qui permet de désactiver la mesure.
+
+Le responsable du traitement est LF AVOCATS SRL, BCE 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège. Le traitement repose sur son intérêt légitime à connaître la fréquentation du site et les pages lues.
+
+Les données de visite sont conservées treize mois, ce qui permet de comparer un mois à celui de l'année précédente. Elles sont ensuite effacées automatiquement.
+
+Vous pouvez vous opposer à cette mesure en activant l'option « Do Not Track » (ne pas me pister) de votre navigateur, que le script respecte, ou en bloquant audience.jerlash.eu par une extension. Pour exercer vos autres droits (accès, rectification, effacement, limitation), écrivez à florian@avroy.be.
+
+{{< donnees-pack titre="Pack de skills avocat" intro="Si vous demandez le pack de skills, le formulaire transmet votre adresse e-mail à un serveur de jerlash.labs, qui vous envoie le lien. Ce traitement est décrit ci-dessous, comme sur la page" >}}
 
 ## Vos droits
 

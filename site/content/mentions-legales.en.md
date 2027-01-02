@@ -3,14 +3,16 @@ title: "Legal notice"
 slug: "legal-notice"
 description: "Publisher, host, licences and terms of use of the jerlash.labs site."
 traduction:
-  source: "94c489279e26a5a5210a52071a8c59efb578c896"
+  source: "a690e7be734da428eac84f08a6dfd5d01f15b1aa"
 ---
 
 ## Publisher
 
 The jerlash.labs site is published by Florian Ernotte, in a personal capacity.
 
-- Profession: lawyer, registered with the Liège-Huy Bar since 2014; accredited specialist in information and communication technology law
+- Profession: lawyer (title awarded in Belgium), registered with the Liège-Huy Bar since 2014; accredited specialist in information and communication technology law; subject to the [Code of Conduct for lawyers](https://www.avocats.be/deontologie) (in French)
+- Practising company: LF AVOCATS SRL, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgium; company and VAT number: BE 0745.693.438
+- Email, about the site: florian@avroy.be
 
 The site provides no service, paid or free, and is not a means of contacting the firm.
 

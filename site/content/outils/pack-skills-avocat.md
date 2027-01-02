@@ -2,23 +2,16 @@
 draft: true
 layout: "pack"
 title: "Pack de skills Claude pour avocats"
-description: "Cinquante skills Claude pour le cabinet d'avocat en droit belge, et deux skills pour les adapter à votre cabinet. Gratuit, sur inscription."
+description: "Cinquante skills Claude pour le cabinet d'avocat en droit belge, et deux skills pour les adapter à votre cabinet. Gratuit, envoyé par courriel."
 resume: "Cinquante skills Claude qui suivent le dossier de son ouverture à l'audience, en droit belge, et un profil central qui les adapte à votre cabinet."
 mise_a_jour: 2026-12-08
-# Inscription (ADR-038) : formulaire HTML envoyé directement à Brevo, sans JavaScript.
-# La CSP de cette page n'autorise que l'origine de « action ». Noms des champs à reprendre du formulaire créé dans Brevo.
+# Demande du pack (ADR-038, révision du 2027-01-01) : formulaire HTML envoyé au relais (dossier relais/), sans JavaScript ici.
+# La CSP de cette page n'autorise que l'origine de « action ». Adresse prévue : https://ressources.jerlash.eu/demande
 formulaire:
-  action: "[À COMPLÉTER : adresse du formulaire Brevo, https://….sibforms.com/serve/…]"
-  champs:
-    email: "EMAIL"
-    prenom: "PRENOM"
-    profil: "PROFIL"
-    lettre: "NEWSLETTER"
-    accord: "OPT_IN"
-    piege: "email_address_check"
-  locale: "fr"
+  action: "[À COMPLÉTER : adresse du relais, une fois en service]"
+  langue: "fr"
 heros:
-  surtitre: "Gratuit, sur inscription"
+  surtitre: "Gratuit, envoyé par courriel"
   titre: "Cinquante skills Claude pour le cabinet d'avocat."
   suite: "En droit belge, vérifiables."
   texte: "Un pack qui suit le dossier de son ouverture à l'audience : conflits d'intérêts, chronologie, conclusions, délais, contrats, relation client et usage encadré de l'IA. Un profil central l'adapte à votre cabinet en un seul entretien."
@@ -30,19 +23,14 @@ heros:
     - valeur: "5"
       libelle: "blocs de travail"
 inscription:
-  surtitre: "Inscription"
-  titre: "Recevoir le pack"
-  texte: "Vous recevez d'abord un courriel de confirmation, puis le lien de téléchargement des 52 skills : les 50 skills métier et les 2 skills de personnalisation."
-  prenom: "Prénom"
+  surtitre: "Recevoir le pack"
+  titre: "Demander le pack"
+  texte: "Vous recevez par courriel le lien de téléchargement des 52 skills : les 50 skills métier et les 2 skills de personnalisation."
   email: "Adresse e-mail *"
-  profil: "Vous êtes"
-  profil_vide: "Facultatif"
-  profils: ["Avocat", "Avocat stagiaire", "Juriste d'entreprise", "Étudiant ou chercheur", "Autre"]
-  accord: "J'accepte que jerlash.labs utilise mon adresse pour m'envoyer le pack et ses mises à jour. *"
-  lettre: "Je souhaite aussi recevoir la lettre d'information de jerlash.labs."
+  lettre: "Je souhaite aussi recevoir la lettre d'information de jerlash.labs, qui annonce les mises à jour du pack. Facultatif."
   bouton: "Recevoir le pack"
-  note: "Le formulaire est transmis à Brevo, l'outil d'envoi de jerlash.labs, qui affiche la confirmation. Désinscription par le lien présent dans chaque courriel. Usage de vos données : voir plus bas."
-  inactif: "L'inscription n'est pas encore ouverte."
+  note: "L'étape suivante, sur ressources.jerlash.eu, écarte les robots et demande JavaScript. Usage de vos données : voir plus bas."
+  inactif: "L'envoi du pack n'est pas encore ouvert."
 pack:
   surtitre: "Le pack"
   titre: "Cinq blocs, du premier contact à la diffusion"
@@ -126,11 +114,11 @@ garde_fous:
     - ["Art. 28, loi du 17 juin 2016", "Services d'avocat exclus du régime ordinaire des marchés publics"]
 mise_en_route:
   surtitre: "Mise en route"
-  titre: "De l'inscription au premier dossier"
+  titre: "De la demande au premier dossier"
   bouton: "Recevoir le pack"
   etapes:
-    - titre: "Confirmer l'adresse"
-      texte: "Le lien de téléchargement arrive après la confirmation."
+    - titre: "Ouvrir le courriel"
+      texte: "Il contient le lien de téléchargement, valable 30 jours."
     - titre: "Ajouter les skills"
       texte: "Un fichier .skill par skill, à ajouter dans Claude dans la mesure où votre organisation le permet."
     - titre: "Créer le profil"
@@ -145,11 +133,11 @@ mise_en_route:
 donnees:
   surtitre: "Vos données"
   paragraphes:
-    - "L'adresse e-mail, le prénom et le profil indiqués servent uniquement à vous envoyer le pack, ses mises à jour et, si vous l'avez coché, la lettre d'information. La base de ce traitement est votre consentement, confirmé par le lien du premier courriel."
-    - "Ces données sont gérées dans l'outil d'envoi Brevo, sur le compte d'Avroy Avocats, dans une liste réservée à jerlash.labs et distincte des contacts du cabinet. Brevo, société établie à Paris, agit comme sous-traitant, selon l'accord sur le traitement des données annexé à ses conditions d'utilisation (version du 1er octobre 2025, consultée le 16 décembre 2026). Ses hébergeurs, OVH et Google Cloud, ont leurs serveurs en France et dans l'Union européenne. D'autres prestataires de Brevo, comme Cloudflare pour la sécurité, peuvent traiter des données aux États-Unis ; Brevo encadre ces transferts par le cadre de protection des données UE-États-Unis ou par des clauses contractuelles types. Le suivi des ouvertures et des clics est désactivé pour ces envois."
-    - "Elles sont conservées jusqu'à votre désinscription [À VALIDER : durée]. Vous pouvez vous désinscrire à tout moment par le lien présent dans chaque courriel, demander l'accès, la rectification ou l'effacement de vos données, et introduire une réclamation auprès de l'Autorité de protection des données."
-    - "Responsable du traitement : Florian Ernotte, éditeur du site, [À COMPLÉTER : adresse de contact pour l'exercice des droits]. Rôle d'Avroy Avocats, titulaire du compte Brevo : [À VALIDER]."
+    - "Votre adresse e-mail sert à vous envoyer le lien demandé, puis à vous prévenir si une erreur importante est découverte dans le pack. Si vous cochez la case, elle sert aussi à vous envoyer la lettre d'information, mais seulement après votre confirmation par un lien reçu par courriel. L'envoi du pack répond à votre demande, la lettre repose sur votre consentement, que vous pouvez retirer à tout moment, et l'avertissement en cas d'erreur sur l'intérêt légitime du responsable du traitement à corriger ce qu'il a diffusé."
+    - "La demande est reçue par un serveur de jerlash.labs situé à Paris, chez Hostinger International Ltd (Chypre). Les courriels partent par Lettermint B.V. (Pays-Bas), qui traite les données d'envoi dans l'Union européenne et garde chaque message 28 jours. Les ouvertures et les clics ne sont pas suivis."
+    - "L'enregistrement de votre demande est conservé douze mois, et l'adresse inscrite à la lettre jusqu'à votre désinscription. Une inscription non confirmée est effacée après trente jours. Pour limiter les abus, une empreinte de l'adresse est gardée environ un jour et celle de l'adresse IP environ une heure, en mémoire seulement. Les sauvegardes sont effacées après quatorze jours."
+    - "Responsable du traitement : LF AVOCATS SRL, BCE 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, florian@avroy.be. Écrivez à cette adresse pour exercer vos droits : accès, rectification, effacement, limitation, opposition, portabilité. Vous pouvez introduire une réclamation auprès de l'Autorité de protection des données."
   # Repris tels quels par la page Confidentialité (shortcode donnees-pack), sauf « page » ci-dessous.
-  page: "Cette page ne dépose aucun cookie et ne charge aucune ressource d'un autre site."
+  page: "Cette page ne dépose aucun cookie et ne charge rien depuis un autre site. Les visites sont comptées sur un serveur de jerlash.labs (Umami)."
   licence: "Licence du pack : Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)."
 ---

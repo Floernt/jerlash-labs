@@ -2,24 +2,17 @@
 draft: true
 layout: "pack"
 title: "Claude skills pack for lawyers"
-description: "Fifty Claude skills for the law firm under Belgian law, and two skills to adapt them to your firm. Free, on sign-up."
+description: "Fifty Claude skills for the law firm under Belgian law, and two skills to adapt them to your firm. Free, sent by email."
 resume: "Fifty Claude skills that follow the case from opening to hearing, under Belgian law, and a central profile that adapts them to your firm."
 slug: "lawyer-skills-pack"
 mise_a_jour: 2026-12-08
-# Inscription (ADR-038) : formulaire HTML envoyé directement à Brevo, sans JavaScript.
-# La CSP de cette page n'autorise que l'origine de « action ». Noms des champs à reprendre du formulaire créé dans Brevo.
+# Demande du pack (ADR-038, révision du 2027-01-01) : formulaire HTML envoyé au relais (dossier relais/), sans JavaScript ici.
+# La CSP de cette page n'autorise que l'origine de « action ». Adresse prévue : https://ressources.jerlash.eu/demande
 formulaire:
-  action: "[À COMPLÉTER : adresse du formulaire Brevo, https://….sibforms.com/serve/…]"
-  champs:
-    email: "EMAIL"
-    prenom: "PRENOM"
-    profil: "PROFIL"
-    lettre: "NEWSLETTER"
-    accord: "OPT_IN"
-    piege: "email_address_check"
-  locale: "fr"
+  action: "[À COMPLÉTER : adresse du relais, une fois en service]"
+  langue: "en"
 heros:
-  surtitre: "Free, on sign-up"
+  surtitre: "Free, sent by email"
   titre: "Fifty Claude skills for the law firm."
   suite: "Under Belgian law, verifiable."
   texte: "A pack that follows the case from opening to hearing: conflicts of interest, chronology, submissions, time limits, contracts, client relations and supervised use of AI. A central profile adapts it to your firm in a single interview."
@@ -33,19 +26,14 @@ heros:
     - valeur: "5"
       libelle: "work blocks"
 inscription:
-  surtitre: "Sign-up"
-  titre: "Receive the pack"
-  texte: "You first receive a confirmation email, then the download link for the 52 skills: the 50 practice skills and the 2 customisation skills."
-  prenom: "First name"
+  surtitre: "Receive the pack"
+  titre: "Request the pack"
+  texte: "You receive by email the download link for the 52 skills: the 50 practice skills and the 2 customisation skills."
   email: "Email address *"
-  profil: "You are"
-  profil_vide: "Optional"
-  profils: ["Lawyer", "Trainee lawyer", "In-house lawyer", "Student or researcher", "Other"]
-  accord: "I agree that jerlash.labs may use my address to send me the pack and its updates. *"
-  lettre: "I would also like to receive the jerlash.labs newsletter."
+  lettre: "I would also like to receive the jerlash.labs newsletter, which announces updates to the pack. Optional."
   bouton: "Receive the pack"
-  note: "The form is sent to Brevo, the jerlash.labs mailing tool, which displays the confirmation. Unsubscribe through the link in every email. Use of your data: see below."
-  inactif: "Sign-up is not open yet."
+  note: "The next step, on ressources.jerlash.eu, keeps robots out and requires JavaScript. Use of your data: see below."
+  inactif: "The pack is not being sent out yet."
 pack:
   surtitre: "The pack"
   titre: "Five blocks, from first contact to publication"
@@ -129,11 +117,11 @@ garde_fous:
     - ["Art. 28, loi du 17 juin 2016", "Lawyers' services excluded from the ordinary public procurement regime"]
 mise_en_route:
   surtitre: "Getting started"
-  titre: "From sign-up to the first case"
+  titre: "From the request to the first case"
   bouton: "Receive the pack"
   etapes:
-    - titre: "Confirm your address"
-      texte: "The download link arrives after confirmation."
+    - titre: "Open the email"
+      texte: "It contains the download link, valid for 30 days."
     - titre: "Add the skills"
       texte: "One .skill file per skill, to add in Claude insofar as your organisation allows it."
     - titre: "Create the profile"
@@ -148,13 +136,13 @@ mise_en_route:
 donnees:
   surtitre: "Your data"
   paragraphes:
-    - "The email address, first name and profile you provide are used only to send you the pack, its updates and, if you ticked the box, the newsletter. The basis for this processing is your consent, confirmed through the link in the first email."
-    - "This data is managed in the Brevo mailing tool, in the Avroy Avocats account, in a list reserved for jerlash.labs and kept separate from the firm's contacts. Brevo, a company established in Paris, acts as processor, under the data processing agreement annexed to its terms of use (version of 1 October 2025, consulted on 16 December 2026). Its hosting providers, OVH and Google Cloud, have their servers in France and in the European Union. Other Brevo service providers, such as Cloudflare for security, may process data in the United States; Brevo covers these transfers by the EU-US Data Privacy Framework or by standard contractual clauses. Open and click tracking is disabled for these emails."
-    - "It is kept until you unsubscribe [À VALIDER : durée]. You can unsubscribe at any time through the link in every email, request access to, rectification or erasure of your data, and lodge a complaint with the Autorité de protection des données (Data Protection Authority)."
-    - "Data controller: Florian Ernotte, publisher of the site, [À COMPLÉTER : adresse de contact pour l'exercice des droits]. Role of Avroy Avocats, holder of the Brevo account: [À VALIDER]."
+    - "Your email address is used to send you the link you requested, then to warn you if a significant error is found in the pack. If you tick the box, it is also used to send you the newsletter, but only after you confirm through a link received by email. Sending the pack responds to your request, the newsletter is based on your consent, which you may withdraw at any time, and the warning in the event of an error on the data controller's legitimate interest in correcting what it has distributed."
+    - "The request is received by a jerlash.labs server located in Paris, with Hostinger International Ltd (Cyprus). The emails are sent through Lettermint B.V. (Netherlands), which processes the sending data in the European Union and keeps each message for 28 days. Opens and clicks are not tracked."
+    - "The record of your request is kept for twelve months, and the address subscribed to the newsletter until you unsubscribe. An unconfirmed subscription is erased after thirty days. To limit abuse, a fingerprint of the address is kept for about one day and that of the IP address for about one hour, in memory only. Backups are erased after fourteen days."
+    - "Data controller: LF AVOCATS SRL, company number 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgium, florian@avroy.be. Write to this address to exercise your rights: access, rectification, erasure, restriction, objection, portability. You may lodge a complaint with the Autorité de protection des données (Data Protection Authority)."
   # Reused as is by the Privacy page (donnees-pack shortcode), except « page » below.
-  page: "This page sets no cookies and loads no resources from another site."
+  page: "This page sets no cookies and loads nothing from another site. Visits are counted on a jerlash.labs server (Umami)."
   licence: "Pack licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)."
 traduction:
-  source: "5abab6095b6d190a3ea54ba04befa708b96f4be7"
+  source: "244f78ba693a8cd5a0b6920b414e7143a35f6e10"
 ---

@@ -1,5 +1,5 @@
 {{- /* Page du pack de skills avocat (ADR-038) : texte dans le front matter, aucun script propre,
-   aucun style en ligne. Le formulaire part directement vers Brevo (formulaire HTML ordinaire) ;
+   aucun style en ligne. Le formulaire part vers le relais de jerlash.labs (dossier relais/, formulaire HTML ordinaire) ;
    la CSP de baseof.html n'ouvre form-action qu'à l'origine de .Params.formulaire.action.
    Tant que cette adresse n'est pas une URL https, le formulaire est affiché mais inactif.
    Fonds pixel : bundle.js du design system (ADR-022). */ -}}
@@ -35,14 +35,10 @@
         <p class="ia-eyebrow">{{ $i.surtitre }}</p>
         <h2>{{ $i.titre }}</h2>
         <p class="pack-inscription__sous">{{ $i.texte }}</p>
-        <div class="pack-champ"><label class="pack-mono" for="f-prenom">{{ $i.prenom }}</label><input id="f-prenom" name="{{ $f.champs.prenom }}" autocomplete="given-name" maxlength="60"></div>
-        <div class="pack-champ"><label class="pack-mono" for="f-email">{{ $i.email }}</label><input id="f-email" name="{{ $f.champs.email }}" type="email" autocomplete="email" required maxlength="120"></div>
-        <div class="pack-champ"><label class="pack-mono" for="f-profil">{{ $i.profil }}</label>
-          <select id="f-profil" name="{{ $f.champs.profil }}"><option value="">{{ $i.profil_vide }}</option>{{ range $i.profils }}<option>{{ . }}</option>{{ end }}</select></div>
-        <label class="pack-coche" for="f-accord"><input id="f-accord" name="{{ $f.champs.accord }}" value="1" type="checkbox" required><span>{{ $i.accord }}</span></label>
-        <label class="pack-coche" for="f-lettre"><input id="f-lettre" name="{{ $f.champs.lettre }}" value="1" type="checkbox"><span>{{ $i.lettre }}</span></label>
-        <div class="pack-piege" aria-hidden="true"><label for="f-piege">-</label><input id="f-piege" name="{{ $f.champs.piege }}" tabindex="-1" autocomplete="off"></div>
-        <input type="hidden" name="locale" value="{{ $f.locale }}">
+        <div class="pack-champ"><label class="pack-mono" for="f-email">{{ $i.email }}</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+        <label class="pack-coche" for="f-lettre"><input id="f-lettre" name="lettre" value="1" type="checkbox"><span>{{ $i.lettre }}</span></label>
+        <div class="pack-piege" aria-hidden="true"><label for="f-piege">-</label><input id="f-piege" name="website" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="lang" value="{{ $f.langue }}">
         <button class="ia-btn ia-btn--brique" type="submit"{{ if not $actif }} disabled{{ end }}>{{ $i.bouton }} <span class="ia-btn__arrow" aria-hidden="true">→</span></button>
         {{- if not $actif }}
         <p class="pack-retour" role="status">{{ $i.inactif }}</p>
