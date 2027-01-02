@@ -3,7 +3,7 @@ title: "Privacy"
 slug: "privacy"
 description: "The data processed when you visit jerlash.labs."
 traduction:
-  source: "e7d6a388852ba8eacdf99db70a82ba787fc3e19f"
+  source: "3d3ec969f2ed6ed41d1b33424522ecfd0e90733f"
 ---
 
 ## In brief
@@ -22,7 +22,7 @@ Measurement takes place only if you accept it in the banner shown at the bottom 
 
 The script comes from [Umami](https://umami.is/), open-source audience measurement software. It sends the visit data to audience.jerlash.eu, a jerlash.labs server located in Paris, with Hostinger International Ltd (Cyprus), which hosts it as processor.
 
-The following are recorded: the page viewed and its title, the page you came from, the date and time, the browser, the system, the type of device, the screen size, the language, and the country, region and city inferred from your IP address. The IP address reaches the server, as with any connection, but it is not recorded with the visit. It is used to calculate a visitor identifier, which changes every day: two visits on different days are not linked to each other.
+The following are recorded: the page viewed and its title, the page you came from (without any parameters these addresses may contain, except those of the page viewed that start with “utm_” and show which publication or link brought you here), the date and time, the browser, the system, the type of device, the screen size, the language, and the country, region and city inferred from your IP address. The IP address reaches the server, as with any connection, but it is not recorded with the visit. It is used to calculate a visitor identifier, which changes every day: two visits on different days are not linked to each other.
 
 Your choice, whether you accept or decline, is saved with its date in your browser's local storage, under the name “jerlash.mesure-audience”. It is not sent to the server. After six months, the site disregards it and asks you again. The site also reads a setting, “umami.disabled”, which turns the measurement off. The Umami script itself writes nothing to your browser.
 
