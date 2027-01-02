@@ -23,9 +23,19 @@ DEPOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(DEPOT, "site")
 HUGO_VERSION = "0.148.2"
 MARQUEURS = re.compile(r"\[À (?:COMPLÉTER|VÉRIFIER|DÉCIDER|VALIDER)[^\]]*\]")
-CSP = "default-src 'none'; script-src 'self';"
+CSP = "default-src 'none'; script-src 'self'; connect-src https://audience.jerlash.eu;"
+# Pages de redirection (alias.html) : aucun script, donc aucune connexion.
+CSP_ALIAS = "default-src 'none'; script-src 'self';"
 # Seuls scripts admis : ceux du design system (ADR-022), le filtrage des listes (ADR-032) et le sommaire actif (ADR-033), servis par le site.
 SCRIPTS_ADMIS = ("js/bundle.js", "js/init.js", "js/filtres.js", "js/sommaire.js")
+# Mesure d'audience Umami (ADR-050), servie par le site, une fois par page.
+AUDIENCE = "js/mesure-audience.js"
+AUDIENCE_ATTRIBUTS = {
+    "data-website-id": "af0062da-328e-440e-8929-53df5db65fd8",
+    "data-host-url": "https://audience.jerlash.eu",
+    "data-domains": "jerlash.eu",
+    "data-do-not-track": "true",
+}
 
 resultats: list[tuple[bool, str]] = []
 
@@ -101,18 +111,24 @@ def verifier_telechargements() -> None:
 class Collecteur(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.scripts, self.styles_inline, self.csp, self.liens, self.ressources = [], 0, False, [], []
+        self.scripts, self.styles_inline, self.csp, self.liens, self.ressources = [], 0, "", [], []
+        self.audience, self.redirection = 0, False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "script" and a.get("type") != "application/ld+json":
             src = a.get("src", "")
-            if not (src.startswith("/") and src.lstrip("/").endswith(SCRIPTS_ADMIS)):
+            if (src.startswith("/") and not src.startswith("//") and src.endswith("/" + AUDIENCE)
+                    and all(a.get(k) == v for k, v in AUDIENCE_ATTRIBUTS.items())):
+                self.audience += 1
+            elif not (src.startswith("/") and src.lstrip("/").endswith(SCRIPTS_ADMIS)):
                 self.scripts.append(src or "inline")
         if tag == "style" or "style" in a:
             self.styles_inline += 1
-        if tag == "meta" and a.get("http-equiv", "").lower() == "content-security-policy" and CSP in a.get("content", ""):
-            self.csp = True
+        if tag == "meta" and a.get("http-equiv", "").lower() == "content-security-policy":
+            self.csp = a.get("content", "")
+        if tag == "meta" and a.get("http-equiv", "").lower() == "refresh":
+            self.redirection = True
         if tag == "a" and a.get("href"):
             self.liens.append(a["href"])
         for attribut in ("src", "srcset"):
@@ -150,8 +166,10 @@ def verifier_site(exiger_hugo: bool) -> None:
             with open(page, encoding="utf-8") as f:
                 c.feed(f.read())
             rel = os.path.relpath(page, sortie)
-            if not c.csp:
-                defauts.append(f"{rel} : balise CSP absente")
+            if (CSP_ALIAS if c.redirection else CSP) not in c.csp:
+                defauts.append(f"{rel} : balise CSP absente ou différente")
+            if c.audience != (0 if c.redirection else 1):
+                defauts.append(f"{rel} : {c.audience} balise(s) de mesure d'audience")
             if c.scripts:
                 defauts.append(f"{rel} : script {c.scripts}")
             if c.styles_inline:
@@ -163,7 +181,7 @@ def verifier_site(exiger_hugo: bool) -> None:
                 cible = os.path.join(sortie, lien.split("#")[0].split("?")[0].lstrip("/"))
                 if not (os.path.isfile(cible) or os.path.isfile(os.path.join(cible, "index.html"))):
                     liens_morts.append(f"{rel} -> {lien}")
-        etape(not defauts, f"{len(pages)} pages : CSP présente, aucun script hors design system, aucun style en ligne"
+        etape(not defauts, f"{len(pages)} pages : CSP présente, mesure d'audience une fois par page (sauf redirections), aucun autre script hors design system, aucun style en ligne"
               + ("" if not defauts else " — " + "; ".join(defauts[:5])))
         etape(not externes, "aucune ressource chargée depuis un domaine tiers" + ("" if not externes else " — " + "; ".join(externes[:5])))
         etape(not liens_morts, "liens internes valides" + ("" if not liens_morts else " — " + "; ".join(liens_morts[:10])))

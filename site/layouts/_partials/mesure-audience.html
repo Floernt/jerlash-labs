@@ -1,0 +1,7 @@
+{{- /* Mesure d'audience Umami (ADR-050), sur toutes les pages qui suivent baseof.html, actuelles et futures.
+       Script servi par le site ; les visites partent vers audience.jerlash.eu (VPS de jerlash.labs).
+       data-domains : aucune visite comptée ailleurs que sur jerlash.eu. data-do-not-track : respecte ce réglage du navigateur.
+       Absente de la prévisualisation (hugo server), pour ne pas compter nos propres visites. */ -}}
+{{- if not hugo.IsServer }}
+  <script src="{{ "js/mesure-audience.js" | relURL }}" data-website-id="af0062da-328e-440e-8929-53df5db65fd8" data-host-url="https://audience.jerlash.eu" data-domains="jerlash.eu" data-do-not-track="true" defer></script>
+{{- end }}

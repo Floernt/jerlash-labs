@@ -28,7 +28,7 @@ flux_rss: "Flux RSS"
 flux_de: "{{ .section }} de {{ .site }}"
 publie_le: "Publié le"
 
-pied_licence: "Textes sous licence {{ . }}. Ce site ne dépose aucun cookie et n'utilise aucun traceur."
+pied_licence: "Textes sous licence {{ . }}. Ce site mesure son audience avec Umami, sur son propre serveur et sans cookie."
 licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr"
 
 lien_section: "Lien vers la section « {{ . }} »"

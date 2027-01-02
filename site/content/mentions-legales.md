@@ -7,7 +7,9 @@ description: "Éditeur, hébergeur, licences et conditions d'utilisation du site
 
 Le site jerlash.labs est édité par Florian Ernotte, à titre personnel.
 
-- Profession : avocat, inscrit au barreau de Liège-Huy depuis 2014 ; spécialiste agréé en droit des technologies de l'information et de la communication
+- Profession : avocat (titre octroyé en Belgique), inscrit au barreau de Liège-Huy depuis 2014 ; spécialiste agréé en droit des technologies de l'information et de la communication ; soumis au [Code de déontologie de l'avocat](https://www.avocats.be/deontologie)
+- Société d'exercice : LF AVOCATS SRL, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgique ; BCE et TVA : BE 0745.693.438
+- Courriel, au sujet du site : florian@avroy.be
 
 Le site ne fournit aucun service, payant ou gratuit, et ne sert pas à la prise de contact avec le cabinet.
 
