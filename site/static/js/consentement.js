@@ -31,6 +31,23 @@
     return date > limite && date <= new Date() ? parties[0] : null;
   }
 
+  // D'une adresse, seuls partent le chemin et les paramètres de campagne (utm_*) ; de la page d'origine, aucun paramètre.
+  function propre(adresse, utm) {
+    if (!adresse) return "";
+    try {
+      var u = new URL(adresse, location.origin);
+      var q = utm ? u.search.slice(1).split("&").filter(function (x) { return /^utm_(source|medium|campaign|content|term)=/.test(x); }).join("&") : "";
+      return (u.origin === location.origin ? "" : u.origin) + u.pathname + (q ? "?" + q : "");
+    } catch (e) { return ""; }
+  }
+
+  // Appelée par le script d'Umami avant chaque envoi : un retrait vaut aussitôt, y compris dans les autres onglets.
+  window.mesureFiltree = function (type, donnees) {
+    if (lire() !== "oui") return null;
+    var url = propre(donnees.url, true);
+    return Object.assign({}, donnees, { url: url, referrer: propre(donnees.referrer, false) });
+  };
+
   var charge = false;
   function charger() {
     if (charge) return;
@@ -39,6 +56,8 @@
     ["website-id", "host-url", "domains", "do-not-track"].forEach(function (nom) {
       script.setAttribute("data-" + nom, bandeau.getAttribute("data-" + nom));
     });
+    script.setAttribute("data-exclude-hash", "true");
+    script.setAttribute("data-before-send", "mesureFiltree");
     script.src = bandeau.getAttribute("data-script");
     document.body.appendChild(script);
   }
