@@ -3,12 +3,12 @@ title: "Privacy"
 slug: "privacy"
 description: "The data processed when you visit jerlash.labs."
 traduction:
-  source: "6985d5079cadcfea6a6fec313c0e8d6df5a40b96"
+  source: "b16888a3b630bf451c395ea67013bad6b0bb829c"
 ---
 
 ## In brief
 
-The site measures its audience with Umami, software installed on a jerlash.labs server. It sets no cookies, does not record your IP address and loads nothing from another site.
+If you accept, the site measures its audience with Umami, software installed on a jerlash.labs server. It sets no cookies, does not record your IP address and loads nothing from another site.
 
 ## Visiting the site
 
@@ -18,17 +18,19 @@ The site's publisher has no access to these logs.
 
 ## Audience measurement
 
-Each page contains a script from [Umami](https://umami.is/), open-source audience measurement software. It sends the visit data to audience.jerlash.eu, a jerlash.labs server located in Paris, with Hostinger International Ltd (Cyprus), which hosts it as processor.
+Measurement takes place only if you accept it in the banner shown at the bottom of the page. Until you accept, or if you decline, its script is not loaded and no visit data is sent.
+
+The script comes from [Umami](https://umami.is/), open-source audience measurement software. It sends the visit data to audience.jerlash.eu, a jerlash.labs server located in Paris, with Hostinger International Ltd (Cyprus), which hosts it as processor.
 
 The following are recorded: the page viewed and its title, the page you came from, the date and time, the browser, the system, the type of device, the screen size, the language, and the country, region and city inferred from your IP address. The IP address reaches the server, as with any connection, but it is not recorded with the visit. It is used to calculate a visitor identifier, which changes every day: two visits on different days are not linked to each other.
 
-The script writes nothing to your browser. It reads a single setting there, “umami.disabled”, which makes it possible to turn the measurement off.
+Your choice, whether you accept or decline, is saved with its date in your browser's local storage, under the name “jerlash.mesure-audience”. It is not sent to the server. After six months, the site disregards it and asks you again. The site also reads a setting, “umami.disabled”, which turns the measurement off. The Umami script itself writes nothing to your browser.
 
-The data controller is LF AVOCATS SRL, company number 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgium. The processing is based on its legitimate interest in knowing how many people visit the site and which pages they read.
+The data controller is LF AVOCATS SRL, company number 0745.693.438, avenue Constantin-de-Gerlache 41, 4000 Liège, Belgium. The processing serves to know how many people visit the site and which pages they read. It is based on your consent.
 
 The visit data is kept for thirteen months, which makes it possible to compare a month with the same month of the previous year. It is then erased automatically.
 
-You may object to this measurement by turning on your browser's “Do Not Track” option, which the script respects, or by blocking audience.jerlash.eu with an extension. To exercise your other rights (access, rectification, erasure, restriction), write to florian@avroy.be.
+You may withdraw your consent at any time with the “Audience measurement” button at the foot of each page. Withdrawal does not affect the measurement carried out beforehand. If your browser's “Do Not Track” option is turned on, the site does not show the banner and measures nothing. To exercise your other rights (access, rectification, erasure, restriction), write to florian@avroy.be.
 
 {{< donnees-pack titre="Lawyer skills pack" intro="If you request the skills pack, the form sends your email address to a jerlash.labs server, which sends you the link. This processing is described below, as on the page" >}}
 

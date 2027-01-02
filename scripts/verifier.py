@@ -26,9 +26,10 @@ MARQUEURS = re.compile(r"\[À (?:COMPLÉTER|VÉRIFIER|DÉCIDER|VALIDER)[^\]]*\]"
 CSP = "default-src 'none'; script-src 'self'; connect-src https://audience.jerlash.eu;"
 # Pages de redirection (alias.html) : aucun script, donc aucune connexion.
 CSP_ALIAS = "default-src 'none'; script-src 'self';"
-# Seuls scripts admis : ceux du design system (ADR-022), le filtrage des listes (ADR-032) et le sommaire actif (ADR-033), servis par le site.
-SCRIPTS_ADMIS = ("js/bundle.js", "js/init.js", "js/filtres.js", "js/sommaire.js")
-# Mesure d'audience Umami (ADR-050), servie par le site, une fois par page.
+# Seuls scripts admis : ceux du design system (ADR-022), le filtrage des listes (ADR-032) et le sommaire actif (ADR-033), le bandeau de consentement (ADR-051), servis par le site.
+SCRIPTS_ADMIS = ("js/bundle.js", "js/init.js", "js/filtres.js", "js/sommaire.js", "js/consentement.js")
+# Mesure d'audience Umami (ADR-050), servie par le site : jamais chargée par la page elle-même, mais par
+# consentement.js après accord (ADR-051). Chaque page porte une fois le bandeau caché, avec ces attributs.
 AUDIENCE = "js/mesure-audience.js"
 AUDIENCE_ATTRIBUTS = {
     "data-website-id": "af0062da-328e-440e-8929-53df5db65fd8",
@@ -118,11 +119,13 @@ class Collecteur(HTMLParser):
         a = dict(attrs)
         if tag == "script" and a.get("type") != "application/ld+json":
             src = a.get("src", "")
-            if (src.startswith("/") and not src.startswith("//") and src.endswith("/" + AUDIENCE)
+            if not (src.startswith("/") and src.lstrip("/").endswith(SCRIPTS_ADMIS)):
+                self.scripts.append(src or "inline")
+        if a.get("id") == "consentement":
+            source = a.get("data-script") or ""
+            if ("hidden" in a and source.startswith("/") and not source.startswith("//") and source.endswith("/" + AUDIENCE)
                     and all(a.get(k) == v for k, v in AUDIENCE_ATTRIBUTS.items())):
                 self.audience += 1
-            elif not (src.startswith("/") and src.lstrip("/").endswith(SCRIPTS_ADMIS)):
-                self.scripts.append(src or "inline")
         if tag == "style" or "style" in a:
             self.styles_inline += 1
         if tag == "meta" and a.get("http-equiv", "").lower() == "content-security-policy":
@@ -169,7 +172,7 @@ def verifier_site(exiger_hugo: bool) -> None:
             if (CSP_ALIAS if c.redirection else CSP) not in c.csp:
                 defauts.append(f"{rel} : balise CSP absente ou différente")
             if c.audience != (0 if c.redirection else 1):
-                defauts.append(f"{rel} : {c.audience} balise(s) de mesure d'audience")
+                defauts.append(f"{rel} : {c.audience} bandeau(x) de consentement conforme(s)")
             if c.scripts:
                 defauts.append(f"{rel} : script {c.scripts}")
             if c.styles_inline:
@@ -181,7 +184,7 @@ def verifier_site(exiger_hugo: bool) -> None:
                 cible = os.path.join(sortie, lien.split("#")[0].split("?")[0].lstrip("/"))
                 if not (os.path.isfile(cible) or os.path.isfile(os.path.join(cible, "index.html"))):
                     liens_morts.append(f"{rel} -> {lien}")
-        etape(not defauts, f"{len(pages)} pages : CSP présente, mesure d'audience une fois par page (sauf redirections), aucun autre script hors design system, aucun style en ligne"
+        etape(not defauts, f"{len(pages)} pages : CSP présente, bandeau de consentement une fois par page (sauf redirections), mesure d'audience jamais chargée sans accord, aucun autre script, aucun style en ligne"
               + ("" if not defauts else " — " + "; ".join(defauts[:5])))
         etape(not externes, "aucune ressource chargée depuis un domaine tiers" + ("" if not externes else " — " + "; ".join(externes[:5])))
         etape(not liens_morts, "liens internes valides" + ("" if not liens_morts else " — " + "; ".join(liens_morts[:10])))

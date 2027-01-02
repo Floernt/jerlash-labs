@@ -27,7 +27,14 @@ flux_rss: "RSS feed"
 flux_de: "{{ .section }} from {{ .site }}"
 publie_le: "Published on"
 
-pied_licence: "Texts licensed under {{ . }}. This site measures its audience with Umami, on its own server and without cookies."
+pied_licence: "Texts licensed under {{ . }}. This site measures its audience with Umami, on its own server, without cookies and only with your consent."
+# Consent banner for audience measurement (ADR-051)
+consentement_question: "Do you agree to this site measuring your visit?"
+consentement_texte: "This tells us which pages are read. It is done with Umami, on our own server and without cookies."
+consentement_en_savoir_plus: "Find out more"
+consentement_refuser: "Decline"
+consentement_accepter: "Accept"
+consentement_ouvrir: "Audience measurement"
 licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en"
 
 lien_section: "Link to the section “{{ . }}”"

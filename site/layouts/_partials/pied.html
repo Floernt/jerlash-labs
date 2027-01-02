@@ -11,6 +11,7 @@
       {{- with site.GetPage "/revue/perspectives" }}{{ with .OutputFormats.Get "rss" }}
       <a href="{{ .RelPermalink }}" type="application/rss+xml">{{ T "flux_rss" }}</a>
       {{- end }}{{ end }}
+      <button type="button" class="pied-site__bouton" data-consentement-ouvrir hidden>{{ T "consentement_ouvrir" }}</button>
       <span>© {{ now.Year }} jerlash.labs</span>
     </nav>
   </div>

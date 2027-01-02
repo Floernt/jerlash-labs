@@ -1,7 +1,19 @@
-{{- /* Mesure d'audience Umami (ADR-050), sur toutes les pages qui suivent baseof.html, actuelles et futures.
-       Script servi par le site ; les visites partent vers audience.jerlash.eu (VPS de jerlash.labs).
-       data-domains : aucune visite comptée ailleurs que sur jerlash.eu. data-do-not-track : respecte ce réglage du navigateur.
-       Absente de la prévisualisation (hugo server), pour ne pas compter nos propres visites. */ -}}
-{{- if not hugo.IsServer }}
-  <script src="{{ "js/mesure-audience.js" | relURL }}" data-website-id="af0062da-328e-440e-8929-53df5db65fd8" data-host-url="https://audience.jerlash.eu" data-domains="jerlash.eu" data-do-not-track="true" defer></script>
-{{- end }}
+{{- /* Mesure d'audience Umami (ADR-050), seulement après accord du visiteur (ADR-051), sur toutes les pages qui
+       suivent baseof.html, actuelles et futures.
+       Le bandeau est caché dans la page ; consentement.js l'affiche tant qu'aucun choix n'est enregistré, et ne charge
+       le script d'Umami qu'après « Accepter », avec les attributs data-* ci-dessous. Sans JavaScript : ni bandeau ni mesure.
+       data-domains : aucune visite comptée ailleurs que sur jerlash.eu, prévisualisation comprise.
+       Les deux boutons ont la même classe : refuser doit être aussi simple qu'accepter. */}}
+  <section class="consentement" id="consentement" aria-labelledby="consentement-question" tabindex="-1" hidden data-script="{{ "js/mesure-audience.js" | relURL }}" data-website-id="af0062da-328e-440e-8929-53df5db65fd8" data-host-url="https://audience.jerlash.eu" data-domains="jerlash.eu" data-do-not-track="true">
+    <div class="conteneur consentement__interieur">
+      <div class="consentement__texte">
+        <p class="consentement__question" id="consentement-question">{{ T "consentement_question" }}</p>
+        <p>{{ T "consentement_texte" }}{{ with site.GetPage "/confidentialite" }} <a href="{{ .RelPermalink }}">{{ T "consentement_en_savoir_plus" }}</a>{{ end }}</p>
+      </div>
+      <div class="consentement__choix">
+        <button type="button" class="ia-btn" data-consentement="non">{{ T "consentement_refuser" }}</button>
+        <button type="button" class="ia-btn" data-consentement="oui">{{ T "consentement_accepter" }}</button>
+      </div>
+    </div>
+  </section>
+  <script src="{{ "js/consentement.js" | relURL }}" defer></script>
